@@ -1,0 +1,57 @@
+digraph O {
+graph [rankdir=LR, fontname="Helvetica", nodesep=0.22, ranksep=0.55, pad=0.3, newrank=true,
+       label=<<b>Campus YouBike ontology at a glance</b>: classes (is-a), object properties (domain → range) and reused vocabularies>, labelloc=t, fontsize=18];
+node [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=11, margin="0.12,0.06", fillcolor="#E8F1FB", color="#005BAC"];
+edge [fontname="Helvetica", fontsize=9.5, penwidth=1.5];
+
+legend [shape=box, style="rounded", color="#C5CED9", fontsize=9.5, margin="0.15,0.1", label=<<b>How to read</b><br align="left"/>grey hollow arrow: is-a (rdfs:subClassOf)<br align="left"/>coloured arrow: object property, domain → range<br align="left"/>grey small text: reused vocabulary term<br align="left"/>italic: datatype properties<br align="left"/>top classes are pairwise disjoint (owl:AllDisjointClasses)<br align="left"/>>];
+
+subgraph cluster_org { label=<<b>Organization</b>>; color="#CFE5D2"; style=rounded; fontname="Helvetica";
+  Org [label=<<b>OrganizationUnit</b><br/><font point-size="8.5" color="#5B6B80">schema:Organization</font>>, fillcolor="#EAF6EC", color="#2E7D32", penwidth=2];
+  Acad [label=<AcademicUnit<br/><font point-size="8.5" color="#5B6B80">College · Department ·<br/>GraduateInstitute · Program</font>>, fillcolor="#EAF6EC", color="#2E7D32"];
+  Adm [label=<AdministrativeUnit<br/><font point-size="8.5" color="#5B6B80">Office · Center · Association</font>>, fillcolor="#EAF6EC", color="#2E7D32"];
+}
+subgraph cluster_place { label=<<b>Places</b>>; color="#C9DAEE"; style=rounded; fontname="Helvetica";
+  Place [label=<<b>Place</b><br/><font point-size="8.5" color="#5B6B80">schema:Place</font><br/><font point-size="8.5"><i>geo:lat, geo:long, code, mapNumber</i></font>>, penwidth=2];
+  Building [label=<Building<br/><font point-size="8.5" color="#5B6B80">Academic · Administration · Research ·<br/>Public · Dormitory (schema:Residence)</font>>];
+  Facility [label=<Facility<br/><font point-size="8.5" color="#5B6B80">Sports · Parking · Dining · Security · Service</font>>];
+  Gate [label="Gate"];
+  Stop [label="TransportStop"];
+  Station [label=<<b>YouBikeStation</b><br/><font point-size="8.5" color="#5B6B80">GBFS station · OSM amenity=bicycle_rental</font><br/><font point-size="8.5"><i>stationNo (exactly 1), capacity, address</i></font>>];
+  Bus [label=<BusStop<br/><font point-size="8.5" color="#5B6B80">schema:BusStop</font>>];
+  VP [label=<<b>VirtualPoint</b> (360° panorama)<br/><font point-size="8.5"><i>tourUrl</i></font>>];
+  Other [label=<Landmark (NeighbourPlace) · Campus ·<br/>District · Road · Room>, fontsize=10];
+}
+subgraph cluster_service { label=<<b>YouBike service knowledge</b>>; color="#F0D9B5"; style=rounded; fontname="Helvetica";
+  Policy [label=<<b>Policy</b><br/><font point-size="8.5" color="#5B6B80">Rule · Fee (schema:PriceSpecification) ·<br/>PaymentMethod (schema:PaymentMethod)</font>>, fillcolor="#FFF1DC", color="#B26A00", penwidth=2];
+  Users [label=<<b>UserGroup</b><br/><font point-size="8.5" color="#5B6B80">schema:Audience</font>>, fillcolor="#F1EEFB", color="#5B3FB5", penwidth=2];
+  Msg [label=<<b>ScreenMessage</b><br/><font point-size="8.5"><i>meaning, whatToDo</i></font>>, fillcolor="#FDEBEC", color="#B42318", penwidth=2];
+  Op [label=<<b>Operation</b>>, fillcolor="#FDEBEC", color="#B42318", penwidth=2];
+  Cause [label=<<b>Cause</b>>, fillcolor="#FDEBEC", color="#B42318", penwidth=2];
+  Chan [label=<<b>ServiceChannel</b><br/><font point-size="8.5" color="#5B6B80">schema:ContactPoint</font><br/><font point-size="8.5"><i>phone</i></font>>, fillcolor="#FDEBEC", color="#B42318", penwidth=2];
+}
+Service [label=<<b>Service</b> (YouBike 2.0 system)<br/><font point-size="8.5" color="#5B6B80">schema:Service</font>>, fillcolor="#FFF1DC", color="#B26A00", penwidth=2];
+Ext [label=<<b>ExtractedEntity</b><br/><font point-size="8.5" color="#5B6B80">prov:Entity</font><br/><font point-size="8.5"><i>extractedType, degree</i></font>>, fillcolor="#F4F6F9", color="#5B6B80", penwidth=2];
+
+edge [arrowhead=empty, color="#9AA7B8", penwidth=1.2, style=solid];
+Acad -> Org; Adm -> Org;
+Building -> Place; Facility -> Place; Gate -> Place; Stop -> Place; VP -> Place; Other -> Place;
+Station -> Stop; Bus -> Stop;
+
+edge [arrowhead=normal, penwidth=1.6];
+Org -> Building [label="housedIn\n(inverse: hosts)", color="#2E7D32", fontcolor="#2E7D32"];
+Place -> Station [label="nearestStation\n(chain: housedIn ∘ nearestStation)", color="#005BAC", fontcolor="#005BAC"];
+Place -> Gate [label="nearestGate", color="#0E7490", fontcolor="#0E7490"];
+Place -> Place [label="locatedIn\n(transitive)", color="#5B3FB5", fontcolor="#5B3FB5"];
+Station -> Place [label="landmarkNear", color="#B26A00", fontcolor="#B26A00", constraint=false];
+Station -> Service [label="partOfSystem", color="#2E7D32", fontcolor="#2E7D32"];
+VP -> VP [label="linksTo\n(symmetric)", color="#B42318", fontcolor="#B42318"];
+VP -> Place [label="shows\n(inverse: shownIn)", color="#005BAC", fontcolor="#005BAC", constraint=false];
+VP -> Station [label="stationAt ⊑ shows", color="#2E7D32", fontcolor="#2E7D32", constraint=false];
+Msg -> Op [label="shownDuring", color="#0E7490", fontcolor="#0E7490"];
+Msg -> Cause [label="possibleCause", color="#B26A00", fontcolor="#B26A00"];
+Msg -> Chan [label="contactChannel", color="#005BAC", fontcolor="#005BAC"];
+Ext -> Place [label="refersTo ⊑ skos:exactMatch", color="#B42318", fontcolor="#B42318"];
+Ext -> Ext [label="relatedTo\n(symmetric)", color="#5B6B80", fontcolor="#5B6B80"];
+{ rank=same; legend; Ext; }
+}

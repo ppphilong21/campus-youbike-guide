@@ -12,3 +12,9 @@ time,mode,seconds,place,question
 2026-11-28T17:06:48,hybrid2,76.2,International Building,Where is the IB building?
 2026-11-28T17:09:51,hybrid2,64.3,International Building,Where is the IB building?
 2026-11-28T17:11:44,hybrid2,56.1,Library,Where is the Library?
+2026-12-04T15:50:32,hybrid2,157.4,your location,lỗi out of serivce của youbike là lỗi gì
+2026-12-04T16:37:14,hybrid2,319.0,Student dormitory area,I live in the dormitory. Which station should I use to get to the CSIE department?
+2026-12-05T14:44:48,hybrid2,82.5,International Building,Where is the IB building?
+2026-12-05T15:11:51,hybrid2,172.8,Fourth Academic Building,Which YouBike station is nearest to the CSIE department?
+2026-12-05T16:29:25,hybrid2,334.2,Library,"Which YouBike station is nearest to the Library, and how far is it?"
+2026-12-05T16:46:20,hybrid2,299.2,Gymnasium,"I'm leaving the Gymnasium at 5:30 pm on a weekday. Which YouBike station is nearest, and what should I do if it has no bikes?"

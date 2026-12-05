@@ -1,0 +1,581 @@
+{
+ "question": "Which building is the Department of Electrical Engineering in?",
+ "mode": "hybrid2",
+ "place": "EE Building",
+ "place_coords": [
+  25.011895,
+  121.541421
+ ],
+ "stations": [
+  {
+   "sno": "500101027",
+   "name": "NTUST(Back Gate)",
+   "name_zh": "臺灣科技大學後門",
+   "distance_m": 25,
+   "bikes": 4,
+   "free_docks": 95,
+   "active": true,
+   "updated": "2026-12-05 15:55:04",
+   "tour_url": "https://livetour.istaging.com/86265848-08c9-4adf-a1e2-3fb985c62184?index=8",
+   "lat": 25.01182,
+   "lng": 121.54165,
+   "tour_from": {
+    "id": "A08",
+    "name": "Back Gate station"
+   },
+   "tour_path": [
+    "A08"
+   ]
+  },
+  {
+   "sno": "500101026",
+   "name": "Gongguan Park",
+   "name_zh": "公館公園",
+   "distance_m": 100,
+   "bikes": 1,
+   "free_docks": 50,
+   "active": true,
+   "updated": "2026-12-05 15:55:04",
+   "tour_url": "",
+   "lat": 25.01137,
+   "lng": 121.54062
+  },
+  {
+   "sno": "500101025",
+   "name": "NTUST(Side Gate)",
+   "name_zh": "臺灣科技大學側門",
+   "distance_m": 207,
+   "bikes": 9,
+   "free_docks": 88,
+   "active": true,
+   "updated": "2026-12-05 15:55:04",
+   "tour_url": "",
+   "lat": 25.01295,
+   "lng": 121.53973
+  },
+  {
+   "sno": "500101219",
+   "name": "Aly. 19， Ln. 113， Sec. 4， Roosevelt Rd.",
+   "name_zh": "羅斯福路四段113巷19弄口",
+   "distance_m": 232,
+   "bikes": 9,
+   "free_docks": 5,
+   "active": true,
+   "updated": "2026-12-05 15:55:04",
+   "tour_url": "",
+   "lat": 25.01027,
+   "lng": 121.53998
+  }
+ ],
+ "live_error": null,
+ "notes": [],
+ "answer": "The Department of Electrical Engineering is in the EE Building. [Data: Sources (11)]",
+ "sources": [
+  [
+   "facts",
+   "F1",
+   "The nearest campus gate to EE Building is the Back Gate (Haoyang side), about 55 m."
+  ],
+  [
+   "facts",
+   "F2",
+   "NTUST(Back Gate) station is about 25 m from EE Building in a straight line (the nearest). Its nearest campus gate is the Back Gate (Haoyang side), about 40 m, the same gate that is nearest to EE Building. On the campus map it is marked outside the Back Gate on Alley 68. Landmark near it: Military Base (軍營), about 80 m. In the weekday snapshots it was not short of bikes or free docks in any sampled hour."
+  ],
+  [
+   "relationships",
+   "EE BUILDING -> BACK GATE",
+   "EE Building is located next to the Back Gate along Alley 68"
+  ],
+  [
+   "relationships",
+   "EE BUILDING -> HAOYANG EXPERIMENTAL BUILDING",
+   "EE Building is located next to the Haoyang Experimental Building along Alley 68"
+  ],
+  [
+   "relationships",
+   "HAOYANG EXPERIMENTAL BUILDING -> BACK GATE (HAOYANG SIDE)",
+   "The Back Gate (Haoyang side) is located between the 2nd Student Dormitory and the Haoyang Experimental Building on Alley 68"
+  ],
+  [
+   "relationships",
+   "EE BUILDING -> LANE 41 OF KEELUNG ROAD SECTION 4",
+   "The EE building is located along Lane 41 of Keelung Road Section 4"
+  ],
+  [
+   "relationships",
+   "LANE 41 OF KEELUNG ROAD SECTION 4 -> IB BUILDING",
+   "The IB building is located along Lane 41 of Keelung Road Section 4"
+  ],
+  [
+   "relationships",
+   "IB BUILDING -> MAIN GATE",
+   "The Main Gate is located between the Library and the IB building on Keelung Road Section 4"
+  ],
+  [
+   "relationships",
+   "EE -> MANAGEMENT BUILDING",
+   "The Management Building is connected to the EE building at Alley 68"
+  ],
+  [
+   "relationships",
+   "MANAGEMENT BUILDING -> ALLEY 68",
+   "The Management Building connects to the EE building at Alley 68"
+  ],
+  [
+   "relationships",
+   "ALLEY 68 -> BACK GATE",
+   "BACK GATE and ALLEY 68 are interconnected elements within the campus infrastructure. The BACK GATE is situated along ALLEY 68, which serves as a key access corridor connecting various buildings. Specifically, the gate…"
+  ],
+  [
+   "relationships",
+   "EE BUILDING -> ALLEY 68",
+   "EE Building is situated along Alley 68 on the campus"
+  ],
+  [
+   "relationships",
+   "BACK GATE -> HAOYANG EXPERIMENTAL BUILDING",
+   "The Haoyang Experimental Building is located next to the Back Gate on Alley 68"
+  ],
+  [
+   "relationships",
+   "BACK GATE -> INTERNATIONAL HOUSE 2",
+   "International House 2 is near the dormitory-side Back Gate"
+  ],
+  [
+   "relationships",
+   "BACK GATE (HAOYANG SIDE) -> SECOND STUDENT DORMITORY",
+   "The Back Gate (Haoyang side) is located between the 2nd Student Dormitory and the Haoyang Experimental Building on Alley 68"
+  ],
+  [
+   "relationships",
+   "BACK GATE (HAOYANG SIDE) -> NTUST(BACK GATE) STATION",
+   "The Back Gate (Haoyang side) is located about 40 meters from the NTUST(Back Gate) station"
+  ],
+  [
+   "relationships",
+   "MAIN GATE -> FIRST ACADEMIC BUILDING",
+   "The First Academic Building is located near the Main Gate on the Lane 155 side of Keelung Road"
+  ],
+  [
+   "relationships",
+   "MAIN GATE -> LANE 155",
+   "The Main Gate is located on Lane 155 at Taiwan Tech campus"
+  ],
+  [
+   "relationships",
+   "MAIN GATE -> RESEARCH BUILDING",
+   "The Research Building is located on the Lane 155 side of the Main Gate"
+  ],
+  [
+   "relationships",
+   "MAIN_GATE -> IB",
+   "IB is located near the Main Gate on Keelung Road Section 4"
+  ],
+  [
+   "relationships",
+   "MAIN_GATE -> AD",
+   "AD is a landmark located near the Main Gate on Keelung Road Section 4"
+  ],
+  [
+   "sources",
+   "building_11_EE",
+   "Source: Official Taiwan Tech campus layout map (國立臺灣科技大學校園平面配置圖, Layout of Taiwan Tech), read by the project team on 2026-11-15.\n\nEE Building (電資館)\nType: academic building, number 11 on the campus map, building code EE.\nLocation: EE is the long building along the Alley 68 side of campus, next to the Haoyang Experimental Building and the Back Gate. It forms the back edge of the EE-MA-T2 complex.\nUnits in EE Building:\n- Department of Electronic Engineering (電子工程系)\n- Department of Electrical Engineering (電機工程系)\n- Graduate Institute of Electro-Optical Engineering (光電工程研究所)\n"
+  ],
+  [
+   "sources",
+   "gates_parking_and_services",
+   "Source: Official Taiwan Tech campus layout map (國立臺灣科技大學校園平面配置圖, Layout of Taiwan Tech), read by the project team on 2026-11-15.\n\nGates, parking, shuttle buses and services at Taiwan Tech\n\nGraduate Student Parking Lot (碩博士停車場)\nType: parking, number 25 on the campus map.\nLocation: The graduate student parking lot is outside the campus wall at the corner of Alley 68 and Lane 41, next to a military base. The map marks it as car parking.\n\nMain Gate (大門)\nType: campus gate.\nLocation: The Main Gate is on Keelung Road Section 4, between the Library and the IB building. A security post stands beside it.\n\nBack Gate (Haoyang side) (後門)\nType: campus gate.\nLocation: The Back Gate on Alley 68 is between the 2nd Student Dormitory and the Haoyang Experimental Building. The official map shows a YouBike 2.0 station just outside it.\n\nBack Gate (dormitory side) (後門（宿舍側）)\nType: campus gate.\nLocation: A second Back Gate is near the 1st Student Dormitory and International House 2, at the end of the path that passes T3.\n\nUnderground Parking Entrance (地下停車場入口)\nType: parking.\nLocation: The entrance to the underground car park is on the Lane 41 and Lane 73 side of campus, between E2 and the IB building, next to a security post.\n\nLane 155 Parking Lot (停車場（研揚大樓旁）)\nType: parking.\nLocation: A parking lot is on the Lane 155 side next to the TR building, with a security post at its entrance. The map shows car and scooter parking signs on Lane 155 here.\n\nScooter Parking (Keelung Road front) (機車停車"
+  ],
+  [
+   "sources",
+   "campus_surroundings",
+   "Source: Official Taiwan Tech campus layout map (國立臺灣科技大學校園平面配置圖, Layout of Taiwan Tech), read by the project team on 2026-11-15.\n\nTaiwan Tech campus surroundings and YouBike stations on the official map\n\nNational Taiwan University of Science and Technology (Taiwan Tech, NTUST) is at No. 43, Keelung Road Section 4, Da'an District, Taipei 10607. On the official campus map the campus is bounded by four roads. Keelung Road Section 4 runs along the front of campus, where the Main Gate is. Lane 155 of Keelung Road Section 3 runs along the side with the Gymnasium, IA and TR buildings. Alley 68 of Lane 41, Keelung Road Section 4 runs along the back of campus, where the Back Gate and the student dormitories are. Lane 41 and Lane 73 of Keelung Road Section 4 run along the side with the EE, T2, E2 and IB buildings. Along Keelung Road, the Lane 155 end leads towards Keelung and the Lane 73 end leads towards Gongguan.\n\nTaiwan Tech Industry 4.0 Implementation Center (工業4.0中心)\nType: research center.\nLocation: The Taiwan Tech Industry 4.0 Implementation Center is outside the main campus across Lane 41, near Taipei Municipal Minzu Junior High School.\n\nGong Guan Elementary School (公館國小)\nType: neighbouring place outside the campus.\nLocation: Gong Guan Elementary School is across Alley 68, behind the campus near the faculty dormitories.\n\nMilitary Base (軍營)\nType: neighbouring place outside the campus.\nLocation: A military base is behind the campus, next to the graduate student parking lot at Alley 68 and Lane 41.\n\nTaipei Municipal Minzu Junior High School (民族國中)\nType: neighbouring place outside the campus.\n"
+  ],
+  [
+   "sources",
+   "building_10_MA",
+   "Source: Official Taiwan Tech campus layout map (國立臺灣科技大學校園平面配置圖, Layout of Taiwan Tech), read by the project team on 2026-11-15.\n\nManagement Building (管理大樓)\nType: academic building, number 10 on the campus map, building code MA.\nLocation: MA is part of the EE-MA-T2 complex on the Lane 41 side of campus. It is the wing facing the central lawn, connected to EE at the Alley 68 end and to T2 through a middle link.\nUnits in Management Building:\n- College of Management (管理學院)\n- Department of Industrial Management (工業管理系)\n- Department of Business Administration (企業管理系)\n- Department of Information Management (資訊管理系)\n- Graduate Institute of Management (管理研究所)\n"
+  ],
+  [
+   "sources",
+   "campus_surroundings",
+   "ong Guan Elementary School (公館國小)\nType: neighbouring place outside the campus.\nLocation: Gong Guan Elementary School is across Alley 68, behind the campus near the faculty dormitories.\n\nMilitary Base (軍營)\nType: neighbouring place outside the campus.\nLocation: A military base is behind the campus, next to the graduate student parking lot at Alley 68 and Lane 41.\n\nTaipei Municipal Minzu Junior High School (民族國中)\nType: neighbouring place outside the campus.\nLocation: Taipei Municipal Minzu Junior High School is across Lane 41 from the EE and T2 buildings.\n\nTaiwan Power Company Taipei Branch (臺電臺北市區營業處)\nType: neighbouring place outside the campus.\nLocation: The Taiwan Power Company Taipei Branch is across Lane 73 from the IB building.\n\nNTU Cancer Center (臺大醫院癌症醫療中心)\nType: neighbouring place outside the campus.\nLocation: The NTU Cancer Center is across Lane 155 from the Gymnasium and the IA building.\n\nNTU Veterinary Hospital (臺大動物醫院)\nType: neighbouring place outside the campus.\nLocation: The NTU Veterinary Hospital is across Lane 155 from the TR building, near Keelung Road.\n\nThe official campus map marks 7 YouBike stations around the campus. The map may be older than the current station network, so the station list, station numbers and live bike counts come from the YouBike API, not from this file.\n\n- YouBike 2.0 station: Outside the Back Gate on Alley 68 (Alley 68, Lane 41, Keelung Rd Sec 4), named 臺灣科技大學後門 / NTUST(Back Gate) (station number 500101027). Nearby on the map: Haoyang Experimental Building, Back Gate, 2nd Student Dormitory, 3rd Faculty Dormitory.\n- YouBike 2.0 station: On Lane 41"
+  ],
+  [
+   "sources",
+   "station_500101027",
+   "Source: YouBike 2.0 Taipei real-time API (data.gov.tw dataset 137993), station list retrieved 2026-11-18. Distances are straight-line distances computed by the project team from campus map coordinates.\n\nNTUST(Back Gate) station (臺灣科技大學後門) is a YouBike 2.0 station, station number 500101027.\nNTUST(Back Gate) station is in Daan Dist. (大安區), at Aly. 68， Ln. 41， Sec. 4， Keelung Rd. (基隆路四段41巷68弄臺科帆船大樓旁).\nCampus places nearest to NTUST(Back Gate) station: Haoyang Experimental Building (浩揚實驗大樓), about 20 m; EE Building (電資館), about 20 m; 3rd Faculty Dormitory (職務三舍), about 30 m.\nThe campus gate nearest to NTUST(Back Gate) station is the Back Gate (Haoyang side), about 40 m.\nA landmark outside campus near NTUST(Back Gate) station: Military Base (軍營), about 80 m.\nOn the official campus map, NTUST(Back Gate) station is marked outside the Back Gate on Alley 68.\nTypical weekday pattern (from 34 snapshots on 4 weekdays, 2026-11-17 to 2026-11-20): NTUST(Back Gate) station usually has at least 3 bikes and 3 free docks.\n"
+  ]
+ ],
+ "seconds": 74.83957089995965,
+ "graph_context": {
+  "entities": [
+   "EE BUILDING",
+   "EE",
+   "BACK GATE",
+   "BACK GATE (HAOYANG SIDE)",
+   "MAIN GATE",
+   "MAIN_GATE",
+   "HAOYANG EXPERIMENTAL BUILDING",
+   "LANE 41 OF KEELUNG ROAD SECTION 4",
+   "IB BUILDING",
+   "MANAGEMENT BUILDING",
+   "ALLEY 68",
+   "INTERNATIONAL HOUSE 2",
+   "SECOND STUDENT DORMITORY",
+   "NTUST(BACK GATE) STATION",
+   "FIRST ACADEMIC BUILDING",
+   "LANE 155",
+   "RESEARCH BUILDING",
+   "IB",
+   "AD"
+  ],
+  "relationships": [
+   [
+    "EE BUILDING",
+    "BACK GATE"
+   ],
+   [
+    "EE BUILDING",
+    "HAOYANG EXPERIMENTAL BUILDING"
+   ],
+   [
+    "HAOYANG EXPERIMENTAL BUILDING",
+    "BACK GATE (HAOYANG SIDE)"
+   ],
+   [
+    "EE BUILDING",
+    "LANE 41 OF KEELUNG ROAD SECTION 4"
+   ],
+   [
+    "LANE 41 OF KEELUNG ROAD SECTION 4",
+    "IB BUILDING"
+   ],
+   [
+    "IB BUILDING",
+    "MAIN GATE"
+   ],
+   [
+    "EE",
+    "MANAGEMENT BUILDING"
+   ],
+   [
+    "MANAGEMENT BUILDING",
+    "ALLEY 68"
+   ],
+   [
+    "ALLEY 68",
+    "BACK GATE"
+   ],
+   [
+    "EE BUILDING",
+    "ALLEY 68"
+   ],
+   [
+    "BACK GATE",
+    "HAOYANG EXPERIMENTAL BUILDING"
+   ],
+   [
+    "BACK GATE",
+    "INTERNATIONAL HOUSE 2"
+   ],
+   [
+    "BACK GATE (HAOYANG SIDE)",
+    "SECOND STUDENT DORMITORY"
+   ],
+   [
+    "BACK GATE (HAOYANG SIDE)",
+    "NTUST(BACK GATE) STATION"
+   ],
+   [
+    "MAIN GATE",
+    "FIRST ACADEMIC BUILDING"
+   ],
+   [
+    "MAIN GATE",
+    "LANE 155"
+   ],
+   [
+    "MAIN GATE",
+    "RESEARCH BUILDING"
+   ],
+   [
+    "MAIN_GATE",
+    "IB"
+   ],
+   [
+    "MAIN_GATE",
+    "AD"
+   ]
+  ],
+  "reports": [],
+  "sources": 6
+ },
+ "context": {
+  "sources": [
+   {
+    "id": "11",
+    "text": "Source: Official Taiwan Tech campus layout map (國立臺灣科技大學校園平面配置圖, Layout of Taiwan Tech), read by the project team on 2026-11-15.\n\nEE Building (電資館)\nType: academic building, number 11 on the campus map, building code EE.\nLocation: EE is the long building along the Alley 68 side of campus, next to the Haoyang Experimental Building and the Back Gate. It forms the back edge of the EE-MA-T2 complex.\nUnits in EE Building:\n- Department of Electronic Engineering (電子工程系)\n- Department of Electrical Engineering (電機工程系)\n- Graduate Institute of Electro-Optical Engineering (光電工程研究所)\n",
+    "doc": "building_11_EE"
+   },
+   {
+    "id": "37",
+    "text": "Source: Official Taiwan Tech campus layout map (國立臺灣科技大學校園平面配置圖, Layout of Taiwan Tech), read by the project team on 2026-11-15.\n\nGates, parking, shuttle buses and services at Taiwan Tech\n\nGraduate Student Parking Lot (碩博士停車場)\nType: parking, number 25 on the campus map.\nLocation: The graduate student parking lot is outside the campus wall at the corner of Alley 68 and Lane 41, next to a military base. The map marks it as car parking.\n\nMain Gate (大門)\nType: campus gate.\nLocation: The Main Gate is on Keelung Road Section 4, between the Library and the IB building. A security post stands beside it.\n\nBack Gate (Haoyang side) (後門)\nType: campus gate.\nLocation: The Back Gate on Alley 68 is between the 2nd Student Dormitory and the Haoyang Experimental Building. The official map shows a YouBike 2.0 station just outside it.\n\nBack Gate (dormitory side) (後門（宿舍側）)\nType: campus gate.\nLocation: A second Back Gate is near the 1st Student Dormitory and International House 2, at the end of the path that passes T3.\n\nUnderground Parking Entrance (地下停車場入口)\nType: parking.\nLocation: The entrance to the underground car park is on the Lane 41 and Lane 73 side of campus, between E2 and the IB building, next to a security post.\n\nLane 155 Parking Lot (停車場（研揚大樓旁）)\nType: parking.\nLocation: A parking lot is on the Lane 155 side next to the TR building, with a security post at its entrance. The map shows car and scooter parking signs on Lane 155 here.\n\nScooter Parking (Keelung Road front) (機車停車",
+    "doc": "gates_parking_and_services"
+   },
+   {
+    "id": "17",
+    "text": "Source: Official Taiwan Tech campus layout map (國立臺灣科技大學校園平面配置圖, Layout of Taiwan Tech), read by the project team on 2026-11-15.\n\nTaiwan Tech campus surroundings and YouBike stations on the official map\n\nNational Taiwan University of Science and Technology (Taiwan Tech, NTUST) is at No. 43, Keelung Road Section 4, Da'an District, Taipei 10607. On the official campus map the campus is bounded by four roads. Keelung Road Section 4 runs along the front of campus, where the Main Gate is. Lane 155 of Keelung Road Section 3 runs along the side with the Gymnasium, IA and TR buildings. Alley 68 of Lane 41, Keelung Road Section 4 runs along the back of campus, where the Back Gate and the student dormitories are. Lane 41 and Lane 73 of Keelung Road Section 4 run along the side with the EE, T2, E2 and IB buildings. Along Keelung Road, the Lane 155 end leads towards Keelung and the Lane 73 end leads towards Gongguan.\n\nTaiwan Tech Industry 4.0 Implementation Center (工業4.0中心)\nType: research center.\nLocation: The Taiwan Tech Industry 4.0 Implementation Center is outside the main campus across Lane 41, near Taipei Municipal Minzu Junior High School.\n\nGong Guan Elementary School (公館國小)\nType: neighbouring place outside the campus.\nLocation: Gong Guan Elementary School is across Alley 68, behind the campus near the faculty dormitories.\n\nMilitary Base (軍營)\nType: neighbouring place outside the campus.\nLocation: A military base is behind the campus, next to the graduate student parking lot at Alley 68 and Lane 41.\n\nTaipei Municipal Minzu Junior High School (民族國中)\nType: neighbouring place outside the campus.\n",
+    "doc": "campus_surroundings"
+   },
+   {
+    "id": "10",
+    "text": "Source: Official Taiwan Tech campus layout map (國立臺灣科技大學校園平面配置圖, Layout of Taiwan Tech), read by the project team on 2026-11-15.\n\nManagement Building (管理大樓)\nType: academic building, number 10 on the campus map, building code MA.\nLocation: MA is part of the EE-MA-T2 complex on the Lane 41 side of campus. It is the wing facing the central lawn, connected to EE at the Alley 68 end and to T2 through a middle link.\nUnits in Management Building:\n- College of Management (管理學院)\n- Department of Industrial Management (工業管理系)\n- Department of Business Administration (企業管理系)\n- Department of Information Management (資訊管理系)\n- Graduate Institute of Management (管理研究所)\n",
+    "doc": "building_10_MA"
+   },
+   {
+    "id": "18",
+    "text": "ong Guan Elementary School (公館國小)\nType: neighbouring place outside the campus.\nLocation: Gong Guan Elementary School is across Alley 68, behind the campus near the faculty dormitories.\n\nMilitary Base (軍營)\nType: neighbouring place outside the campus.\nLocation: A military base is behind the campus, next to the graduate student parking lot at Alley 68 and Lane 41.\n\nTaipei Municipal Minzu Junior High School (民族國中)\nType: neighbouring place outside the campus.\nLocation: Taipei Municipal Minzu Junior High School is across Lane 41 from the EE and T2 buildings.\n\nTaiwan Power Company Taipei Branch (臺電臺北市區營業處)\nType: neighbouring place outside the campus.\nLocation: The Taiwan Power Company Taipei Branch is across Lane 73 from the IB building.\n\nNTU Cancer Center (臺大醫院癌症醫療中心)\nType: neighbouring place outside the campus.\nLocation: The NTU Cancer Center is across Lane 155 from the Gymnasium and the IA building.\n\nNTU Veterinary Hospital (臺大動物醫院)\nType: neighbouring place outside the campus.\nLocation: The NTU Veterinary Hospital is across Lane 155 from the TR building, near Keelung Road.\n\nThe official campus map marks 7 YouBike stations around the campus. The map may be older than the current station network, so the station list, station numbers and live bike counts come from the YouBike API, not from this file.\n\n- YouBike 2.0 station: Outside the Back Gate on Alley 68 (Alley 68, Lane 41, Keelung Rd Sec 4), named 臺灣科技大學後門 / NTUST(Back Gate) (station number 500101027). Nearby on the map: Haoyang Experimental Building, Back Gate, 2nd Student Dormitory, 3rd Faculty Dormitory.\n- YouBike 2.0 station: On Lane 41",
+    "doc": "campus_surroundings"
+   },
+   {
+    "id": "45",
+    "text": "Source: YouBike 2.0 Taipei real-time API (data.gov.tw dataset 137993), station list retrieved 2026-11-18. Distances are straight-line distances computed by the project team from campus map coordinates.\n\nNTUST(Back Gate) station (臺灣科技大學後門) is a YouBike 2.0 station, station number 500101027.\nNTUST(Back Gate) station is in Daan Dist. (大安區), at Aly. 68， Ln. 41， Sec. 4， Keelung Rd. (基隆路四段41巷68弄臺科帆船大樓旁).\nCampus places nearest to NTUST(Back Gate) station: Haoyang Experimental Building (浩揚實驗大樓), about 20 m; EE Building (電資館), about 20 m; 3rd Faculty Dormitory (職務三舍), about 30 m.\nThe campus gate nearest to NTUST(Back Gate) station is the Back Gate (Haoyang side), about 40 m.\nA landmark outside campus near NTUST(Back Gate) station: Military Base (軍營), about 80 m.\nOn the official campus map, NTUST(Back Gate) station is marked outside the Back Gate on Alley 68.\nTypical weekday pattern (from 34 snapshots on 4 weekdays, 2026-11-17 to 2026-11-20): NTUST(Back Gate) station usually has at least 3 bikes and 3 free docks.\n",
+    "doc": "station_500101027"
+   }
+  ],
+  "relationships": [
+   {
+    "id": "88",
+    "source": "EE BUILDING",
+    "target": "BACK GATE",
+    "description": "EE Building is located next to the Back Gate along Alley 68"
+   },
+   {
+    "id": "87",
+    "source": "EE BUILDING",
+    "target": "HAOYANG EXPERIMENTAL BUILDING",
+    "description": "EE Building is located next to the Haoyang Experimental Building along Alley 68"
+   },
+   {
+    "id": "312",
+    "source": "HAOYANG EXPERIMENTAL BUILDING",
+    "target": "BACK GATE (HAOYANG SIDE)",
+    "description": "The Back Gate (Haoyang side) is located between the 2nd Student Dormitory and the Haoyang Experimental Building on Alley 68"
+   },
+   {
+    "id": "146",
+    "source": "EE BUILDING",
+    "target": "LANE 41 OF KEELUNG ROAD SECTION 4",
+    "description": "The EE building is located along Lane 41 of Keelung Road Section 4"
+   },
+   {
+    "id": "149",
+    "source": "LANE 41 OF KEELUNG ROAD SECTION 4",
+    "target": "IB BUILDING",
+    "description": "The IB building is located along Lane 41 of Keelung Road Section 4"
+   },
+   {
+    "id": "311",
+    "source": "IB BUILDING",
+    "target": "MAIN GATE",
+    "description": "The Main Gate is located between the Library and the IB building on Keelung Road Section 4"
+   },
+   {
+    "id": "79",
+    "source": "EE",
+    "target": "MANAGEMENT BUILDING",
+    "description": "The Management Building is connected to the EE building at Alley 68"
+   },
+   {
+    "id": "82",
+    "source": "MANAGEMENT BUILDING",
+    "target": "ALLEY 68",
+    "description": "The Management Building connects to the EE building at Alley 68"
+   },
+   {
+    "id": "92",
+    "source": "ALLEY 68",
+    "target": "BACK GATE",
+    "description": "BACK GATE and ALLEY 68 are interconnected elements within the campus infrastructure. The BACK GATE is situated along ALLEY 68, which serves as a key access corridor connecting various buildings. Specifically, the gate…"
+   },
+   {
+    "id": "89",
+    "source": "EE BUILDING",
+    "target": "ALLEY 68",
+    "description": "EE Building is situated along Alley 68 on the campus"
+   },
+   {
+    "id": "132",
+    "source": "BACK GATE",
+    "target": "HAOYANG EXPERIMENTAL BUILDING",
+    "description": "The Haoyang Experimental Building is located next to the Back Gate on Alley 68"
+   },
+   {
+    "id": "214",
+    "source": "BACK GATE",
+    "target": "INTERNATIONAL HOUSE 2",
+    "description": "International House 2 is near the dormitory-side Back Gate"
+   },
+   {
+    "id": "313",
+    "source": "BACK GATE (HAOYANG SIDE)",
+    "target": "SECOND STUDENT DORMITORY",
+    "description": "The Back Gate (Haoyang side) is located between the 2nd Student Dormitory and the Haoyang Experimental Building on Alley 68"
+   },
+   {
+    "id": "397",
+    "source": "BACK GATE (HAOYANG SIDE)",
+    "target": "NTUST(BACK GATE) STATION",
+    "description": "The Back Gate (Haoyang side) is located about 40 meters from the NTUST(Back Gate) station"
+   },
+   {
+    "id": "66",
+    "source": "MAIN GATE",
+    "target": "FIRST ACADEMIC BUILDING",
+    "description": "The First Academic Building is located near the Main Gate on the Lane 155 side of Keelung Road"
+   },
+   {
+    "id": "356",
+    "source": "MAIN GATE",
+    "target": "LANE 155",
+    "description": "The Main Gate is located on Lane 155 at Taiwan Tech campus"
+   },
+   {
+    "id": "98",
+    "source": "MAIN GATE",
+    "target": "RESEARCH BUILDING",
+    "description": "The Research Building is located on the Lane 155 side of the Main Gate"
+   },
+   {
+    "id": "198",
+    "source": "MAIN_GATE",
+    "target": "IB",
+    "description": "IB is located near the Main Gate on Keelung Road Section 4"
+   },
+   {
+    "id": "199",
+    "source": "MAIN_GATE",
+    "target": "AD",
+    "description": "AD is a landmark located near the Main Gate on Keelung Road Section 4"
+   }
+  ],
+  "entities": [
+   {
+    "entity": "EE BUILDING"
+   },
+   {
+    "entity": "EE"
+   },
+   {
+    "entity": "BACK GATE"
+   },
+   {
+    "entity": "BACK GATE (HAOYANG SIDE)"
+   },
+   {
+    "entity": "MAIN GATE"
+   },
+   {
+    "entity": "MAIN_GATE"
+   },
+   {
+    "entity": "HAOYANG EXPERIMENTAL BUILDING"
+   },
+   {
+    "entity": "LANE 41 OF KEELUNG ROAD SECTION 4"
+   },
+   {
+    "entity": "IB BUILDING"
+   },
+   {
+    "entity": "MANAGEMENT BUILDING"
+   },
+   {
+    "entity": "ALLEY 68"
+   },
+   {
+    "entity": "INTERNATIONAL HOUSE 2"
+   },
+   {
+    "entity": "SECOND STUDENT DORMITORY"
+   },
+   {
+    "entity": "NTUST(BACK GATE) STATION"
+   },
+   {
+    "entity": "FIRST ACADEMIC BUILDING"
+   },
+   {
+    "entity": "LANE 155"
+   },
+   {
+    "entity": "RESEARCH BUILDING"
+   },
+   {
+    "entity": "IB"
+   },
+   {
+    "entity": "AD"
+   }
+  ],
+  "facts": [
+   "The nearest campus gate to EE Building is the Back Gate (Haoyang side), about 55 m.",
+   "NTUST(Back Gate) station is about 25 m from EE Building in a straight line (the nearest). Its nearest campus gate is the Back Gate (Haoyang side), about 40 m, the same gate that is nearest to EE Building. On the campus map it is marked outside the Back Gate on Alley 68. Landmark near it: Military Base (軍營), about 80 m. In the weekday snapshots it was not short of bikes or free docks in any sampled hour."
+  ]
+ },
+ "route": {
+  "places": [
+   "EE Building"
+  ],
+  "hour": null,
+  "returning": false,
+  "campus_edges": [
+   [
+    "EE Building",
+    "Back Gate (Haoyang side)",
+    "nearest gate, about 55 m"
+   ],
+   [
+    "NTUST(Back Gate) station",
+    "Back Gate (Haoyang side)",
+    "nearest gate, about 40 m"
+   ],
+   [
+    "EE Building",
+    "NTUST(Back Gate) station",
+    "about 25 m"
+   ]
+  ]
+ },
+ "walk": null,
+ "place_card": {
+  "name": "EE Building",
+  "name_zh": "電資館",
+  "code": "EE",
+  "map_no": "11",
+  "category": "academic",
+  "about": "EE is the long building along the Alley 68 side of campus, next to the Haoyang Experimental Building and the Back Gate.",
+  "units": [
+   "Department of Electronic Engineering",
+   "Department of Electrical Engineering",
+   "Graduate Institute of Electro-Optical Engineering"
+  ],
+  "photo": {
+   "file": "D:\\youbike\\campus-youbike-guide\\data\\photos\\ee.jpg",
+   "credit": "Photo: team, Nov 2026"
+  },
+  "panorama": {
+   "id": "A08",
+   "name": "Back Gate station",
+   "url": "https://livetour.istaging.com/86265848-08c9-4adf-a1e2-3fb985c62184?index=8",
+   "metres": 25
+  }
+ },
+ "tour_start": "A08",
+ "here": null,
+ "ablation": null,
+ "prompt_tokens": 3115,
+ "completion_tokens": 20,
+ "recorded": "2026-12-05T15:57"
+}

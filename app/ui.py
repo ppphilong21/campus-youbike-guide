@@ -383,10 +383,11 @@ def hero_left(res, meta_by_sno):
     warn = ""
     if not live:
         warn = '<div class="yb-warn">Live counts are unavailable right now. Check the YouBike app before you go.</div>'
+    elif card.get("active") is False:   # checked first: a station out of service also reports 0 bikes
+        warn = ('<div class="yb-warn">This station is marked as out of service in the live YouBike data '
+                '(no reason is given). Use one of the stations below.</div>')
     elif card["bikes"] == 0:
         warn = '<div class="yb-warn">No bikes here right now. The stations below are the next closest.</div>'
-    elif card.get("active") is False:
-        warn = '<div class="yb-warn">This station is marked as not in service.</div>'
     actions = tour_button(card)
     lead = tour_lead_html(card, res.get("place", ""))
     if not card.get("tour_from"):
@@ -414,7 +415,9 @@ def map_legend():
         f'<span><i class="yb-dot" style="background:{c}"></i>{t}</span>' for t, c in items) + "</div>"
 
 
-def other_stations(cards):
+def other_stations(cards, heading=True):
+    """Station cards in a grid; heading=False for the folded list under an answer that is not about
+    stations."""
     if not cards:
         return ""
     items = []
@@ -434,9 +437,9 @@ def other_stations(cards):
             f'<b>{c["free_docks"] if live else "–"}</b></div></div>'
             f'<div class="yb-bar"><i style="width:{fill:.0f}%;background:{bike_color(c.get("bikes"))}"></i></div>'
             f'<div class="yb-updated">{"Updated " + _updated(c.get("updated")) if _updated(c.get("updated")) else "No live data"}{tour}</div></div>')
-    return ('<div class="yb-section"><div><h3>Other nearby stations</h3><p>Backup options if the main station is '
-            'empty or full.</p></div><p>Sorted by distance</p></div>'
-            f'<div class="yb-grid">{"".join(items)}</div>')
+    head = ('<div class="yb-section"><div><h3>Other nearby stations</h3><p>Backup options if the main station is '
+            'empty or full.</p></div><p>Sorted by distance</p></div>') if heading else ""
+    return f'{head}<div class="yb-grid">{"".join(items)}</div>'
 
 
 # ---------- answer ----------
@@ -495,7 +498,7 @@ def place_card_html(card, kicker="Place in your question"):
     if pano and pano.get("url"):
         view = (f'<a class="yb-btn" href="{esc(pano["url"])}" target="_blank" rel="noopener">{TOUR_SVG} See it in 360° ↗</a>')
     elif pano:
-        view = (f'<span class="yb-btn off" title="Add the panorama link to data/walkway_nodes.csv (tour_url)">'
+        view = (f'<span class="yb-btn off" title="No 360° view of this spot yet">'
                 f'{TOUR_SVG} 360° view · coming soon</span>')
     else:
         view = ""
@@ -577,3 +580,66 @@ def sources_html(sources, limit=420):
         body = text[:limit] + ("…" if len(text) > limit else "")
         out.append(f'<div class="yb-src"><small>{esc(label)}</small><b>{esc(title)}</b><p>{esc(body)}</p></div>')
     return "".join(out)
+
+
+# ---------------------------------------------------------------- zoomable picture
+ZOOM_PAGE = """<!doctype html><html><head><meta charset="utf-8"><style>
+html,body{margin:0;height:100%;font-family:system-ui,-apple-system,Segoe UI,Arial,sans-serif}
+#vp{position:relative;width:100%;height:100%;overflow:hidden;background:#fff;border:1px solid #e3e8ef;
+    border-radius:10px;cursor:grab;touch-action:none;box-sizing:border-box}
+#vp.drag{cursor:grabbing}
+#im{position:absolute;left:0;top:0;transform-origin:0 0;user-select:none;-webkit-user-drag:none;max-width:none}
+#bar{position:absolute;right:10px;top:10px;display:flex;gap:6px;align-items:center;z-index:2}
+#bar button{min-width:34px;height:32px;border:1px solid #c5ced9;border-radius:8px;background:#fff;color:#0e2a47;
+    font-size:16px;cursor:pointer;padding:0 9px}
+#bar button:hover{background:#eef3f9}
+#pct{font-size:12px;color:#5b6b80;min-width:42px;text-align:right}
+#hint{position:absolute;left:10px;bottom:8px;font-size:12px;color:#5b6b80;background:rgba(255,255,255,.85);
+    padding:2px 6px;border-radius:6px}
+</style></head><body>
+<div id="vp"><img id="im" alt="__ALT__" src="__SRC__" draggable="false">
+<div id="bar"><span id="pct"></span><button id="zo" title="Zoom out">&minus;</button>
+<button id="zi" title="Zoom in">+</button><button id="ft" title="Fit to frame">Fit</button>
+<button id="fs" title="Full screen">&#x26F6;</button></div>
+<div id="hint">Scroll or +/&minus; to zoom &middot; drag to move &middot; double-click to fit</div></div>
+<script>
+(function(){
+  var vp=document.getElementById('vp'), im=document.getElementById('im'), pct=document.getElementById('pct');
+  var s=1,x=0,y=0,fitS=1,touched=false,drag=null;
+  function apply(){im.style.transform='translate('+x+'px,'+y+'px) scale('+s+')';pct.textContent=Math.round(s*100)+'%';}
+  function fit(){var W=vp.clientWidth,H=vp.clientHeight,w=im.naturalWidth||1,h=im.naturalHeight||1;
+    if(!W||!H)return; fitS=Math.min(W/w,H/h); s=fitS; x=(W-w*s)/2; y=(H-h*s)/2; touched=false; apply();}
+  function zoomAt(f,cx,cy){var ns=Math.min(Math.max(s*f,fitS*0.5),Math.max(fitS*12,4));
+    x=cx-(cx-x)*ns/s; y=cy-(cy-y)*ns/s; s=ns; touched=true; apply();}
+  function center(f){zoomAt(f,vp.clientWidth/2,vp.clientHeight/2);}
+  vp.addEventListener('wheel',function(e){e.preventDefault();var r=vp.getBoundingClientRect();
+    zoomAt(e.deltaY<0?1.15:1/1.15,e.clientX-r.left,e.clientY-r.top);},{passive:false});
+  vp.addEventListener('pointerdown',function(e){if(e.target.tagName==='BUTTON')return;
+    drag={px:e.clientX,py:e.clientY,x:x,y:y};vp.classList.add('drag');vp.setPointerCapture(e.pointerId);});
+  vp.addEventListener('pointermove',function(e){if(!drag)return;x=drag.x+e.clientX-drag.px;y=drag.y+e.clientY-drag.py;
+    touched=true;apply();});
+  function up(){drag=null;vp.classList.remove('drag');}
+  vp.addEventListener('pointerup',up); vp.addEventListener('pointercancel',up);
+  vp.addEventListener('dblclick',function(e){if(e.target.tagName!=='BUTTON')fit();});
+  document.getElementById('zi').onclick=function(){center(1.3);};
+  document.getElementById('zo').onclick=function(){center(1/1.3);};
+  document.getElementById('ft').onclick=fit;
+  document.getElementById('fs').onclick=function(){
+    if(document.fullscreenElement){document.exitFullscreen();}else if(vp.requestFullscreen){vp.requestFullscreen();}};
+  document.addEventListener('fullscreenchange',function(){setTimeout(fit,60);});
+  if(im.complete)fit(); im.addEventListener('load',fit);
+  if('ResizeObserver' in window){new ResizeObserver(function(){if(!touched)fit();}).observe(vp);}
+  setTimeout(function(){if(!touched)fit();},400);
+})();
+</script></body></html>"""
+
+
+def zoom_html(path, alt=""):
+    """A picture with zoom in/out (buttons, mouse wheel), drag to move, fit and full screen,
+    as one self-contained HTML page (the image is inlined, so it works offline)."""
+    import base64
+    from pathlib import Path as _P
+    f = _P(path)
+    mime = {".svg": "image/svg+xml", ".png": "image/png", ".jpg": "image/jpeg", ".jpeg": "image/jpeg"}[f.suffix.lower()]
+    src = f"data:{mime};base64," + base64.b64encode(f.read_bytes()).decode("ascii")
+    return ZOOM_PAGE.replace("__SRC__", src).replace("__ALT__", esc(alt))

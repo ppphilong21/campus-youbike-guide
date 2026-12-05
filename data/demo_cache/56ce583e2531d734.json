@@ -1,0 +1,744 @@
+{
+ "question": "I need to return a bike near the IA Building around 3 pm. Which station should I use?",
+ "mode": "hybrid2",
+ "place": "IA Building",
+ "place_coords": [
+  25.014504,
+  121.543463
+ ],
+ "stations": [
+  {
+   "sno": "500101028",
+   "name": "NTU Cancer Center",
+   "name_zh": "臺大醫學院附設癌醫中心",
+   "distance_m": 45,
+   "bikes": 0,
+   "free_docks": 19,
+   "active": true,
+   "updated": "2026-12-05 15:52:02",
+   "tour_url": "https://livetour.istaging.com/86265848-08c9-4adf-a1e2-3fb985c62184?index=13",
+   "lat": 25.01426,
+   "lng": 121.54382,
+   "tour_from": {
+    "id": "A13",
+    "name": "Cancer Center station"
+   },
+   "tour_path": [
+    "A13"
+   ]
+  },
+  {
+   "sno": "500101034",
+   "name": "NTU Veterinary Hospital",
+   "name_zh": "臺大動物醫院前",
+   "distance_m": 150,
+   "bikes": 4,
+   "free_docks": 14,
+   "active": true,
+   "updated": "2026-12-05 15:52:02",
+   "tour_url": "",
+   "lat": 25.01576,
+   "lng": 121.54291
+  },
+  {
+   "sno": "500101024",
+   "name": "NTUST(Main Gate)",
+   "name_zh": "臺灣科技大學正門",
+   "distance_m": 206,
+   "bikes": 9,
+   "free_docks": 40,
+   "active": true,
+   "updated": "2026-12-05 15:52:02",
+   "tour_url": "https://livetour.istaging.com/86265848-08c9-4adf-a1e2-3fb985c62184?index=13",
+   "lat": 25.01451,
+   "lng": 121.54142,
+   "tour_from": {
+    "id": "A13",
+    "name": "Cancer Center station"
+   },
+   "tour_path": [
+    "A13",
+    "A12",
+    "A11",
+    "A10",
+    "A09",
+    "A03",
+    "A01",
+    "A02"
+   ]
+  },
+  {
+   "sno": "500119051",
+   "name": "NTU Parking lot(Motorcycle)",
+   "name_zh": "臺大立體機車停車場",
+   "distance_m": 208,
+   "bikes": 6,
+   "free_docks": 21,
+   "active": true,
+   "updated": "2026-12-05 15:52:02",
+   "tour_url": "",
+   "lat": 25.01616,
+   "lng": 121.54251
+  }
+ ],
+ "live_error": null,
+ "notes": [],
+ "answer": "**Station:** NTU Cancer Center station, about 45 m from the IA Building.  \n**Why:** It is directly opposite the IA Building on Lane 155, as marked on the campus map [Relationships (176)]; the IA Building is situated along Lane 155, and the NTU Cancer Center is across Lane 155 from it [Sources (6)]; the station is near the IA Cafeteria (about 40 m) and the Gymnasium (about 50 m), making it easily accessible [Sources (46)]. In our snapshots between 15:00–16:00 on weekdays, the station had a median of only 2 free docks, indicating it was often short of free docks [Facts (F2)].  \n**Backup:** NTU Veterinary Hospital station, about 150 m from the IA Building. It is near the TR Building and the Athletic Field, and has a median of 7.5 free docks in our snapshots during the same time, meaning it was not short of bikes [Facts (F3)]. However, it is farther from the IA Building and not directly adjacent. This station is better if you are near the TR Building or Athletic Field and need a bike with more availability.  \n\nNote: The data on bike availability comes from snapshots between 15:00–18:00 and 21:00–00:00 on weekdays (17 Nov to 04 Dec 2026), and only these hours have sufficient data. No information is known about other hours. [Facts (F6)]",
+ "sources": [
+  [
+   "facts",
+   "F1",
+   "The nearest campus gate to IA Building is the Back Gate (dormitory side), about 141 m."
+  ],
+  [
+   "facts",
+   "F2",
+   "NTU Cancer Center station is about 45 m from IA Building in a straight line (the nearest). Its nearest campus gate is the Back Gate (dormitory side), about 130 m, the same gate that is nearest to IA Building. On the campus map it is marked on Lane 155, opposite the Gymnasium and IA. Landmark near it: NTU Cancer Center (臺大醫院癌症醫療中心), about 50 m. Between 15:00-16:00 on weekdays, 8 snapshots of NTU Cancer Center station on 4 days (17 Nov, 18 Nov, 23 Nov, 04 Dec) had a median of 2 free docks: in these snapshots it was often short of free docks (fewer than 3)."
+  ],
+  [
+   "facts",
+   "F3",
+   "NTU Veterinary Hospital station is about 150 m from IA Building in a straight line (number 2 by distance). Its nearest campus gate is the Back Gate (dormitory side), about 280 m, the same gate that is nearest to IA Building. On the campus map it is marked on Lane 155, near the TR building. Landmark near it: NTU Veterinary Hospital (臺大動物醫院), about 60 m. Between 15:00-16:00 on weekdays, 8 snapshots of NTU Veterinary Hospital station on 4 days (17 Nov, 18 Nov, 23 Nov, 04 Dec) had a median of 7.5 free docks: in these snapshots it was not short of free docks."
+  ],
+  [
+   "facts",
+   "F4",
+   "NTUST(Main Gate) station is about 206 m from IA Building in a straight line (number 3 by distance). Its nearest campus gate is the Main Gate, about 120 m. On the campus map it is marked on Keelung Road in front of T1 and RB. Between 15:00-16:00 on weekdays, 8 snapshots of NTUST(Main Gate) station on 4 days (17 Nov, 18 Nov, 23 Nov, 04 Dec) had a median of 14.5 free docks: in these snapshots it was not short of free docks."
+  ],
+  [
+   "facts",
+   "F5",
+   "NTU Parking lot(Motorcycle) station is about 208 m from IA Building in a straight line (number 4 by distance). Its nearest campus gate is the Back Gate (dormitory side), about 330 m, the same gate that is nearest to IA Building. Landmark near it: NTU Veterinary Hospital (臺大動物醫院), about 120 m. Between 15:00-16:00 on weekdays, 8 snapshots of NTU Parking lot(Motorcycle) station on 4 days (17 Nov, 18 Nov, 23 Nov, 04 Dec) had a median of 18.5 free docks: in these snapshots it was not short of free docks."
+  ],
+  [
+   "facts",
+   "F6",
+   "The bike patterns come from snapshots of the stations on 6 weekdays (17 Nov to 04 Dec 2026). Only these hours have enough snapshots (at least 3 on 2 days) to say anything: 15:00-18:00, 21:00-00:00. Nothing is known about the other hours."
+  ],
+  [
+   "relationships",
+   "IA BUILDING -> GYMNASIUM",
+   "The IA building runs along the Lane 155 edge of the Gymnasium"
+  ],
+  [
+   "relationships",
+   "GYMNASIUM -> YOUBIKE2.0_NTU CANCER CENTER",
+   "Gymnasium is located near the YouBike2.0_NTU CANCER CENTER station"
+  ],
+  [
+   "relationships",
+   "IA BUILDING -> NTU CANCER CENTER",
+   "The NTU Cancer Center is located across Lane 155 from the IA building"
+  ],
+  [
+   "relationships",
+   "IA BUILDING -> LANE 155",
+   "The IA Building is situated along Lane 155 (Keelung Road Section 3) on the National Taiwan University of Science and Technology (NTU) campus. This positioning places the IA Building directly on the designated lane,…"
+  ],
+  [
+   "relationships",
+   "LANE 155 -> TR BUILDING",
+   "The TR Building is located along Lane 155 at the corner of Keelung Road>"
+  ],
+  [
+   "relationships",
+   "TR BUILDING -> NTU VETERINARY HOSPITAL STATION",
+   "NTU Veterinary Hospital Station and the TR Building are two distinct points on the National Taiwan University (NTU) campus, both situated within the official campus map. NTU Veterinary Hospital Station is specifically…"
+  ],
+  [
+   "relationships",
+   "LANE 155 -> NTU VETERINARY HOSPITAL",
+   "The NTU Veterinary Hospital is located across Lane 155 from the TR Building>"
+  ],
+  [
+   "relationships",
+   "LANE 155 -> ATHLETIC FIELD",
+   "The Athletic Field is situated at the intersection of Keelung Road and Lane 155, and is also located adjacent to the TR Building along Lane 155. This positioning suggests that the Athletic Field is positioned at a key…"
+  ],
+  [
+   "relationships",
+   "ATHLETIC FIELD -> YOUBIKE2.0_NTUST_MAIN_GATE",
+   "Athletic Field is located near the YouBike2.0_NTUST_MAIN_GATE station"
+  ],
+  [
+   "relationships",
+   "LANE 155 -> MAIN GATE",
+   "The Main Gate is located on Lane 155 at Taiwan Tech campus"
+  ],
+  [
+   "relationships",
+   "MAIN GATE -> NTUST(MAIN GATE) STATION",
+   "The Main Gate is the campus gate nearest to NTUST(Main Gate) station, about 120 meters away"
+  ],
+  [
+   "relationships",
+   "IA -> YOUBIKE2.0_NTU CANCER CENTER",
+   "IA is located near the YouBike2.0_NTU CANCER CENTER station"
+  ],
+  [
+   "relationships",
+   "YOUBIKE2.0_NTU CANCER CENTER -> NTU CANCER CENTER",
+   "NTU Cancer Center is located near the YouBike2.0_NTU CANCER CENTER station"
+  ],
+  [
+   "relationships",
+   "BACK GATE (DORMITORY SIDE) -> INTERNATIONAL HOUSE 2",
+   "The Back Gate (dormitory side) is located near the 1st Student Dormitory and International House 2 at the end of the path that passes T3"
+  ],
+  [
+   "relationships",
+   "INTERNATIONAL HOUSE 2 -> BACK GATE",
+   "International House 2 is near the dormitory-side Back Gate"
+  ],
+  [
+   "relationships",
+   "BACK GATE -> NTU VETERINARY HOSPITAL STATION",
+   "The Back Gate is the campus gate nearest to NTU Veterinary Hospital station and is about 280 meters away"
+  ],
+  [
+   "relationships",
+   "LANE 155 -> GYMNASIUM",
+   "The Gymnasium is located across Lane 155 from the NTU Cancer Center"
+  ],
+  [
+   "relationships",
+   "LANE 155 -> NTU CANCER CENTER",
+   "The NTU Cancer Center is located across Lane 155 from the Gymnasium and the IA building"
+  ],
+  [
+   "relationships",
+   "MAIN GATE -> YOUBIKE2.0_NTUST_MAIN_GATE",
+   "Main Gate is the location of the YouBike2.0_NTUST_MAIN_GATE station"
+  ],
+  [
+   "relationships",
+   "MAIN_GATE -> IB",
+   "IB is located near the Main Gate on Keelung Road Section 4"
+  ],
+  [
+   "relationships",
+   "IB -> YOUBIKE2.0_NTUST_SIDE_GATE",
+   "YouBike2.0_NTUST_SIDE_GATE is located beside IB on Keelung Road and Lane 73"
+  ],
+  [
+   "relationships",
+   "YOUBIKE2.0_NTUST_SIDE_GATE -> YOUBIKE2.0_NTUST_MAIN_GATE",
+   "YouBike2.0_NTUST_MAIN_GATE and YouBike2.0_NTUST_SIDE_GATE are both located on Keelung Road and adjacent to IB"
+  ],
+  [
+   "relationships",
+   "IA BUILDING -> IA CAFETERIA",
+   "The IA Cafeteria is located beside the IA building"
+  ],
+  [
+   "relationships",
+   "IA BUILDING -> ADVANCED MEMBRANE MATERIALS RESEARCH CENTER",
+   "The Advanced Membrane Materials Research Center is located in the IA building"
+  ],
+  [
+   "sources",
+   "building_06_IA",
+   "Source: Official Taiwan Tech campus layout map (國立臺灣科技大學校園平面配置圖, Layout of Taiwan Tech), read by the project team on 2026-11-15.\n\nIA Building (醫揚大樓)\nType: administration building, number 6 on the campus map, building code IA.\nLocation: The IA building is a narrow building along Lane 155 (Keelung Road Section 3), between the Gymnasium and the Lane 155 parking area. The IA Cafeteria is beside it, and the NTU Cancer Center is across Lane 155.\nUnits in IA Building:\n- Advanced Membrane Materials Research Center (尖端薄膜材料研究中心)\n- IGS & NTUST AI GAME Research Center (鈊象臺科AI遊戲研發中心)\n- Digital Development Research Center (數位發展研究中心)\n- Taiwan Tech Alumni Association (國立臺灣科技大學校友總會)\n- Office of Industry-Academia Collaboration (產學營運處)\n- Business Incubator Center (創新育成中心)\n- Enterprise Service Center (企業服務中心)\n- Intellectual Property and Technology Transfer Center (智財技轉中心)\n- Taiwan Tech GLORIA (國際產學聯盟推動辦公室)\n- Wireless Communication and Electromagnetic Compatibility Research Center (無線通訊與電磁相容技術研發中心)\n- Center for IoT Innovation (物聯網創新中心)\n- Center for General Education (通識教育中心)\n- Taiwan Information Security Center (TWISC) (資通安全研究與教學中心)\n- Center for Sustainability Development and Institutional Research (永續發展與校務研究中心)\n"
+  ],
+  [
+   "sources",
+   "station_500101028",
+   "Source: YouBike 2.0 Taipei real-time API (data.gov.tw dataset 137993), station list retrieved 2026-11-18. Distances are straight-line distances computed by the project team from campus map coordinates.\n\nNTU Cancer Center station (臺大醫學院附設癌醫中心) is a YouBike 2.0 station, station number 500101028.\nNTU Cancer Center station is in Daan Dist. (大安區), at No. 57， Ln. 155， Sec. 3， Keelung Rd.(West) (基隆路三段155巷57號西側).\nCampus places nearest to NTU Cancer Center station: IA Cafeteria (醫揚餐廳), about 40 m; IA Building (醫揚大樓), about 50 m; Gymnasium (體育館), about 50 m.\nThe campus gate nearest to NTU Cancer Center station is the Back Gate (dormitory side), about 130 m.\nA landmark outside campus near NTU Cancer Center station: NTU Cancer Center (臺大醫院癌症醫療中心), about 50 m.\nOn the official campus map, NTU Cancer Center station is marked on Lane 155, opposite the Gymnasium and IA.\nTypical weekday pattern (from 34 snapshots on 4 weekdays, 2026-11-17 to 2026-11-20): NTU Cancer Center station usually has fewer than 3 free docks for returning a bike at 14:00-16:00.\n"
+  ],
+  [
+   "sources",
+   "station_500101034",
+   "Source: YouBike 2.0 Taipei real-time API (data.gov.tw dataset 137993), station list retrieved 2026-11-18. Distances are straight-line distances computed by the project team from campus map coordinates.\n\nNTU Veterinary Hospital station (臺大動物醫院前) is a YouBike 2.0 station, station number 500101034.\nNTU Veterinary Hospital station is in Daan Dist. (大安區), at Ln. 155， Sec. 3， Keelung Rd. Intersection (基隆路三段155巷/基隆路四段口).\nCampus places nearest to NTU Veterinary Hospital station: TR Building (研揚大樓), about 90 m; Athletic Field (運動場), about 130 m; Basketball Court (籃球場), about 130 m.\nThe campus gate nearest to NTU Veterinary Hospital station is the Back Gate (dormitory side), about 280 m.\nA landmark outside campus near NTU Veterinary Hospital station: NTU Veterinary Hospital (臺大動物醫院), about 60 m.\nOn the official campus map, NTU Veterinary Hospital station is marked on Lane 155, near the TR building.\nTypical weekday pattern (from 34 snapshots on 4 weekdays, 2026-11-17 to 2026-11-20): NTU Veterinary Hospital station usually has fewer than 3 bikes at 17:00-18:00, 22:00-23:00.\n"
+  ],
+  [
+   "sources",
+   "station_500101024",
+   "Source: YouBike 2.0 Taipei real-time API (data.gov.tw dataset 137993), station list retrieved 2026-11-18. Distances are straight-line distances computed by the project team from campus map coordinates.\n\nNTUST(Main Gate) station (臺灣科技大學正門) is a YouBike 2.0 station, station number 500101024.\nNTUST(Main Gate) station is in Daan Dist. (大安區), at No. 43， Sec. 4， Keelung Rd. (基隆路四段43號(臺灣科技大學正門旁小側門靠田徑場)).\nCampus places nearest to NTUST(Main Gate) station: Research Building (綜合研究大樓), about 50 m; First Academic Building (第一教學大樓), about 50 m; Auditorium (視聽館), about 70 m.\nThe campus gate nearest to NTUST(Main Gate) station is the Main Gate, about 120 m.\nOn the official campus map, NTUST(Main Gate) station is marked on Keelung Road in front of T1 and RB.\nTypical weekday pattern (from 34 snapshots on 4 weekdays, 2026-11-17 to 2026-11-20): NTUST(Main Gate) station usually has fewer than 3 bikes at 21:00-22:00.\n"
+  ],
+  [
+   "sources",
+   "campus_surroundings",
+   "- YouBike 2.0 station: Outside the Back Gate on Alley 68 (Alley 68, Lane 41, Keelung Rd Sec 4), named 臺灣科技大學後門 / NTUST(Back Gate) (station number 500101027). Nearby on the map: Haoyang Experimental Building, Back Gate, 2nd Student Dormitory, 3rd Faculty Dormitory.\n- YouBike 2.0 station: On Lane 41, opposite the EE and T2 buildings (Lane 41, Keelung Rd Sec 4), named YouBike2.0_公館公園 / YouBike2.0_Gongguan Park (station number 500101026). Nearby on the map: T2, EE, Minzu Junior High School.\n- YouBike 2.0 station: On Lane 155, opposite the Gymnasium and IA (Lane 155, Keelung Rd Sec 3), named YouBike2.0_臺大醫學院附設癌醫中心 / YouBike2.0_NTU Cancer Center (station number 500101028). Nearby on the map: Gymnasium, IA, NTU Cancer Center.\n- YouBike 2.0 station: On Lane 155, near the TR building (Lane 155, Keelung Rd Sec 3). Nearby on the map: TR, Athletic Field, NTU Veterinary Hospital.\n- YouBike 2.0 station: On Keelung Road in front of T1 and RB (Keelung Rd Sec 4), named YouBike2.0_臺灣科技大學正門 / YouBike2.0_NTUST(Main Gate) (station number 500101024). Nearby on the map: T1, RB, Athletic Field, Library.\n- YouBike 2.0 station: At the corner of Keelung Road and Lane 73, beside IB (Ke"
+  ],
+  [
+   "sources",
+   "campus_surroundings",
+   "ong Guan Elementary School (公館國小)\nType: neighbouring place outside the campus.\nLocation: Gong Guan Elementary School is across Alley 68, behind the campus near the faculty dormitories.\n\nMilitary Base (軍營)\nType: neighbouring place outside the campus.\nLocation: A military base is behind the campus, next to the graduate student parking lot at Alley 68 and Lane 41.\n\nTaipei Municipal Minzu Junior High School (民族國中)\nType: neighbouring place outside the campus.\nLocation: Taipei Municipal Minzu Junior High School is across Lane 41 from the EE and T2 buildings.\n\nTaiwan Power Company Taipei Branch (臺電臺北市區營業處)\nType: neighbouring place outside the campus.\nLocation: The Taiwan Power Company Taipei Branch is across Lane 73 from the IB building.\n\nNTU Cancer Center (臺大醫院癌症醫療中心)\nType: neighbouring place outside the campus.\nLocation: The NTU Cancer Center is across Lane 155 from the Gymnasium and the IA building.\n\nNTU Veterinary Hospital (臺大動物醫院)\nType: neighbouring place outside the campus.\nLocation: The NTU Veterinary Hospital is across Lane 155 from the TR building, near Keelung Road.\n\nThe official campus map marks 7 YouBike stations around the campus. The map may be older than the current station network, so the station list, station numbers and live bike counts come from the YouBike API, not from this file.\n\n- YouBike 2.0 station: Outside the Back Gate on Alley 68 (Alley 68, Lane 41, Keelung Rd Sec 4), named 臺灣科技大學後門 / NTUST(Back Gate) (station number 500101027). Nearby on the map: Haoyang Experimental Building, Back Gate, 2nd Student Dormitory, 3rd Faculty Dormitory.\n- YouBike 2.0 station: On Lane 41"
+  ]
+ ],
+ "seconds": 191.472005299991,
+ "graph_context": {
+  "entities": [
+   "IA BUILDING",
+   "IA",
+   "BACK GATE (DORMITORY SIDE)",
+   "DORMITORY-SIDE BACK GATE",
+   "MAIN GATE",
+   "MAIN_GATE",
+   "YOUBIKE2.0_NTU CANCER CENTER",
+   "NTU CANCER CENTER",
+   "NTU VETERINARY HOSPITAL STATION",
+   "NTU VETERINARY HOSPITAL",
+   "YOUBIKE2.0_NTUST_MAIN_GATE",
+   "NTUST(MAIN GATE) STATION",
+   "GYMNASIUM",
+   "LANE 155",
+   "TR BUILDING",
+   "ATHLETIC FIELD",
+   "INTERNATIONAL HOUSE 2",
+   "BACK GATE",
+   "IB",
+   "YOUBIKE2.0_NTUST_SIDE_GATE",
+   "IA CAFETERIA",
+   "ADVANCED MEMBRANE MATERIALS RESEARCH CENTER"
+  ],
+  "relationships": [
+   [
+    "IA BUILDING",
+    "GYMNASIUM"
+   ],
+   [
+    "GYMNASIUM",
+    "YOUBIKE2.0_NTU CANCER CENTER"
+   ],
+   [
+    "IA BUILDING",
+    "NTU CANCER CENTER"
+   ],
+   [
+    "IA BUILDING",
+    "LANE 155"
+   ],
+   [
+    "LANE 155",
+    "TR BUILDING"
+   ],
+   [
+    "TR BUILDING",
+    "NTU VETERINARY HOSPITAL STATION"
+   ],
+   [
+    "LANE 155",
+    "NTU VETERINARY HOSPITAL"
+   ],
+   [
+    "LANE 155",
+    "ATHLETIC FIELD"
+   ],
+   [
+    "ATHLETIC FIELD",
+    "YOUBIKE2.0_NTUST_MAIN_GATE"
+   ],
+   [
+    "LANE 155",
+    "MAIN GATE"
+   ],
+   [
+    "MAIN GATE",
+    "NTUST(MAIN GATE) STATION"
+   ],
+   [
+    "IA",
+    "YOUBIKE2.0_NTU CANCER CENTER"
+   ],
+   [
+    "YOUBIKE2.0_NTU CANCER CENTER",
+    "NTU CANCER CENTER"
+   ],
+   [
+    "BACK GATE (DORMITORY SIDE)",
+    "INTERNATIONAL HOUSE 2"
+   ],
+   [
+    "INTERNATIONAL HOUSE 2",
+    "BACK GATE"
+   ],
+   [
+    "BACK GATE",
+    "NTU VETERINARY HOSPITAL STATION"
+   ],
+   [
+    "LANE 155",
+    "GYMNASIUM"
+   ],
+   [
+    "LANE 155",
+    "NTU CANCER CENTER"
+   ],
+   [
+    "MAIN GATE",
+    "YOUBIKE2.0_NTUST_MAIN_GATE"
+   ],
+   [
+    "MAIN_GATE",
+    "IB"
+   ],
+   [
+    "IB",
+    "YOUBIKE2.0_NTUST_SIDE_GATE"
+   ],
+   [
+    "YOUBIKE2.0_NTUST_SIDE_GATE",
+    "YOUBIKE2.0_NTUST_MAIN_GATE"
+   ],
+   [
+    "IA BUILDING",
+    "IA CAFETERIA"
+   ],
+   [
+    "IA BUILDING",
+    "ADVANCED MEMBRANE MATERIALS RESEARCH CENTER"
+   ]
+  ],
+  "reports": [],
+  "sources": 6
+ },
+ "context": {
+  "sources": [
+   {
+    "id": "6",
+    "text": "Source: Official Taiwan Tech campus layout map (國立臺灣科技大學校園平面配置圖, Layout of Taiwan Tech), read by the project team on 2026-11-15.\n\nIA Building (醫揚大樓)\nType: administration building, number 6 on the campus map, building code IA.\nLocation: The IA building is a narrow building along Lane 155 (Keelung Road Section 3), between the Gymnasium and the Lane 155 parking area. The IA Cafeteria is beside it, and the NTU Cancer Center is across Lane 155.\nUnits in IA Building:\n- Advanced Membrane Materials Research Center (尖端薄膜材料研究中心)\n- IGS & NTUST AI GAME Research Center (鈊象臺科AI遊戲研發中心)\n- Digital Development Research Center (數位發展研究中心)\n- Taiwan Tech Alumni Association (國立臺灣科技大學校友總會)\n- Office of Industry-Academia Collaboration (產學營運處)\n- Business Incubator Center (創新育成中心)\n- Enterprise Service Center (企業服務中心)\n- Intellectual Property and Technology Transfer Center (智財技轉中心)\n- Taiwan Tech GLORIA (國際產學聯盟推動辦公室)\n- Wireless Communication and Electromagnetic Compatibility Research Center (無線通訊與電磁相容技術研發中心)\n- Center for IoT Innovation (物聯網創新中心)\n- Center for General Education (通識教育中心)\n- Taiwan Information Security Center (TWISC) (資通安全研究與教學中心)\n- Center for Sustainability Development and Institutional Research (永續發展與校務研究中心)\n",
+    "doc": "building_06_IA"
+   },
+   {
+    "id": "46",
+    "text": "Source: YouBike 2.0 Taipei real-time API (data.gov.tw dataset 137993), station list retrieved 2026-11-18. Distances are straight-line distances computed by the project team from campus map coordinates.\n\nNTU Cancer Center station (臺大醫學院附設癌醫中心) is a YouBike 2.0 station, station number 500101028.\nNTU Cancer Center station is in Daan Dist. (大安區), at No. 57， Ln. 155， Sec. 3， Keelung Rd.(West) (基隆路三段155巷57號西側).\nCampus places nearest to NTU Cancer Center station: IA Cafeteria (醫揚餐廳), about 40 m; IA Building (醫揚大樓), about 50 m; Gymnasium (體育館), about 50 m.\nThe campus gate nearest to NTU Cancer Center station is the Back Gate (dormitory side), about 130 m.\nA landmark outside campus near NTU Cancer Center station: NTU Cancer Center (臺大醫院癌症醫療中心), about 50 m.\nOn the official campus map, NTU Cancer Center station is marked on Lane 155, opposite the Gymnasium and IA.\nTypical weekday pattern (from 34 snapshots on 4 weekdays, 2026-11-17 to 2026-11-20): NTU Cancer Center station usually has fewer than 3 free docks for returning a bike at 14:00-16:00.\n",
+    "doc": "station_500101028"
+   },
+   {
+    "id": "51",
+    "text": "Source: YouBike 2.0 Taipei real-time API (data.gov.tw dataset 137993), station list retrieved 2026-11-18. Distances are straight-line distances computed by the project team from campus map coordinates.\n\nNTU Veterinary Hospital station (臺大動物醫院前) is a YouBike 2.0 station, station number 500101034.\nNTU Veterinary Hospital station is in Daan Dist. (大安區), at Ln. 155， Sec. 3， Keelung Rd. Intersection (基隆路三段155巷/基隆路四段口).\nCampus places nearest to NTU Veterinary Hospital station: TR Building (研揚大樓), about 90 m; Athletic Field (運動場), about 130 m; Basketball Court (籃球場), about 130 m.\nThe campus gate nearest to NTU Veterinary Hospital station is the Back Gate (dormitory side), about 280 m.\nA landmark outside campus near NTU Veterinary Hospital station: NTU Veterinary Hospital (臺大動物醫院), about 60 m.\nOn the official campus map, NTU Veterinary Hospital station is marked on Lane 155, near the TR building.\nTypical weekday pattern (from 34 snapshots on 4 weekdays, 2026-11-17 to 2026-11-20): NTU Veterinary Hospital station usually has fewer than 3 bikes at 17:00-18:00, 22:00-23:00.\n",
+    "doc": "station_500101034"
+   },
+   {
+    "id": "42",
+    "text": "Source: YouBike 2.0 Taipei real-time API (data.gov.tw dataset 137993), station list retrieved 2026-11-18. Distances are straight-line distances computed by the project team from campus map coordinates.\n\nNTUST(Main Gate) station (臺灣科技大學正門) is a YouBike 2.0 station, station number 500101024.\nNTUST(Main Gate) station is in Daan Dist. (大安區), at No. 43， Sec. 4， Keelung Rd. (基隆路四段43號(臺灣科技大學正門旁小側門靠田徑場)).\nCampus places nearest to NTUST(Main Gate) station: Research Building (綜合研究大樓), about 50 m; First Academic Building (第一教學大樓), about 50 m; Auditorium (視聽館), about 70 m.\nThe campus gate nearest to NTUST(Main Gate) station is the Main Gate, about 120 m.\nOn the official campus map, NTUST(Main Gate) station is marked on Keelung Road in front of T1 and RB.\nTypical weekday pattern (from 34 snapshots on 4 weekdays, 2026-11-17 to 2026-11-20): NTUST(Main Gate) station usually has fewer than 3 bikes at 21:00-22:00.\n",
+    "doc": "station_500101024"
+   },
+   {
+    "id": "19",
+    "text": "- YouBike 2.0 station: Outside the Back Gate on Alley 68 (Alley 68, Lane 41, Keelung Rd Sec 4), named 臺灣科技大學後門 / NTUST(Back Gate) (station number 500101027). Nearby on the map: Haoyang Experimental Building, Back Gate, 2nd Student Dormitory, 3rd Faculty Dormitory.\n- YouBike 2.0 station: On Lane 41, opposite the EE and T2 buildings (Lane 41, Keelung Rd Sec 4), named YouBike2.0_公館公園 / YouBike2.0_Gongguan Park (station number 500101026). Nearby on the map: T2, EE, Minzu Junior High School.\n- YouBike 2.0 station: On Lane 155, opposite the Gymnasium and IA (Lane 155, Keelung Rd Sec 3), named YouBike2.0_臺大醫學院附設癌醫中心 / YouBike2.0_NTU Cancer Center (station number 500101028). Nearby on the map: Gymnasium, IA, NTU Cancer Center.\n- YouBike 2.0 station: On Lane 155, near the TR building (Lane 155, Keelung Rd Sec 3). Nearby on the map: TR, Athletic Field, NTU Veterinary Hospital.\n- YouBike 2.0 station: On Keelung Road in front of T1 and RB (Keelung Rd Sec 4), named YouBike2.0_臺灣科技大學正門 / YouBike2.0_NTUST(Main Gate) (station number 500101024). Nearby on the map: T1, RB, Athletic Field, Library.\n- YouBike 2.0 station: At the corner of Keelung Road and Lane 73, beside IB (Ke",
+    "doc": "campus_surroundings"
+   },
+   {
+    "id": "18",
+    "text": "ong Guan Elementary School (公館國小)\nType: neighbouring place outside the campus.\nLocation: Gong Guan Elementary School is across Alley 68, behind the campus near the faculty dormitories.\n\nMilitary Base (軍營)\nType: neighbouring place outside the campus.\nLocation: A military base is behind the campus, next to the graduate student parking lot at Alley 68 and Lane 41.\n\nTaipei Municipal Minzu Junior High School (民族國中)\nType: neighbouring place outside the campus.\nLocation: Taipei Municipal Minzu Junior High School is across Lane 41 from the EE and T2 buildings.\n\nTaiwan Power Company Taipei Branch (臺電臺北市區營業處)\nType: neighbouring place outside the campus.\nLocation: The Taiwan Power Company Taipei Branch is across Lane 73 from the IB building.\n\nNTU Cancer Center (臺大醫院癌症醫療中心)\nType: neighbouring place outside the campus.\nLocation: The NTU Cancer Center is across Lane 155 from the Gymnasium and the IA building.\n\nNTU Veterinary Hospital (臺大動物醫院)\nType: neighbouring place outside the campus.\nLocation: The NTU Veterinary Hospital is across Lane 155 from the TR building, near Keelung Road.\n\nThe official campus map marks 7 YouBike stations around the campus. The map may be older than the current station network, so the station list, station numbers and live bike counts come from the YouBike API, not from this file.\n\n- YouBike 2.0 station: Outside the Back Gate on Alley 68 (Alley 68, Lane 41, Keelung Rd Sec 4), named 臺灣科技大學後門 / NTUST(Back Gate) (station number 500101027). Nearby on the map: Haoyang Experimental Building, Back Gate, 2nd Student Dormitory, 3rd Faculty Dormitory.\n- YouBike 2.0 station: On Lane 41",
+    "doc": "campus_surroundings"
+   }
+  ],
+  "relationships": [
+   {
+    "id": "23",
+    "source": "IA BUILDING",
+    "target": "GYMNASIUM",
+    "description": "The IA building runs along the Lane 155 edge of the Gymnasium"
+   },
+   {
+    "id": "176",
+    "source": "GYMNASIUM",
+    "target": "YOUBIKE2.0_NTU CANCER CENTER",
+    "description": "Gymnasium is located near the YouBike2.0_NTU CANCER CENTER station"
+   },
+   {
+    "id": "50",
+    "source": "IA BUILDING",
+    "target": "NTU CANCER CENTER",
+    "description": "The NTU Cancer Center is located across Lane 155 from the IA building"
+   },
+   {
+    "id": "48",
+    "source": "IA BUILDING",
+    "target": "LANE 155",
+    "description": "The IA Building is situated along Lane 155 (Keelung Road Section 3) on the National Taiwan University of Science and Technology (NTU) campus. This positioning places the IA Building directly on the designated lane,…"
+   },
+   {
+    "id": "117",
+    "source": "LANE 155",
+    "target": "TR BUILDING",
+    "description": "The TR Building is located along Lane 155 at the corner of Keelung Road>"
+   },
+   {
+    "id": "410",
+    "source": "TR BUILDING",
+    "target": "NTU VETERINARY HOSPITAL STATION",
+    "description": "NTU Veterinary Hospital Station and the TR Building are two distinct points on the National Taiwan University (NTU) campus, both situated within the official campus map. NTU Veterinary Hospital Station is specifically…"
+   },
+   {
+    "id": "131",
+    "source": "LANE 155",
+    "target": "NTU VETERINARY HOSPITAL",
+    "description": "The NTU Veterinary Hospital is located across Lane 155 from the TR Building>"
+   },
+   {
+    "id": "121",
+    "source": "LANE 155",
+    "target": "ATHLETIC FIELD",
+    "description": "The Athletic Field is situated at the intersection of Keelung Road and Lane 155, and is also located adjacent to the TR Building along Lane 155. This positioning suggests that the Athletic Field is positioned at a key…"
+   },
+   {
+    "id": "184",
+    "source": "ATHLETIC FIELD",
+    "target": "YOUBIKE2.0_NTUST_MAIN_GATE",
+    "description": "Athletic Field is located near the YouBike2.0_NTUST_MAIN_GATE station"
+   },
+   {
+    "id": "356",
+    "source": "LANE 155",
+    "target": "MAIN GATE",
+    "description": "The Main Gate is located on Lane 155 at Taiwan Tech campus"
+   },
+   {
+    "id": "379",
+    "source": "MAIN GATE",
+    "target": "NTUST(MAIN GATE) STATION",
+    "description": "The Main Gate is the campus gate nearest to NTUST(Main Gate) station, about 120 meters away"
+   },
+   {
+    "id": "177",
+    "source": "IA",
+    "target": "YOUBIKE2.0_NTU CANCER CENTER",
+    "description": "IA is located near the YouBike2.0_NTU CANCER CENTER station"
+   },
+   {
+    "id": "178",
+    "source": "YOUBIKE2.0_NTU CANCER CENTER",
+    "target": "NTU CANCER CENTER",
+    "description": "NTU Cancer Center is located near the YouBike2.0_NTU CANCER CENTER station"
+   },
+   {
+    "id": "315",
+    "source": "BACK GATE (DORMITORY SIDE)",
+    "target": "INTERNATIONAL HOUSE 2",
+    "description": "The Back Gate (dormitory side) is located near the 1st Student Dormitory and International House 2 at the end of the path that passes T3"
+   },
+   {
+    "id": "214",
+    "source": "INTERNATIONAL HOUSE 2",
+    "target": "BACK GATE",
+    "description": "International House 2 is near the dormitory-side Back Gate"
+   },
+   {
+    "id": "413",
+    "source": "BACK GATE",
+    "target": "NTU VETERINARY HOSPITAL STATION",
+    "description": "The Back Gate is the campus gate nearest to NTU Veterinary Hospital station and is about 280 meters away"
+   },
+   {
+    "id": "166",
+    "source": "LANE 155",
+    "target": "GYMNASIUM",
+    "description": "The Gymnasium is located across Lane 155 from the NTU Cancer Center"
+   },
+   {
+    "id": "155",
+    "source": "LANE 155",
+    "target": "NTU CANCER CENTER",
+    "description": "The NTU Cancer Center is located across Lane 155 from the Gymnasium and the IA building"
+   },
+   {
+    "id": "187",
+    "source": "MAIN GATE",
+    "target": "YOUBIKE2.0_NTUST_MAIN_GATE",
+    "description": "Main Gate is the location of the YouBike2.0_NTUST_MAIN_GATE station"
+   },
+   {
+    "id": "198",
+    "source": "MAIN_GATE",
+    "target": "IB",
+    "description": "IB is located near the Main Gate on Keelung Road Section 4"
+   },
+   {
+    "id": "196",
+    "source": "IB",
+    "target": "YOUBIKE2.0_NTUST_SIDE_GATE",
+    "description": "YouBike2.0_NTUST_SIDE_GATE is located beside IB on Keelung Road and Lane 73"
+   },
+   {
+    "id": "201",
+    "source": "YOUBIKE2.0_NTUST_SIDE_GATE",
+    "target": "YOUBIKE2.0_NTUST_MAIN_GATE",
+    "description": "YouBike2.0_NTUST_MAIN_GATE and YouBike2.0_NTUST_SIDE_GATE are both located on Keelung Road and adjacent to IB"
+   },
+   {
+    "id": "49",
+    "source": "IA BUILDING",
+    "target": "IA CAFETERIA",
+    "description": "The IA Cafeteria is located beside the IA building"
+   },
+   {
+    "id": "51",
+    "source": "IA BUILDING",
+    "target": "ADVANCED MEMBRANE MATERIALS RESEARCH CENTER",
+    "description": "The Advanced Membrane Materials Research Center is located in the IA building"
+   }
+  ],
+  "entities": [
+   {
+    "entity": "IA BUILDING"
+   },
+   {
+    "entity": "IA"
+   },
+   {
+    "entity": "BACK GATE (DORMITORY SIDE)"
+   },
+   {
+    "entity": "DORMITORY-SIDE BACK GATE"
+   },
+   {
+    "entity": "MAIN GATE"
+   },
+   {
+    "entity": "MAIN_GATE"
+   },
+   {
+    "entity": "YOUBIKE2.0_NTU CANCER CENTER"
+   },
+   {
+    "entity": "NTU CANCER CENTER"
+   },
+   {
+    "entity": "NTU VETERINARY HOSPITAL STATION"
+   },
+   {
+    "entity": "NTU VETERINARY HOSPITAL"
+   },
+   {
+    "entity": "YOUBIKE2.0_NTUST_MAIN_GATE"
+   },
+   {
+    "entity": "NTUST(MAIN GATE) STATION"
+   },
+   {
+    "entity": "GYMNASIUM"
+   },
+   {
+    "entity": "LANE 155"
+   },
+   {
+    "entity": "TR BUILDING"
+   },
+   {
+    "entity": "ATHLETIC FIELD"
+   },
+   {
+    "entity": "INTERNATIONAL HOUSE 2"
+   },
+   {
+    "entity": "BACK GATE"
+   },
+   {
+    "entity": "IB"
+   },
+   {
+    "entity": "YOUBIKE2.0_NTUST_SIDE_GATE"
+   },
+   {
+    "entity": "IA CAFETERIA"
+   },
+   {
+    "entity": "ADVANCED MEMBRANE MATERIALS RESEARCH CENTER"
+   }
+  ],
+  "facts": [
+   "The nearest campus gate to IA Building is the Back Gate (dormitory side), about 141 m.",
+   "NTU Cancer Center station is about 45 m from IA Building in a straight line (the nearest). Its nearest campus gate is the Back Gate (dormitory side), about 130 m, the same gate that is nearest to IA Building. On the campus map it is marked on Lane 155, opposite the Gymnasium and IA. Landmark near it: NTU Cancer Center (臺大醫院癌症醫療中心), about 50 m. Between 15:00-16:00 on weekdays, 8 snapshots of NTU Cancer Center station on 4 days (17 Nov, 18 Nov, 23 Nov, 04 Dec) had a median of 2 free docks: in these snapshots it was often short of free docks (fewer than 3).",
+   "NTU Veterinary Hospital station is about 150 m from IA Building in a straight line (number 2 by distance). Its nearest campus gate is the Back Gate (dormitory side), about 280 m, the same gate that is nearest to IA Building. On the campus map it is marked on Lane 155, near the TR building. Landmark near it: NTU Veterinary Hospital (臺大動物醫院), about 60 m. Between 15:00-16:00 on weekdays, 8 snapshots of NTU Veterinary Hospital station on 4 days (17 Nov, 18 Nov, 23 Nov, 04 Dec) had a median of 7.5 free docks: in these snapshots it was not short of free docks.",
+   "NTUST(Main Gate) station is about 206 m from IA Building in a straight line (number 3 by distance). Its nearest campus gate is the Main Gate, about 120 m. On the campus map it is marked on Keelung Road in front of T1 and RB. Between 15:00-16:00 on weekdays, 8 snapshots of NTUST(Main Gate) station on 4 days (17 Nov, 18 Nov, 23 Nov, 04 Dec) had a median of 14.5 free docks: in these snapshots it was not short of free docks.",
+   "NTU Parking lot(Motorcycle) station is about 208 m from IA Building in a straight line (number 4 by distance). Its nearest campus gate is the Back Gate (dormitory side), about 330 m, the same gate that is nearest to IA Building. Landmark near it: NTU Veterinary Hospital (臺大動物醫院), about 120 m. Between 15:00-16:00 on weekdays, 8 snapshots of NTU Parking lot(Motorcycle) station on 4 days (17 Nov, 18 Nov, 23 Nov, 04 Dec) had a median of 18.5 free docks: in these snapshots it was not short of free docks.",
+   "The bike patterns come from snapshots of the stations on 6 weekdays (17 Nov to 04 Dec 2026). Only these hours have enough snapshots (at least 3 on 2 days) to say anything: 15:00-18:00, 21:00-00:00. Nothing is known about the other hours."
+  ]
+ },
+ "route": {
+  "places": [
+   "IA Building"
+  ],
+  "hour": 15.0,
+  "returning": true,
+  "campus_edges": [
+   [
+    "IA Building",
+    "Back Gate (dormitory side)",
+    "nearest gate, about 141 m"
+   ],
+   [
+    "NTU Cancer Center station",
+    "Back Gate (dormitory side)",
+    "nearest gate, about 130 m"
+   ],
+   [
+    "IA Building",
+    "NTU Cancer Center station",
+    "about 45 m"
+   ],
+   [
+    "NTU Veterinary Hospital station",
+    "Back Gate (dormitory side)",
+    "nearest gate, about 280 m"
+   ],
+   [
+    "IA Building",
+    "NTU Veterinary Hospital station",
+    "about 150 m"
+   ],
+   [
+    "NTUST(Main Gate) station",
+    "Main Gate",
+    "nearest gate, about 120 m"
+   ],
+   [
+    "IA Building",
+    "NTUST(Main Gate) station",
+    "about 206 m"
+   ],
+   [
+    "NTU Parking lot(Motorcycle) station",
+    "Back Gate (dormitory side)",
+    "nearest gate, about 330 m"
+   ],
+   [
+    "IA Building",
+    "NTU Parking lot(Motorcycle) station",
+    "about 208 m"
+   ]
+  ]
+ },
+ "walk": null,
+ "place_card": {
+  "name": "IA Building",
+  "name_zh": "醫揚大樓",
+  "code": "IA",
+  "map_no": "6",
+  "category": "administration",
+  "about": "The IA building is a narrow building along Lane 155 (Keelung Road Section 3), between the Gymnasium and the Lane 155 parking area.",
+  "units": [
+   "Advanced Membrane Materials Research Center",
+   "IGS & NTUST AI GAME Research Center",
+   "Digital Development Research Center",
+   "Taiwan Tech Alumni Association",
+   "Office of Industry-Academia Collaboration",
+   "Business Incubator Center",
+   "Enterprise Service Center",
+   "Intellectual Property and Technology Transfer Center",
+   "Taiwan Tech GLORIA",
+   "Wireless Communication and Electromagnetic Compatibility Research Center",
+   "Center for IoT Innovation",
+   "Center for General Education",
+   "Taiwan Information Security Center (TWISC)",
+   "Center for Sustainability Development and Institutional Research"
+  ],
+  "photo": null,
+  "panorama": {
+   "id": "A13",
+   "name": "Cancer Center station",
+   "url": "https://livetour.istaging.com/86265848-08c9-4adf-a1e2-3fb985c62184?index=13",
+   "metres": 45
+  }
+ },
+ "tour_start": "A13",
+ "here": null,
+ "ablation": null,
+ "prompt_tokens": 4542,
+ "completion_tokens": 345,
+ "recorded": "2026-12-05T15:56"
+}

@@ -1,0 +1,17 @@
+Curated KG
+==========
+Validation Report
+Conforms: True
+
+
+Copy with a reversed housedIn edge
+=================================
+Validation Report
+Conforms: False
+Results (1):
+Constraint Violation in MinCountConstraintComponent (http://www.w3.org/ns/shacl#MinCountConstraintComponent):
+	Severity: sh:Violation
+	Source Shape: [ sh:class cy:Building ; sh:maxCount Literal("1", datatype=xsd:integer) ; sh:message Literal("An organization unit is housed in exactly one building (is the edge reversed?).") ; sh:minCount Literal("1", datatype=xsd:integer) ; sh:path cy:housedIn ]
+	Focus Node: r:unit_department_of_mechanical_engineering
+	Result Path: cy:housedIn
+	Message: An organization unit is housed in exactly one building (is the edge reversed?).

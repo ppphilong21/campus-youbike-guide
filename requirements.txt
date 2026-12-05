@@ -5,3 +5,10 @@ requests
 pandas
 numpy
 pyvis==0.3.2   # knowledge graph view in the app (pydeck for the map comes with streamlit)
+# Ontology, knowledge graph and graph analytics (scripts/build_kg.py, query_kg.py, graph_ml.py)
+rdflib>=7.0
+owlrl>=6.0
+pyshacl>=0.26
+networkx>=3.2
+scikit-learn>=1.4
+matplotlib>=3.8

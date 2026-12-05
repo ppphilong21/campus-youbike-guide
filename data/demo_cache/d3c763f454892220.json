@@ -1,0 +1,72 @@
+{
+ "question": "My YouBike screen says Out of service when I tap my card. Why?",
+ "mode": "hybrid2",
+ "place": null,
+ "place_coords": null,
+ "stations": [],
+ "live_error": null,
+ "notes": [
+  "Answered from the YouBike screen-message data (policy)."
+ ],
+ "answer": "Your YouBike screen shows \"Out of service\" (本車暫停服務) because the bike has detected a problem during a self-check after being woken up. This can happen if the bike has a low battery or a communication fault. The message appears after the initial \"Welcome\" screen, so the bike may show \"Welcome\" and then quickly switch to \"Out of service\" a moment later.  \n\nTo resolve this: choose another available bike or rent from a different station. The app will show live bike and dock availability next to your answer.  \n\nIf you need further help, contact YouBike customer service at Taipei 1999 extension 5855 or 02-8978-8822. [Data: Facts (F1); Sources (P1)]",
+ "sources": [
+  [
+   "facts",
+   "F1",
+   "Screen message \"Out of service\" (本車暫停服務), shown when renting: This bike is not available. When the bike is woken it shows \"Welcome\" and runs a self-check; if the check finds a low battery or a communication fault, the screen changes to \"Out of service\". What to do: Choose another bike or rent at another station. Causes: low battery, communication fault."
+  ],
+  [
+   "facts",
+   "F2",
+   "Source of these facts: Taipei City Department of Transportation, FAQ on YouBike 2.0 screen messages (updated 2026-12-03); the cause of \"Out of service\" as given by the Department to China Times (2026-09-24)."
+  ],
+  [
+   "sources",
+   "faq_screen_messages_and_return_problems",
+   "Source: Taipei City Department of Transportation, FAQ \"YouBike2.0車機螢幕訊息說明\" (YouBike 2.0 on-bike screen messages), https://dot.gov.taipei/News_Content.aspx?n=8AF5CCCCF7B8610A&s=5E6FB6D19BA53254, page updated 2026-12-03, retrieved 2026-12-03. The cause of \"out of service\" after the welcome screen is from the Taipei Department of Transportation as quoted by China Times on 2026-09-24 (https://www.chinatimes.com/realtimenews/20260924003150-260405). Summary translated and written by the project team.\n\nYouBike 2.0 screen messages, out-of-service bikes and problems when returning\n\nEvery YouBike 2.0 bike has a screen on the bike that shows a message when a user taps an IC card (EasyCard or iPass) or scans a QR code. The messages below are the ones the Taipei City Department of Transportation explains. Customer service for these problems: Taipei 1999 extension 5855, or 02-8978-8822 (normal call charges apply).\n\nOut of service\n\n\"Out of service\" (本車暫停服務) on the bike's screen means that this bike is not available. Choose another bike, or rent at another station.\nWhy it happens: when a user wakes the bike, the screen first shows \"Welcome\" and the bike runs a self-check. If the self-check finds a low battery or a communication fault, the screen changes to \"Out of service\". So a bike can show \"Welcome\" and then \"Out of service\" a moment later.\nA whole station can also be out of service. The live station data from YouBike marks each station as in service or not; the data does not give the reason.\n\nMessages when renting\n\n- \"Tap the IC card again\" (重新靠卡): the card was held too briefly or could not be read. Hold the card on the sensor longer, or take it out of a wallet that holds several cards, and tap again.\n- \"Balance insufficient\" (餘額不足): the card balance is too low. Top up the card and tap again.\n- \"IC card locked\" (卡片已鎖定): the card's record is abnormal. Call customer service (1999 ext. 5855 or 02-8978-8822).\n- \"Timeout\" (超時未取車): the bike was not pulled out within 30 seconds of tapping the card. The bike locks again and the rental is cancelled.\n- \"IC card in use\" (卡片借車中): the system has no return record for the card's previous rental. Return that bike first. If it was already returned, call customer service.\n- \"Rental limit\" (續借限制中): a member cannot rent again at the same station straight after returning, so that bikes stay available to others.\n- \"Card not registered\" (卡片未註冊): add the card to the YouBike member account first, and wait about 3 to 5 minutes before renting.\n- \"Previous charge NT$x, balance NT$y\" (補扣): the system is collecting a fee from an earlier rental that was not paid, usually because the card balance was too low at the last return or the return was not completed.\n\nProblems when returning\n\nHow to know the return worked (from the YouBike \"For Members\" page, see the file on how to rent and return): after the lock is in the dock, the bike's screen shows the charge and the remaining balance (IC card), or a \"Thank You\" screen (QR code). The YouBike 2.0 app also lists each rental under Member, Card management, Transaction records (會員管理 → 卡片管理 → 交易紀錄).\n- \"Balance insufficient\" when returning (餘額不足): the card did not have enough balance to pay for this ride. The bike is returned, but the fee is unpaid. Top up so the card covers both the unpaid fee and the next ride; the unpaid fee is collected (\"Previous charge\") the next time the card is used to rent.\n- \"Wrong card payment\" (錯卡扣款): the bike was returned by tapping a different card from the one used to rent it. Leave the bike in the dock and check that the screen shows \"Welcome to YouBike 2.0\" before leaving. The next time the original rental card is used, the fee is collected from it (\"Previous charge\").\n- Station full: see the file on full or empty stations (the \"full-station extra-time\" function in the app).\n- Faulty bike within five minutes of renting: return it to the original station; no rental fee is charged (see the file on full or empty stations).\n\nTemporary parking (locking the bike during a rental)\n\n- \"Unlock with the original phone\" (用借車手機解鎖): the QR code was scanned with a different phone, or on the wrong bike. Check the rental in the app's transaction records; if the bike still cannot be unlocked, call 1999 ext. 5855.\n- \"Unlock with the original IC card\" (用借車卡片解鎖): a different card was tapped, or the wrong bike. Check the app's transaction records, or call 1999 ext. 5855.\n"
+  ]
+ ],
+ "seconds": 74.15148209990002,
+ "graph_context": {
+  "entities": [],
+  "relationships": [],
+  "reports": [],
+  "sources": 1
+ },
+ "context": {
+  "sources": [
+   {
+    "id": "P1",
+    "text": "Source: Taipei City Department of Transportation, FAQ \"YouBike2.0車機螢幕訊息說明\" (YouBike 2.0 on-bike screen messages), https://dot.gov.taipei/News_Content.aspx?n=8AF5CCCCF7B8610A&s=5E6FB6D19BA53254, page updated 2026-12-03, retrieved 2026-12-03. The cause of \"out of service\" after the welcome screen is from the Taipei Department of Transportation as quoted by China Times on 2026-09-24 (https://www.chinatimes.com/realtimenews/20260924003150-260405). Summary translated and written by the project team.\n\nYouBike 2.0 screen messages, out-of-service bikes and problems when returning\n\nEvery YouBike 2.0 bike has a screen on the bike that shows a message when a user taps an IC card (EasyCard or iPass) or scans a QR code. The messages below are the ones the Taipei City Department of Transportation explains. Customer service for these problems: Taipei 1999 extension 5855, or 02-8978-8822 (normal call charges apply).\n\nOut of service\n\n\"Out of service\" (本車暫停服務) on the bike's screen means that this bike is not available. Choose another bike, or rent at another station.\nWhy it happens: when a user wakes the bike, the screen first shows \"Welcome\" and the bike runs a self-check. If the self-check finds a low battery or a communication fault, the screen changes to \"Out of service\". So a bike can show \"Welcome\" and then \"Out of service\" a moment later.\nA whole station can also be out of service. The live station data from YouBike marks each station as in service or not; the data does not give the reason.\n\nMessages when renting\n\n- \"Tap the IC card again\" (重新靠卡): the card was held too briefly or could not be read. Hold the card on the sensor longer, or take it out of a wallet that holds several cards, and tap again.\n- \"Balance insufficient\" (餘額不足): the card balance is too low. Top up the card and tap again.\n- \"IC card locked\" (卡片已鎖定): the card's record is abnormal. Call customer service (1999 ext. 5855 or 02-8978-8822).\n- \"Timeout\" (超時未取車): the bike was not pulled out within 30 seconds of tapping the card. The bike locks again and the rental is cancelled.\n- \"IC card in use\" (卡片借車中): the system has no return record for the card's previous rental. Return that bike first. If it was already returned, call customer service.\n- \"Rental limit\" (續借限制中): a member cannot rent again at the same station straight after returning, so that bikes stay available to others.\n- \"Card not registered\" (卡片未註冊): add the card to the YouBike member account first, and wait about 3 to 5 minutes before renting.\n- \"Previous charge NT$x, balance NT$y\" (補扣): the system is collecting a fee from an earlier rental that was not paid, usually because the card balance was too low at the last return or the return was not completed.\n\nProblems when returning\n\nHow to know the return worked (from the YouBike \"For Members\" page, see the file on how to rent and return): after the lock is in the dock, the bike's screen shows the charge and the remaining balance (IC card), or a \"Thank You\" screen (QR code). The YouBike 2.0 app also lists each rental under Member, Card management, Transaction records (會員管理 → 卡片管理 → 交易紀錄).\n- \"Balance insufficient\" when returning (餘額不足): the card did not have enough balance to pay for this ride. The bike is returned, but the fee is unpaid. Top up so the card covers both the unpaid fee and the next ride; the unpaid fee is collected (\"Previous charge\") the next time the card is used to rent.\n- \"Wrong card payment\" (錯卡扣款): the bike was returned by tapping a different card from the one used to rent it. Leave the bike in the dock and check that the screen shows \"Welcome to YouBike 2.0\" before leaving. The next time the original rental card is used, the fee is collected from it (\"Previous charge\").\n- Station full: see the file on full or empty stations (the \"full-station extra-time\" function in the app).\n- Faulty bike within five minutes of renting: return it to the original station; no rental fee is charged (see the file on full or empty stations).\n\nTemporary parking (locking the bike during a rental)\n\n- \"Unlock with the original phone\" (用借車手機解鎖): the QR code was scanned with a different phone, or on the wrong bike. Check the rental in the app's transaction records; if the bike still cannot be unlocked, call 1999 ext. 5855.\n- \"Unlock with the original IC card\" (用借車卡片解鎖): a different card was tapped, or the wrong bike. Check the app's transaction records, or call 1999 ext. 5855.\n",
+    "doc": "faq_screen_messages_and_return_problems"
+   }
+  ],
+  "relationships": [],
+  "entities": [],
+  "facts": [
+   "Screen message \"Out of service\" (本車暫停服務), shown when renting: This bike is not available. When the bike is woken it shows \"Welcome\" and runs a self-check; if the check finds a low battery or a communication fault, the screen changes to \"Out of service\". What to do: Choose another bike or rent at another station. Causes: low battery, communication fault.",
+   "Source of these facts: Taipei City Department of Transportation, FAQ on YouBike 2.0 screen messages (updated 2026-12-03); the cause of \"Out of service\" as given by the Department to China Times (2026-09-24)."
+  ]
+ },
+ "route": {
+  "places": [],
+  "hour": null,
+  "returning": false,
+  "campus_edges": []
+ },
+ "walk": null,
+ "place_card": null,
+ "tour_start": null,
+ "policy": {
+  "ids": [
+   "out_of_service"
+  ],
+  "return_problem": false,
+  "station": false
+ },
+ "here": null,
+ "ablation": null,
+ "prompt_tokens": 1691,
+ "completion_tokens": 168,
+ "recorded": "2026-12-05T15:33"
+}

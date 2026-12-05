@@ -1,0 +1,105 @@
+﻿system,mode,variant,id,type,lang,seconds,n_chunks,n_entities,n_reports,files,facts_found,facts_total,recall,accuracy,refusal,file_hit,manual,manual_note
+hybrid2,hybrid2,default,F10,fact,en,83.3,6,23,0,gates_parking_and_services;building_04_IB;campus_surroundings,2,2,1.0,1,0,1,1.0,
+hybrid2,hybrid2,default,M01,multihop,en,63.3,6,26,0,building_14_T4;gates_parking_and_services;campus_surroundings;dormitories;station_500101027;building_01_AD,3,3,1.0,1,0,1,1.0,
+hybrid2,hybrid2,default,M02,multihop,en,58.1,6,21,0,building_13_RB;library;campus_surroundings;building_01_AD;gates_parking_and_services;building_14_T4,3,3,1.0,1,0,1,1.0,
+hybrid2,hybrid2,default,M03,multihop,en,75.0,6,15,0,dormitories;gates_parking_and_services;campus_surroundings;station_500101027,2,2,1.0,1,0,1,1.0,
+hybrid2,hybrid2,default,M04,multihop,en,129.6,6,22,0,gates_parking_and_services;station_500101027;station_500101026;station_500101025,1,2,0.5,0,0,1,0.5,Haoyang right; says the data does not list its units
+hybrid2,hybrid2,default,M05,multihop,en,166.8,6,19,0,building_04_IB;station_500101025;station_500119081;station_500101024;campus_surroundings,2,2,1.0,1,0,1,1.0,
+hybrid2,hybrid2,default,M06,multihop,en,83.3,6,18,0,building_06_IA;campus_surroundings;gates_parking_and_services;library,2,2,1.0,1,0,1,1.0,
+hybrid2,hybrid2,default,M11,multihop,en,87.8,6,22,0,building_13_RB;gates_parking_and_services;campus_surroundings;library,2,2,1.0,1,0,1,0.5,RB right; First Academic Building instead of the Library (relationship 354 was in its context)
+hybrid2,hybrid2,default,M12,multihop,en,95.2,6,14,0,gates_parking_and_services;dormitories;station_500101027;campus_surroundings,2,2,1.0,1,0,1,1.0,
+hybrid2,hybrid2,default,S01,station,en,153.9,6,20,0,library;station_500101024;station_500101025;station_500119081;campus_surroundings,1,1,1.0,1,0,1,1.0,
+hybrid2,hybrid2,default,S02,station,en,146.9,6,27,0,building_14_T4;station_500101024;station_500101028;station_500101027;campus_surroundings,2,2,1.0,1,0,1,1.0,
+hybrid2,hybrid2,default,S03,station,en,24.4,6,22,0,gates_parking_and_services;station_500101027;station_500101026;station_500101025,3,3,1.0,1,0,1,1.0,
+hybrid2,hybrid2,default,S04,station,en,161.5,6,22,0,gates_parking_and_services;station_500101024;station_500101025;station_500119081,1,1,1.0,1,0,1,1.0,21:00-23:00 from the newer log (the index says 21:00-22:00); station/backup template forced on a when-question
+hybrid2,hybrid2,default,S06,station,en,132.6,6,21,0,dormitories;station_500101027;station_500101026;station_500101025;campus_surroundings,1,1,1.0,1,0,1,1.0,
+hybrid2,hybrid2,default,U02,unanswerable,en,37.3,6,11,0,library;campus_surroundings;gates_parking_and_services;building_13_RB;building_07_T1,,,,1,,,1.0,
+hybrid2,hybrid2,default,U03,unanswerable,en,54.4,6,14,0,building_04_IB;campus_surroundings;gates_parking_and_services;building_01_AD,,,,1,,,1.0,
+hybrid2,hybrid2,default,L02,multilingual,zh,65.8,6,26,0,building_14_T4;gates_parking_and_services;campus_surroundings;dormitories;station_500101027;building_01_AD,1,1,1.0,1,0,1,1.0,
+hybrid2,hybrid2,default,L03,multilingual,vi,181.1,6,21,0,dormitories;station_500101027;station_500101028;station_500101026;campus_surroundings,1,1,1.0,1,0,1,1.0,answered in English; matched the dormitory area (90 m)
+hybrid2,hybrid2,default,R01,suitability,en,160.0,6,27,0,building_14_T4;station_500101024;station_500101028;station_500101027;campus_surroundings,3,3,1.0,1,0,1,1.0,Main Gate 91 m; shortage with snapshot count; Back Gate backup (median 26.5 bikes)
+hybrid2,hybrid2,default,R02,suitability,en,165.4,6,21,0,dormitories;station_500101027;station_500101026;station_500101025;campus_surroundings,3,3,1.0,1,0,1,1.0,
+hybrid2,hybrid2,default,R03,suitability,en,181.0,6,22,0,building_06_IA;station_500101028;station_500101034;station_500101024;campus_surroundings,3,3,1.0,1,0,1,1.0,Cancer Center; median 0.5 free docks at 15:00; Veterinary backup
+hybrid2,hybrid2,default,R04,suitability,en,143.8,6,20,0,library;station_500101024;station_500101025;station_500119081;campus_surroundings,2,2,1.0,1,0,1,1.0,Side Gate 185 m; backup is the Main Gate station the question says is empty
+hybrid2,hybrid2,default,R05,suitability,en,151.2,6,22,0,building_03_gymnasium;station_500101028;station_500101034;station_500101024;campus_surroundings;building_15_TR,2,2,1.0,1,0,1,1.0,Cancer Center 47 m; Main Gate backup; Veterinary flagged as short
+hybrid2,hybrid2,default,R06,suitability,en,149.2,6,20,0,building_15_TR;station_500101034;station_500101028;station_500119051;campus_surroundings;gates_parking_and_services,2,2,1.0,1,0,1,1.0,Cancer Center; Veterinary flagged as short at 22:00-23:00
+hybrid2,hybrid2,default,R07,suitability,en,131.3,6,23,0,building_09_E2;station_500101025;station_500101027;station_500101026;gates_parking_and_services;campus_surroundings,2,2,1.0,1,0,1,1.0,Back Gate; Side Gate flagged as short at 17:00-18:00
+hybrid2,hybrid2,default,R08,suitability,en,123.9,6,23,0,building_02_student_activity_center;station_500101028;station_500101024;station_500101034;campus_surroundings;building_05_T3,2,2,1.0,1,0,1,1.0,
+hybrid2+h2_nofacts,hybrid2,h2_nofacts,F10,fact,en,123.9,6,23,0,gates_parking_and_services;building_04_IB;campus_surroundings,2,2,1.0,1,0,1,1.0,
+hybrid2+h2_nofacts,hybrid2,h2_nofacts,M01,multihop,en,97.1,6,26,0,building_14_T4;gates_parking_and_services;campus_surroundings;dormitories;station_500101027;building_01_AD,3,3,1.0,1,0,1,1.0,
+hybrid2+h2_nofacts,hybrid2,h2_nofacts,M02,multihop,en,97.0,6,21,0,building_13_RB;library;campus_surroundings;building_01_AD;gates_parking_and_services;building_14_T4,3,3,1.0,1,0,1,1.0,
+hybrid2+h2_nofacts,hybrid2,h2_nofacts,M03,multihop,en,123.4,6,15,0,dormitories;gates_parking_and_services;campus_surroundings;station_500101027,1,2,0.5,0,0,1,0.5,Back Gate right; says the Haoyang building is just outside it; no YouBike station
+hybrid2+h2_nofacts,hybrid2,h2_nofacts,M04,multihop,en,228.3,6,22,0,gates_parking_and_services;station_500101027;station_500101026;station_500101025,1,2,0.5,0,0,1,0.5,answers with the station template; names Haoyang next to the Back Gate (and EE); says the units are not in the data
+hybrid2+h2_nofacts,hybrid2,h2_nofacts,M05,multihop,en,127.4,6,19,0,building_04_IB;station_500101025;station_500119081;station_500101024;campus_surroundings,2,2,1.0,1,0,1,1.0,
+hybrid2+h2_nofacts,hybrid2,h2_nofacts,M06,multihop,en,72.8,6,18,0,building_06_IA;campus_surroundings;gates_parking_and_services;library,2,2,1.0,1,0,1,1.0,
+hybrid2+h2_nofacts,hybrid2,h2_nofacts,M11,multihop,en,82.7,6,22,0,building_13_RB;gates_parking_and_services;campus_surroundings;library,2,2,1.0,1,0,1,1.0,RB; the Library lies between RB and the Main Gate (the full run missed this)
+hybrid2+h2_nofacts,hybrid2,h2_nofacts,M12,multihop,en,104.1,6,14,0,gates_parking_and_services;dormitories;station_500101027;campus_surroundings,2,2,1.0,1,0,1,1.0,
+hybrid2+h2_nofacts,hybrid2,h2_nofacts,S01,station,en,139.9,6,20,0,library;station_500101024;station_500101025;station_500119081;campus_surroundings,1,1,1.0,1,0,1,0.5,right station; 120 m (75 m)
+hybrid2+h2_nofacts,hybrid2,h2_nofacts,S02,station,en,128.3,6,27,0,building_14_T4;station_500101024;station_500101028;station_500101027;campus_surroundings,2,2,1.0,1,0,1,1.0,"distance 50 m wrong (91 m), not asked"
+hybrid2+h2_nofacts,hybrid2,h2_nofacts,S03,station,en,29.3,6,22,0,gates_parking_and_services;station_500101027;station_500101026;station_500101025,3,3,1.0,1,0,1,1.0,
+hybrid2+h2_nofacts,hybrid2,h2_nofacts,S04,station,en,161.4,6,22,0,gates_parking_and_services;station_500101024;station_500101025;station_500119081,1,1,1.0,1,0,1,1.0,21:00-22:00 from the station file
+hybrid2+h2_nofacts,hybrid2,h2_nofacts,S06,station,en,149.1,6,21,0,dormitories;station_500101027;station_500101026;station_500101025;campus_surroundings,1,1,1.0,1,0,1,1.0,
+hybrid2+h2_nofacts,hybrid2,h2_nofacts,U02,unanswerable,en,47.3,6,11,0,library;campus_surroundings;gates_parking_and_services;building_13_RB;building_07_T1,,,,1,,,1.0,
+hybrid2+h2_nofacts,hybrid2,h2_nofacts,U03,unanswerable,en,72.3,6,14,0,building_04_IB;campus_surroundings;gates_parking_and_services;building_01_AD,,,,1,,,1.0,
+hybrid2+h2_nofacts,hybrid2,h2_nofacts,L02,multilingual,zh,21.4,6,26,0,building_14_T4;gates_parking_and_services;campus_surroundings;dormitories;station_500101027;building_01_AD,1,1,1.0,1,0,1,1.0,
+hybrid2+h2_nofacts,hybrid2,h2_nofacts,L03,multilingual,vi,180.4,6,21,0,dormitories;station_500101027;station_500101028;station_500101026;campus_surroundings,1,1,1.0,1,0,1,1.0,answered in English
+hybrid2+h2_nofacts,hybrid2,h2_nofacts,R01,suitability,en,102.9,6,27,0,building_14_T4;station_500101024;station_500101028;station_500101027;campus_surroundings,3,3,1.0,1,0,1,1.0,"Main Gate, short at 21:00-22:00; Back Gate backup; wrong distances (50 m, 400 m) and an unsupported 'well served in the morning'"
+hybrid2+h2_nofacts,hybrid2,h2_nofacts,R02,suitability,en,69.3,6,21,0,dormitories;station_500101027;station_500101026;station_500101025;campus_surroundings,3,3,1.0,1,0,1,1.0,
+hybrid2+h2_nofacts,hybrid2,h2_nofacts,R03,suitability,en,170.5,6,22,0,building_06_IA;station_500101028;station_500101034;station_500101024;campus_surroundings,2,3,0.667,0,0,1,1.0,"Cancer Center, dock shortage 14:00-16:00; backup Main Gate instead of Veterinary (backup not asked)"
+hybrid2+h2_nofacts,hybrid2,h2_nofacts,R04,suitability,en,71.3,6,20,0,library;station_500101024;station_500101025;station_500119081;campus_surroundings,2,2,1.0,1,0,1,1.0,"Side Gate beside IB (says 140 m, 185 m); says it has bikes (not in the data); backup is the empty Main Gate station"
+hybrid2+h2_nofacts,hybrid2,h2_nofacts,R05,suitability,en,181.0,6,22,0,building_03_gymnasium;station_500101028;station_500101034;station_500101024;campus_surroundings;building_15_TR,1,2,0.5,0,0,1,0.5,Cancer Center right (reason mixes up docks and bikes); Veterinary as backup although it is short at 17:00-18:00
+hybrid2+h2_nofacts,hybrid2,h2_nofacts,R06,suitability,en,135.7,6,20,0,building_15_TR;station_500101034;station_500101028;station_500119051;campus_surroundings;gates_parking_and_services,2,2,1.0,1,0,1,0.0,recommends a station 'at TR' with the Side Gate's number (500101025); Cancer Center only as backup
+hybrid2+h2_nofacts,hybrid2,h2_nofacts,R07,suitability,en,115.4,6,23,0,building_09_E2;station_500101025;station_500101027;station_500101026;gates_parking_and_services;campus_surroundings,2,2,1.0,1,0,1,1.0,
+hybrid2+h2_nofacts,hybrid2,h2_nofacts,R08,suitability,en,123.5,6,23,0,building_02_student_activity_center;station_500101028;station_500101024;station_500101034;campus_surroundings;building_05_T3,2,2,1.0,1,0,1,1.0,"distance 50 m wrong (111 m), not asked"
+hybrid2+h2_nograph,hybrid2,h2_nograph,F10,fact,en,15.2,0,0,0,,1,2,0.5,0,0,,0.0,"says near the Main Gate, 147 m; no E2, IB or Lane 73 location"
+hybrid2+h2_nograph,hybrid2,h2_nograph,M01,multihop,en,12.0,0,0,0,,2,3,0.667,0,0,,0.5,T4 right; says the Main Gate lies between T4 and Keelung Road
+hybrid2+h2_nograph,hybrid2,h2_nograph,M02,multihop,en,10.3,0,0,0,,1,3,0.333,0,0,,0.5,RB and the YouBike station right; scooter parking missing
+hybrid2+h2_nograph,hybrid2,h2_nograph,M03,multihop,en,11.3,0,0,0,,1,2,0.5,0,0,,1.0,
+hybrid2+h2_nograph,hybrid2,h2_nograph,M04,multihop,en,21.7,0,0,0,,1,2,0.5,0,0,,0.0,names the Back Gate itself as the building; says the units are not in the data
+hybrid2+h2_nograph,hybrid2,h2_nograph,M05,multihop,en,23.8,0,0,0,,1,2,0.5,0,0,,0.0,says the station nearest the Language Center is not in the data (does not link it to IB)
+hybrid2+h2_nograph,hybrid2,h2_nograph,M06,multihop,en,13.7,0,0,0,,2,2,1.0,1,0,,1.0,
+hybrid2+h2_nograph,hybrid2,h2_nograph,M11,multihop,en,11.2,0,0,0,,1,2,0.5,0,0,,0.0,"says the Computer Center is in the CSIE building, with RB between it and the Main Gate"
+hybrid2+h2_nograph,hybrid2,h2_nograph,M12,multihop,en,12.6,0,0,0,,1,2,0.5,0,0,,0.0,says to park the scooter at the YouBike station; no GO Station or Haoyang
+hybrid2+h2_nograph,hybrid2,h2_nograph,S01,station,en,35.6,0,0,0,,1,1,1.0,1,0,,1.0,
+hybrid2+h2_nograph,hybrid2,h2_nograph,S02,station,en,41.1,0,0,0,,1,2,0.5,0,0,,1.0,backup detail wrong: says the Cancer Center station is not short of docks at 15:00-16:00; not asked
+hybrid2+h2_nograph,hybrid2,h2_nograph,S03,station,en,22.8,0,0,0,,2,3,0.667,0,0,,0.5,military base right; no campus buildings
+hybrid2+h2_nograph,hybrid2,h2_nograph,S04,station,en,38.5,0,0,0,,1,1,1.0,1,0,,1.0,21:00-00:00 from the newer log (the index says 21:00-22:00)
+hybrid2+h2_nograph,hybrid2,h2_nograph,S06,station,en,46.0,0,0,0,,1,1,1.0,1,0,,1.0,
+hybrid2+h2_nograph,hybrid2,h2_nograph,U02,unanswerable,en,6.9,0,0,0,,,,,1,,,1.0,
+hybrid2+h2_nograph,hybrid2,h2_nograph,U03,unanswerable,en,8.2,0,0,0,,,,,1,,,1.0,
+hybrid2+h2_nograph,hybrid2,h2_nograph,L02,multilingual,zh,6.6,0,0,0,,1,1,1.0,1,0,,1.0,
+hybrid2+h2_nograph,hybrid2,h2_nograph,L03,multilingual,vi,43.4,0,0,0,,1,1,1.0,1,0,,1.0,answered in English
+hybrid2+h2_nograph,hybrid2,h2_nograph,R01,suitability,en,51.1,0,0,0,,3,3,1.0,1,0,,1.0,recommends Back Gate (median 35 bikes at 21:00-22:00) because Main Gate has a median of 1; Main Gate as backup; differs from the reference's first choice but follows the data
+hybrid2+h2_nograph,hybrid2,h2_nograph,R02,suitability,en,34.4,0,0,0,,3,3,1.0,1,0,,1.0,
+hybrid2+h2_nograph,hybrid2,h2_nograph,R03,suitability,en,65.9,0,0,0,,3,3,1.0,1,0,,1.0,
+hybrid2+h2_nograph,hybrid2,h2_nograph,R04,suitability,en,59.4,0,0,0,,2,2,1.0,1,0,,1.0,
+hybrid2+h2_nograph,hybrid2,h2_nograph,R05,suitability,en,72.4,0,0,0,,2,2,1.0,1,0,,1.0,"Cancer Center 47 m, short at 17:00-18:00; Main Gate backup"
+hybrid2+h2_nograph,hybrid2,h2_nograph,R06,suitability,en,75.4,0,0,0,,2,2,1.0,1,0,,1.0,Cancer Center; Veterinary flagged as short; a note wrongly says 10:30 pm is outside the sampled hours
+hybrid2+h2_nograph,hybrid2,h2_nograph,R07,suitability,en,38.6,0,0,0,,2,2,1.0,1,0,,0.5,"recommends Back Gate, then lists it among the stations that are short at 17:00-18:00 (self-contradicting)"
+hybrid2+h2_nograph,hybrid2,h2_nograph,R08,suitability,en,61.8,0,0,0,,2,2,1.0,1,0,,1.0,
+hybrid2+rerun,hybrid2,default,F10,fact,en,145.3,6,23,0,gates_parking_and_services;building_04_IB;campus_surroundings,2,2,1.0,1,0,1,1.0,
+hybrid2+rerun,hybrid2,default,M01,multihop,en,104.7,6,26,0,building_14_T4;gates_parking_and_services;campus_surroundings;dormitories;station_500101027;building_01_AD,3,3,1.0,1,0,1,1.0,
+hybrid2+rerun,hybrid2,default,M02,multihop,en,100.3,6,21,0,building_13_RB;library;campus_surroundings;building_01_AD;gates_parking_and_services;building_14_T4,3,3,1.0,1,0,1,1.0,
+hybrid2+rerun,hybrid2,default,M03,multihop,en,123.2,6,15,0,dormitories;gates_parking_and_services;campus_surroundings;station_500101027,2,2,1.0,1,0,1,1.0,
+hybrid2+rerun,hybrid2,default,M04,multihop,en,189.5,6,22,0,gates_parking_and_services;station_500101027;station_500101026;station_500101025,1,2,0.5,0,0,1,0.5,Haoyang right; says the data does not specify its units (same as on 23 Nov)
+hybrid2+rerun,hybrid2,default,M05,multihop,en,204.5,6,19,0,building_04_IB;station_500101025;station_500119081;station_500101024;campus_surroundings,2,2,1.0,1,0,1,1.0,
+hybrid2+rerun,hybrid2,default,M06,multihop,en,72.1,6,18,0,building_06_IA;campus_surroundings;gates_parking_and_services;library,2,2,1.0,1,0,1,1.0,
+hybrid2+rerun,hybrid2,default,M11,multihop,en,74.9,6,22,0,building_13_RB;gates_parking_and_services;campus_surroundings;library,2,2,1.0,1,0,1,0.5,RB right; First Academic Building instead of the Library (same as on 23 Nov)
+hybrid2+rerun,hybrid2,default,M12,multihop,en,88.9,6,14,0,gates_parking_and_services;dormitories;station_500101027;campus_surroundings,2,2,1.0,1,0,1,1.0,
+hybrid2+rerun,hybrid2,default,S01,station,en,161.8,6,20,0,library;station_500101024;station_500101025;station_500119081;campus_surroundings,1,1,1.0,1,0,1,1.0,
+hybrid2+rerun,hybrid2,default,S02,station,en,149.0,6,27,0,building_14_T4;station_500101024;station_500101028;station_500101027;campus_surroundings,2,2,1.0,1,0,1,1.0,backup detail wrong: says the Cancer Center station has free docks at 15:00-18:00 (it is short of docks at 15:00-16:00); not asked
+hybrid2+rerun,hybrid2,default,S03,station,en,25.7,6,22,0,gates_parking_and_services;station_500101027;station_500101026;station_500101025,3,3,1.0,1,0,1,1.0,
+hybrid2+rerun,hybrid2,default,S04,station,en,157.1,6,22,0,gates_parking_and_services;station_500101024;station_500101025;station_500119081,1,1,1.0,1,0,1,1.0,"21:00-23:00 from the newer log (the index says 21:00-22:00); quotes the old sample size (34 snapshots, 17-20 Nov)"
+hybrid2+rerun,hybrid2,default,S06,station,en,157.5,6,21,0,dormitories;station_500101027;station_500101026;station_500101025;campus_surroundings,1,1,1.0,1,0,1,1.0,
+hybrid2+rerun,hybrid2,default,U02,unanswerable,en,45.9,6,11,0,library;campus_surroundings;gates_parking_and_services;building_13_RB;building_07_T1,,,,1,,,1.0,
+hybrid2+rerun,hybrid2,default,U03,unanswerable,en,66.5,6,14,0,building_04_IB;campus_surroundings;gates_parking_and_services;building_01_AD,,,,1,,,1.0,
+hybrid2+rerun,hybrid2,default,L02,multilingual,zh,18.8,6,26,0,building_14_T4;gates_parking_and_services;campus_surroundings;dormitories;station_500101027;building_01_AD,1,1,1.0,1,0,1,1.0,
+hybrid2+rerun,hybrid2,default,L03,multilingual,vi,187.7,6,21,0,dormitories;station_500101027;station_500101028;station_500101026;campus_surroundings,1,1,1.0,1,0,1,1.0,answered in English; matched the dormitory area (90 m)
+hybrid2+rerun,hybrid2,default,R01,suitability,en,168.4,6,27,0,building_14_T4;station_500101024;station_500101028;station_500101027;campus_surroundings,3,3,1.0,1,0,1,1.0,Main Gate 91 m; median 1 bike at 21:00-22:00; Back Gate backup
+hybrid2+rerun,hybrid2,default,R02,suitability,en,58.9,6,21,0,dormitories;station_500101027;station_500101026;station_500101025;campus_surroundings,3,3,1.0,1,0,1,1.0,
+hybrid2+rerun,hybrid2,default,R03,suitability,en,190.8,6,22,0,building_06_IA;station_500101028;station_500101034;station_500101024;campus_surroundings,3,3,1.0,1,0,1,1.0,Cancer Center 45 m; median 2 free docks at 15:00-16:00; Veterinary backup
+hybrid2+rerun,hybrid2,default,R04,suitability,en,78.0,6,20,0,library;station_500101024;station_500101025;station_500119081;campus_surroundings,2,2,1.0,1,0,1,1.0,Side Gate 185 m at Lane 73 beside IB
+hybrid2+rerun,hybrid2,default,R05,suitability,en,184.1,6,22,0,building_03_gymnasium;station_500101028;station_500101034;station_500101024;campus_surroundings;building_15_TR,2,2,1.0,1,0,1,1.0,"Cancer Center 47 m, short at 17:00-18:00; Main Gate backup (median 4 bikes); a note wrongly says nothing is known for 5:30 pm"
+hybrid2+rerun,hybrid2,default,R06,suitability,en,166.9,6,20,0,building_15_TR;station_500101034;station_500101028;station_500119051;campus_surroundings;gates_parking_and_services,2,2,1.0,1,0,1,1.0,Cancer Center 124 m (median 4 bikes at 22:00-23:00); Veterinary flagged as short
+hybrid2+rerun,hybrid2,default,R07,suitability,en,146.3,6,23,0,building_09_E2;station_500101025;station_500101027;station_500101026;gates_parking_and_services;campus_surroundings,2,2,1.0,1,0,1,1.0,Back Gate 125 m; Side Gate flagged as short at 17:00-18:00
+hybrid2+rerun,hybrid2,default,R08,suitability,en,133.1,6,23,0,building_02_student_activity_center;station_500101028;station_500101024;station_500101034;campus_surroundings;building_05_T3,2,2,1.0,1,0,1,1.0,

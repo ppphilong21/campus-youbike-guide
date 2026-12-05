@@ -34,6 +34,7 @@ import requests
 import hybrid
 import kg_view
 from graph_query import GRAPHRAG_ROOT, _merge
+import policy
 import walk_route  # noqa: E402
 
 SNAPSHOTS = hybrid.ROOT / "data" / "raw" / "snapshots.csv"   # written by scripts/snapshot.py
@@ -468,6 +469,8 @@ TASK_GENERAL = """Answer the question directly in one or two short paragraphs. U
 
 TASK_ROUTE = """The question asks how to walk from one place to another. Follow the walking route in the Facts step by step, in plain sentences: where to start, the places you pass, where you arrive, and the total distance and time. Use the source texts only to say how to recognise a place. Do not add turns, streets or shortcuts that are not in the data. End with one sentence saying that each step can be seen in 360° in the app."""
 
+TASK_POLICY = """The question is about a message on a YouBike bike's screen, a bike or station that is out of service, or a problem when returning a bike. Answer in plain sentences: what the message or problem means, why it happens when the Facts give a cause, and what to do, step by step. When the Facts give a customer service number, end with it. Use only the Facts and Sources; if they do not cover the situation, say so and suggest calling customer service."""
+
 ROUTE_LINE = """
 If the Facts include a walking route, add a **Way:** line that follows it."""
 
@@ -597,6 +600,9 @@ def answer(question, root=None, response_type=None, overrides=None, live=True, k
     if me and not places:
         near = nearest_place(me)
         places = [me] + ([near] if near else [])
+    hit = policy.match(question)
+    if hit:  # a screen message or a failed return: answered from the policy data, no route needed
+        return policy_answer(question, root, overrides, hit, places, me, live, start)
     if not places:  # nothing to start a route from: same as Local search
         res = hybrid.answer(question, "local", root=root, overrides=overrides)
         res["mode"] = "hybrid2"
@@ -691,4 +697,39 @@ def answer(question, root=None, response_type=None, overrides=None, live=True, k
                   "near": places[1]["name"] if place is me and len(places) > 1 else None} if me else None),
         "ablation": opts or None,
         "prompt_tokens": p_tok, "completion_tokens": c_tok,
+    }
+
+
+def policy_answer(question, root, overrides, hit, places, me, live, start):
+    """Answer a question about a screen message, an out-of-service bike or station, or a failed
+    return from data/screen_messages.csv (Facts) and the policy text (Sources). Station cards
+    are added when the question also names a place, so the live in-service flag is visible."""
+    facts = policy.facts(hit)
+    ctx = {"relationships": [], "sources": policy.source_text(), "entities": []}
+    cards, live_error, place = [], None, (places[0] if places else None)
+    if place is not None:
+        dist = {s["sno"]: round(hybrid.ns.haversine_m(place["lat"], place["lng"], float(s["lat"]), float(s["lng"])))
+                for s in hybrid.campus_stations()}
+        feed = None
+        try:
+            feed = hybrid.ns.fetch_stations() if live else None
+        except Exception as exc:  # network down, API changed, ...
+            live_error = f"{type(exc).__name__}: {exc}"
+        cards = hybrid.live_cards(sorted(dist, key=dist.get)[:3], feed, dist)
+    system = SYSTEM.format(task=TASK_POLICY, data=build_data(facts, ctx))
+    text, p_tok, c_tok = chat(system, question, root, overrides)
+    sources = [("facts", f"F{i}", f) for i, f in enumerate(facts, 1)]
+    sources += [("sources", c["doc"], c["text"]) for c in ctx["sources"]]
+    return {
+        "question": question, "mode": "hybrid2", "place": place["name"] if place else None,
+        "place_coords": (place["lat"], place["lng"]) if place else None, "stations": cards,
+        "live_error": live_error, "notes": ["Answered from the YouBike screen-message data (policy)."],
+        "answer": text, "sources": sources, "seconds": time.perf_counter() - start,
+        "graph_context": {"entities": [], "relationships": [], "reports": [], "sources": len(ctx["sources"])},
+        "context": {"sources": ctx["sources"], "relationships": [], "entities": [], "facts": facts},
+        "route": {"places": [p["name"] for p in places], "hour": None, "returning": hit["return_problem"],
+                  "campus_edges": []},
+        "walk": None, "place_card": None, "tour_start": None, "policy": hit,
+        "here": ({"lat": me["lat"], "lng": me["lng"], "accuracy": me.get("accuracy"), "near": None} if me else None),
+        "ablation": None, "prompt_tokens": p_tok, "completion_tokens": c_tok,
     }

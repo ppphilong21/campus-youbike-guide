@@ -1,0 +1,715 @@
+{
+ "question": "Đi từ thư viện đến toà TR như thế nào?",
+ "mode": "hybrid2",
+ "place": "Library",
+ "place_coords": [
+  25.013844,
+  121.541278
+ ],
+ "stations": [
+  {
+   "sno": "500101024",
+   "name": "NTUST(Main Gate)",
+   "name_zh": "臺灣科技大學正門",
+   "distance_m": 75,
+   "bikes": 11,
+   "free_docks": 38,
+   "active": true,
+   "updated": "2026-12-05 15:58:04",
+   "tour_url": "https://livetour.istaging.com/86265848-08c9-4adf-a1e2-3fb985c62184?index=3",
+   "lat": 25.01451,
+   "lng": 121.54142,
+   "tour_from": {
+    "id": "A03",
+    "name": "Library"
+   },
+   "tour_path": [
+    "A03",
+    "A01",
+    "A02"
+   ]
+  },
+  {
+   "sno": "500101025",
+   "name": "NTUST(Side Gate)",
+   "name_zh": "臺灣科技大學側門",
+   "distance_m": 185,
+   "bikes": 10,
+   "free_docks": 87,
+   "active": true,
+   "updated": "2026-12-05 15:58:04",
+   "tour_url": "",
+   "lat": 25.01295,
+   "lng": 121.53973
+  },
+  {
+   "sno": "500119081",
+   "name": "NTU Teaching and Research Building(North)",
+   "name_zh": "臺大教研館北側",
+   "distance_m": 227,
+   "bikes": 12,
+   "free_docks": 14,
+   "active": true,
+   "updated": "2026-12-05 15:58:04",
+   "tour_url": "",
+   "lat": 25.01337,
+   "lng": 121.53909
+  },
+  {
+   "sno": "500101027",
+   "name": "NTUST(Back Gate)",
+   "name_zh": "臺灣科技大學後門",
+   "distance_m": 228,
+   "bikes": 4,
+   "free_docks": 95,
+   "active": true,
+   "updated": "2026-12-05 15:58:04",
+   "tour_url": "https://livetour.istaging.com/86265848-08c9-4adf-a1e2-3fb985c62184?index=3",
+   "lat": 25.01182,
+   "lng": 121.54165,
+   "tour_from": {
+    "id": "A03",
+    "name": "Library"
+   },
+   "tour_path": [
+    "A03",
+    "A04",
+    "A05",
+    "A06",
+    "A07",
+    "A08"
+   ]
+  }
+ ],
+ "live_error": null,
+ "notes": [],
+ "answer": "Đi từ Thư viện đến Toà TR, bạn bắt đầu tại Thư viện, sau đó đi về phía nam của T4 (khoảng 29 m), tiếp đó đi đến đầu phía tây của T4 (khoảng 82 m) trên con đường phía bắc sân tennis, rồi đi đến khu vực bên cạnh các sân bóng chuyền và bóng rổ (khoảng 69 m), và cuối cùng đến Toà TR (khoảng 68 m). Tổng khoảng cách là khoảng 247 m, mất khoảng 3 phút khi đi bộ. Mỗi bước có thể được xem trong 360° trên ứng dụng. [Data: Facts (F4)]",
+ "sources": [
+  [
+   "facts",
+   "F1",
+   "The nearest campus gate to Library is the Main Gate, about 70 m."
+  ],
+  [
+   "facts",
+   "F2",
+   "TR Building is about 204 m from Library."
+  ],
+  [
+   "facts",
+   "F3",
+   "NTUST(Main Gate) station is about 75 m from Library in a straight line (the nearest). Its nearest campus gate is the Main Gate, about 120 m, the same gate that is nearest to Library. On the campus map it is marked on Keelung Road in front of T1 and RB. In the weekday snapshots it was often short (fewer than 3) of bikes at 21:00-00:00."
+  ],
+  [
+   "facts",
+   "F4",
+   "Walking route from Library to TR Building along the campus paths of the 360° tour: Library -> South of T4 (about 29 m) [between the Library, the Auditorium and T4; 360° view A09] -> West end of T4 (about 82 m) [on the path north of the tennis court; 360° view A10] -> By the courts (about 69 m) [on the path between the volleyball and basketball courts; 360° view A11] -> TR Building (about 68 m). In total about 247 m, about 3 min on foot (the straight-line distance is about 204 m)."
+  ],
+  [
+   "relationships",
+   "LIBRARY -> MAIN GATE",
+   "The Main Gate is located between the Library and the IB building on Keelung Road Section 4"
+  ],
+  [
+   "relationships",
+   "TR BUILDING -> KEELUNG ROAD",
+   "The TR building is located near Keelung Road"
+  ],
+  [
+   "relationships",
+   "KEELUNG ROAD -> MAIN GATE",
+   "The Main Gate is located on Keelung Road Section 4"
+  ],
+  [
+   "relationships",
+   "LIBRARY -> RESEARCH BUILDING",
+   "The Research Building is located between T1 and the Library on Keelung Road"
+  ],
+  [
+   "relationships",
+   "RESEARCH BUILDING -> KEELUNG ROAD",
+   "The Research Building is located on Keelung Road in front of the campus"
+  ],
+  [
+   "relationships",
+   "LIBRARY -> YOUBIKE2.0_NTUST_MAIN_GATE",
+   "YOUBIKE2.0_NTUST_MAIN_GATE and the LIBRARY are closely situated, with the LIBRARY serving as a prominent landmark near the YouBike2.0_NTUST_MAIN_GATE station. This proximity indicates that the library is physically…"
+  ],
+  [
+   "relationships",
+   "YOUBIKE2.0_NTUST_MAIN_GATE -> ATHLETIC FIELD",
+   "Athletic Field is located near the YouBike2.0_NTUST_MAIN_GATE station"
+  ],
+  [
+   "relationships",
+   "ATHLETIC FIELD -> TR",
+   "The Athletic Field is located between TR and T1 on the corner of Keelung Road and Lane 155"
+  ],
+  [
+   "relationships",
+   "TR BUILDING -> LANE 155 PARKING LOT",
+   "The Lane 155 parking lot is located at the end of the TR Building along Lane 155>"
+  ],
+  [
+   "relationships",
+   "LANE 155 PARKING LOT -> TR",
+   "A security post stands at the entrance of the Lane 155 parking lot next to TR"
+  ],
+  [
+   "relationships",
+   "LIBRARY -> HUAXIA SHUTTLE BUS STOP",
+   "The shuttle bus stop for the Huaxia campus is located in front of the Library"
+  ],
+  [
+   "relationships",
+   "LIBRARY -> RB BUILDING",
+   "The Library is located between the Main Gate and the RB building on Lane 155"
+  ],
+  [
+   "relationships",
+   "LIBRARY -> AD BUILDING",
+   "The Library is located between the Main Gate and the AD building on Lane 155"
+  ],
+  [
+   "relationships",
+   "TR BUILDING -> LANE 155",
+   "The TR Building is located along Lane 155 at the corner of Keelung Road>"
+  ],
+  [
+   "relationships",
+   "TR BUILDING -> COLLEGE OF APPLIED SCIENCES",
+   "The College of Applied Sciences is a department located within the TR Building>"
+  ],
+  [
+   "relationships",
+   "TR BUILDING -> GRADUATE INSTITUTE OF APPLIED SCIENCE AND TECHNOLOGY",
+   "The Graduate Institute of Applied Science and Technology is a department located within the TR Building>"
+  ],
+  [
+   "relationships",
+   "MAIN GATE -> FIRST ACADEMIC BUILDING",
+   "The First Academic Building is located near the Main Gate on the Lane 155 side of Keelung Road"
+  ],
+  [
+   "relationships",
+   "MAIN GATE -> LANE 155",
+   "The Main Gate is located on Lane 155 at Taiwan Tech campus"
+  ],
+  [
+   "relationships",
+   "MAIN GATE -> RESEARCH BUILDING",
+   "The Research Building is located on the Lane 155 side of the Main Gate"
+  ],
+  [
+   "relationships",
+   "MAIN_GATE -> IB",
+   "IB is located near the Main Gate on Keelung Road Section 4"
+  ],
+  [
+   "relationships",
+   "MAIN_GATE -> AD",
+   "AD is a landmark located near the Main Gate on Keelung Road Section 4"
+  ],
+  [
+   "sources",
+   "library",
+   "Source: Official Taiwan Tech campus layout map (國立臺灣科技大學校園平面配置圖, Layout of Taiwan Tech), read by the project team on 2026-11-15.\n\nLibrary (圖書館)\nType: public facility, number 17 on the campus map.\nLocation: The Library is near the Main Gate, on the Lane 155 side of the entrance path, between RB and the AD building. The shuttle bus stop for the Huaxia campus is in front of it.\n"
+  ],
+  [
+   "sources",
+   "building_15_TR",
+   "Source: Official Taiwan Tech campus layout map (國立臺灣科技大學校園平面配置圖, Layout of Taiwan Tech), read by the project team on 2026-11-15.\n\nTR Building (研揚大樓)\nType: academic building, number 15 on the campus map, building code TR.\nLocation: TR is a narrow building along Lane 155 at the Keelung Road corner of campus, beside the Athletic Field. The Lane 155 parking lot and a security post are at its end, and the NTU Veterinary Hospital is across Lane 155.\nUnits in TR Building:\n- College of Applied Sciences (應用科技學院)\n- Graduate Institute of Applied Science and Technology (應用科技研究所)\n- Graduate Institute of Biomedical Engineering (醫學工程研究所)\n- Graduate Institute of Patent (專利研究所)\n- Bachelor's Program of Applied Science and Technology (應用科技學士學位學程)\n- Inter-Disciplinary Bachelor's Program (不分系學士班)\n- Graduate Institute of Technology Management (科技管理研究所)\n- Hsinchu Campus Office (新竹分部辦公室)\n"
+  ],
+  [
+   "sources",
+   "gates_parking_and_services",
+   "Source: Official Taiwan Tech campus layout map (國立臺灣科技大學校園平面配置圖, Layout of Taiwan Tech), read by the project team on 2026-11-15.\n\nGates, parking, shuttle buses and services at Taiwan Tech\n\nGraduate Student Parking Lot (碩博士停車場)\nType: parking, number 25 on the campus map.\nLocation: The graduate student parking lot is outside the campus wall at the corner of Alley 68 and Lane 41, next to a military base. The map marks it as car parking.\n\nMain Gate (大門)\nType: campus gate.\nLocation: The Main Gate is on Keelung Road Section 4, between the Library and the IB building. A security post stands beside it.\n\nBack Gate (Haoyang side) (後門)\nType: campus gate.\nLocation: The Back Gate on Alley 68 is between the 2nd Student Dormitory and the Haoyang Experimental Building. The official map shows a YouBike 2.0 station just outside it.\n\nBack Gate (dormitory side) (後門（宿舍側）)\nType: campus gate.\nLocation: A second Back Gate is near the 1st Student Dormitory and International House 2, at the end of the path that passes T3.\n\nUnderground Parking Entrance (地下停車場入口)\nType: parking.\nLocation: The entrance to the underground car park is on the Lane 41 and Lane 73 side of campus, between E2 and the IB building, next to a security post.\n\nLane 155 Parking Lot (停車場（研揚大樓旁）)\nType: parking.\nLocation: A parking lot is on the Lane 155 side next to the TR building, with a security post at its entrance. The map shows car and scooter parking signs on Lane 155 here.\n\nScooter Parking (Keelung Road front) (機車停車"
+  ],
+  [
+   "sources",
+   "building_13_RB",
+   "Source: Official Taiwan Tech campus layout map (國立臺灣科技大學校園平面配置圖, Layout of Taiwan Tech), read by the project team on 2026-11-15.\n\nResearch Building (綜合研究大樓)\nType: academic building, number 13 on the campus map, building code RB.\nLocation: RB is on the Keelung Road front of campus, on the Lane 155 side of the Main Gate, between T1 and the Library. The official map shows a scooter parking area and a YouBike 2.0 station on Keelung Road in front of it.\nUnits in Research Building:\n- College of Design (設計學院)\n- Department of Architecture (建築系)\n- Department of Design (設計系)\n- Computer Center (電子計算機中心)\n- RB-101 Conference Room (RB101會議室)\n- RB-102 International Conference Room (國際會議廳)\n- RB-105 Lecture Hall (演講廳)\n"
+  ],
+  [
+   "sources",
+   "gates_parking_and_services",
+   "ia campus stops in front of the Library, just inside the Main Gate.\n\nShuttle Bus Stop to NTU and NTNU (三校接駁車)\nType: transport point.\nLocation: The shuttle bus to NTU and NTNU stops on the Lane 73 side, next to the IB building and the underground parking entrance.\n\nSecurity Post (Main Gate) (警衛室（大門）)\nType: security post.\nLocation: A security post stands at the Main Gate.\n\nSecurity Post (Lane 155 parking lot) (警衛室（研揚停車場）)\nType: security post.\nLocation: A security post stands at the entrance of the Lane 155 parking lot next to TR.\n\nSecurity Post (Lane 41 side) (警衛室（41巷側）)\nType: security post.\nLocation: A security post stands on the Lane 41 side at the end of E2, near the underground parking entrance.\n\nRecycling Field (資源回收場)\nType: campus service.\nLocation: The Recycling Field is in the back corner of campus on the Lane 155 side, behind the Swimming Pool.\n"
+  ],
+  [
+   "sources",
+   "campus_surroundings",
+   ".0 station: On Keelung Road in front of T1 and RB (Keelung Rd Sec 4), named YouBike2.0_臺灣科技大學正門 / YouBike2.0_NTUST(Main Gate) (station number 500101024). Nearby on the map: T1, RB, Athletic Field, Library.\n- YouBike 2.0 station: At the corner of Keelung Road and Lane 73, beside IB (Keelung Rd Sec 4 and Lane 73), named YouBike2.0_臺灣科技大學側門 / YouBike2.0_NTUST(Side Gate) (station number 500101025). Nearby on the map: IB, shuttle stop to NTU and NTNU.\n- YouBike 1.0 station: On Keelung Road in front of IB, near the Main Gate (Keelung Rd Sec 4). Nearby on the map: IB, Main Gate, AD.\n"
+  ]
+ ],
+ "seconds": 83.30637370003387,
+ "graph_context": {
+  "entities": [
+   "LIBRARY",
+   "TR BUILDING",
+   "TR",
+   "MAIN GATE",
+   "MAIN_GATE",
+   "KEELUNG ROAD",
+   "RESEARCH BUILDING",
+   "YOUBIKE2.0_NTUST_MAIN_GATE",
+   "ATHLETIC FIELD",
+   "LANE 155 PARKING LOT",
+   "HUAXIA SHUTTLE BUS STOP",
+   "RB BUILDING",
+   "AD BUILDING",
+   "LANE 155",
+   "COLLEGE OF APPLIED SCIENCES",
+   "GRADUATE INSTITUTE OF APPLIED SCIENCE AND TECHNOLOGY",
+   "FIRST ACADEMIC BUILDING",
+   "IB",
+   "AD"
+  ],
+  "relationships": [
+   [
+    "LIBRARY",
+    "MAIN GATE"
+   ],
+   [
+    "TR BUILDING",
+    "KEELUNG ROAD"
+   ],
+   [
+    "KEELUNG ROAD",
+    "MAIN GATE"
+   ],
+   [
+    "LIBRARY",
+    "RESEARCH BUILDING"
+   ],
+   [
+    "RESEARCH BUILDING",
+    "KEELUNG ROAD"
+   ],
+   [
+    "LIBRARY",
+    "YOUBIKE2.0_NTUST_MAIN_GATE"
+   ],
+   [
+    "YOUBIKE2.0_NTUST_MAIN_GATE",
+    "ATHLETIC FIELD"
+   ],
+   [
+    "ATHLETIC FIELD",
+    "TR"
+   ],
+   [
+    "TR BUILDING",
+    "LANE 155 PARKING LOT"
+   ],
+   [
+    "LANE 155 PARKING LOT",
+    "TR"
+   ],
+   [
+    "LIBRARY",
+    "HUAXIA SHUTTLE BUS STOP"
+   ],
+   [
+    "LIBRARY",
+    "RB BUILDING"
+   ],
+   [
+    "LIBRARY",
+    "AD BUILDING"
+   ],
+   [
+    "TR BUILDING",
+    "LANE 155"
+   ],
+   [
+    "TR BUILDING",
+    "COLLEGE OF APPLIED SCIENCES"
+   ],
+   [
+    "TR BUILDING",
+    "GRADUATE INSTITUTE OF APPLIED SCIENCE AND TECHNOLOGY"
+   ],
+   [
+    "MAIN GATE",
+    "FIRST ACADEMIC BUILDING"
+   ],
+   [
+    "MAIN GATE",
+    "LANE 155"
+   ],
+   [
+    "MAIN GATE",
+    "RESEARCH BUILDING"
+   ],
+   [
+    "MAIN_GATE",
+    "IB"
+   ],
+   [
+    "MAIN_GATE",
+    "AD"
+   ]
+  ],
+  "reports": [],
+  "sources": 6
+ },
+ "context": {
+  "sources": [
+   {
+    "id": "40",
+    "text": "Source: Official Taiwan Tech campus layout map (國立臺灣科技大學校園平面配置圖, Layout of Taiwan Tech), read by the project team on 2026-11-15.\n\nLibrary (圖書館)\nType: public facility, number 17 on the campus map.\nLocation: The Library is near the Main Gate, on the Lane 155 side of the entrance path, between RB and the AD building. The shuttle bus stop for the Huaxia campus is in front of it.\n",
+    "doc": "library"
+   },
+   {
+    "id": "15",
+    "text": "Source: Official Taiwan Tech campus layout map (國立臺灣科技大學校園平面配置圖, Layout of Taiwan Tech), read by the project team on 2026-11-15.\n\nTR Building (研揚大樓)\nType: academic building, number 15 on the campus map, building code TR.\nLocation: TR is a narrow building along Lane 155 at the Keelung Road corner of campus, beside the Athletic Field. The Lane 155 parking lot and a security post are at its end, and the NTU Veterinary Hospital is across Lane 155.\nUnits in TR Building:\n- College of Applied Sciences (應用科技學院)\n- Graduate Institute of Applied Science and Technology (應用科技研究所)\n- Graduate Institute of Biomedical Engineering (醫學工程研究所)\n- Graduate Institute of Patent (專利研究所)\n- Bachelor's Program of Applied Science and Technology (應用科技學士學位學程)\n- Inter-Disciplinary Bachelor's Program (不分系學士班)\n- Graduate Institute of Technology Management (科技管理研究所)\n- Hsinchu Campus Office (新竹分部辦公室)\n",
+    "doc": "building_15_TR"
+   },
+   {
+    "id": "37",
+    "text": "Source: Official Taiwan Tech campus layout map (國立臺灣科技大學校園平面配置圖, Layout of Taiwan Tech), read by the project team on 2026-11-15.\n\nGates, parking, shuttle buses and services at Taiwan Tech\n\nGraduate Student Parking Lot (碩博士停車場)\nType: parking, number 25 on the campus map.\nLocation: The graduate student parking lot is outside the campus wall at the corner of Alley 68 and Lane 41, next to a military base. The map marks it as car parking.\n\nMain Gate (大門)\nType: campus gate.\nLocation: The Main Gate is on Keelung Road Section 4, between the Library and the IB building. A security post stands beside it.\n\nBack Gate (Haoyang side) (後門)\nType: campus gate.\nLocation: The Back Gate on Alley 68 is between the 2nd Student Dormitory and the Haoyang Experimental Building. The official map shows a YouBike 2.0 station just outside it.\n\nBack Gate (dormitory side) (後門（宿舍側）)\nType: campus gate.\nLocation: A second Back Gate is near the 1st Student Dormitory and International House 2, at the end of the path that passes T3.\n\nUnderground Parking Entrance (地下停車場入口)\nType: parking.\nLocation: The entrance to the underground car park is on the Lane 41 and Lane 73 side of campus, between E2 and the IB building, next to a security post.\n\nLane 155 Parking Lot (停車場（研揚大樓旁）)\nType: parking.\nLocation: A parking lot is on the Lane 155 side next to the TR building, with a security post at its entrance. The map shows car and scooter parking signs on Lane 155 here.\n\nScooter Parking (Keelung Road front) (機車停車",
+    "doc": "gates_parking_and_services"
+   },
+   {
+    "id": "13",
+    "text": "Source: Official Taiwan Tech campus layout map (國立臺灣科技大學校園平面配置圖, Layout of Taiwan Tech), read by the project team on 2026-11-15.\n\nResearch Building (綜合研究大樓)\nType: academic building, number 13 on the campus map, building code RB.\nLocation: RB is on the Keelung Road front of campus, on the Lane 155 side of the Main Gate, between T1 and the Library. The official map shows a scooter parking area and a YouBike 2.0 station on Keelung Road in front of it.\nUnits in Research Building:\n- College of Design (設計學院)\n- Department of Architecture (建築系)\n- Department of Design (設計系)\n- Computer Center (電子計算機中心)\n- RB-101 Conference Room (RB101會議室)\n- RB-102 International Conference Room (國際會議廳)\n- RB-105 Lecture Hall (演講廳)\n",
+    "doc": "building_13_RB"
+   },
+   {
+    "id": "39",
+    "text": "ia campus stops in front of the Library, just inside the Main Gate.\n\nShuttle Bus Stop to NTU and NTNU (三校接駁車)\nType: transport point.\nLocation: The shuttle bus to NTU and NTNU stops on the Lane 73 side, next to the IB building and the underground parking entrance.\n\nSecurity Post (Main Gate) (警衛室（大門）)\nType: security post.\nLocation: A security post stands at the Main Gate.\n\nSecurity Post (Lane 155 parking lot) (警衛室（研揚停車場）)\nType: security post.\nLocation: A security post stands at the entrance of the Lane 155 parking lot next to TR.\n\nSecurity Post (Lane 41 side) (警衛室（41巷側）)\nType: security post.\nLocation: A security post stands on the Lane 41 side at the end of E2, near the underground parking entrance.\n\nRecycling Field (資源回收場)\nType: campus service.\nLocation: The Recycling Field is in the back corner of campus on the Lane 155 side, behind the Swimming Pool.\n",
+    "doc": "gates_parking_and_services"
+   },
+   {
+    "id": "20",
+    "text": ".0 station: On Keelung Road in front of T1 and RB (Keelung Rd Sec 4), named YouBike2.0_臺灣科技大學正門 / YouBike2.0_NTUST(Main Gate) (station number 500101024). Nearby on the map: T1, RB, Athletic Field, Library.\n- YouBike 2.0 station: At the corner of Keelung Road and Lane 73, beside IB (Keelung Rd Sec 4 and Lane 73), named YouBike2.0_臺灣科技大學側門 / YouBike2.0_NTUST(Side Gate) (station number 500101025). Nearby on the map: IB, shuttle stop to NTU and NTNU.\n- YouBike 1.0 station: On Keelung Road in front of IB, near the Main Gate (Keelung Rd Sec 4). Nearby on the map: IB, Main Gate, AD.\n",
+    "doc": "campus_surroundings"
+   }
+  ],
+  "relationships": [
+   {
+    "id": "310",
+    "source": "LIBRARY",
+    "target": "MAIN GATE",
+    "description": "The Main Gate is located between the Library and the IB building on Keelung Road Section 4"
+   },
+   {
+    "id": "167",
+    "source": "TR BUILDING",
+    "target": "KEELUNG ROAD",
+    "description": "The TR building is located near Keelung Road"
+   },
+   {
+    "id": "309",
+    "source": "KEELUNG ROAD",
+    "target": "MAIN GATE",
+    "description": "The Main Gate is located on Keelung Road Section 4"
+   },
+   {
+    "id": "100",
+    "source": "LIBRARY",
+    "target": "RESEARCH BUILDING",
+    "description": "The Research Building is located between T1 and the Library on Keelung Road"
+   },
+   {
+    "id": "97",
+    "source": "RESEARCH BUILDING",
+    "target": "KEELUNG ROAD",
+    "description": "The Research Building is located on Keelung Road in front of the campus"
+   },
+   {
+    "id": "185",
+    "source": "LIBRARY",
+    "target": "YOUBIKE2.0_NTUST_MAIN_GATE",
+    "description": "YOUBIKE2.0_NTUST_MAIN_GATE and the LIBRARY are closely situated, with the LIBRARY serving as a prominent landmark near the YouBike2.0_NTUST_MAIN_GATE station. This proximity indicates that the library is physically…"
+   },
+   {
+    "id": "184",
+    "source": "YOUBIKE2.0_NTUST_MAIN_GATE",
+    "target": "ATHLETIC FIELD",
+    "description": "Athletic Field is located near the YouBike2.0_NTUST_MAIN_GATE station"
+   },
+   {
+    "id": "364",
+    "source": "ATHLETIC FIELD",
+    "target": "TR",
+    "description": "The Athletic Field is located between TR and T1 on the corner of Keelung Road and Lane 155"
+   },
+   {
+    "id": "119",
+    "source": "TR BUILDING",
+    "target": "LANE 155 PARKING LOT",
+    "description": "The Lane 155 parking lot is located at the end of the TR Building along Lane 155>"
+   },
+   {
+    "id": "349",
+    "source": "LANE 155 PARKING LOT",
+    "target": "TR",
+    "description": "A security post stands at the entrance of the Lane 155 parking lot next to TR"
+   },
+   {
+    "id": "357",
+    "source": "LIBRARY",
+    "target": "HUAXIA SHUTTLE BUS STOP",
+    "description": "The shuttle bus stop for the Huaxia campus is located in front of the Library"
+   },
+   {
+    "id": "354",
+    "source": "LIBRARY",
+    "target": "RB BUILDING",
+    "description": "The Library is located between the Main Gate and the RB building on Lane 155"
+   },
+   {
+    "id": "355",
+    "source": "LIBRARY",
+    "target": "AD BUILDING",
+    "description": "The Library is located between the Main Gate and the AD building on Lane 155"
+   },
+   {
+    "id": "117",
+    "source": "TR BUILDING",
+    "target": "LANE 155",
+    "description": "The TR Building is located along Lane 155 at the corner of Keelung Road>"
+   },
+   {
+    "id": "122",
+    "source": "TR BUILDING",
+    "target": "COLLEGE OF APPLIED SCIENCES",
+    "description": "The College of Applied Sciences is a department located within the TR Building>"
+   },
+   {
+    "id": "123",
+    "source": "TR BUILDING",
+    "target": "GRADUATE INSTITUTE OF APPLIED SCIENCE AND TECHNOLOGY",
+    "description": "The Graduate Institute of Applied Science and Technology is a department located within the TR Building>"
+   },
+   {
+    "id": "66",
+    "source": "MAIN GATE",
+    "target": "FIRST ACADEMIC BUILDING",
+    "description": "The First Academic Building is located near the Main Gate on the Lane 155 side of Keelung Road"
+   },
+   {
+    "id": "356",
+    "source": "MAIN GATE",
+    "target": "LANE 155",
+    "description": "The Main Gate is located on Lane 155 at Taiwan Tech campus"
+   },
+   {
+    "id": "98",
+    "source": "MAIN GATE",
+    "target": "RESEARCH BUILDING",
+    "description": "The Research Building is located on the Lane 155 side of the Main Gate"
+   },
+   {
+    "id": "198",
+    "source": "MAIN_GATE",
+    "target": "IB",
+    "description": "IB is located near the Main Gate on Keelung Road Section 4"
+   },
+   {
+    "id": "199",
+    "source": "MAIN_GATE",
+    "target": "AD",
+    "description": "AD is a landmark located near the Main Gate on Keelung Road Section 4"
+   }
+  ],
+  "entities": [
+   {
+    "entity": "LIBRARY"
+   },
+   {
+    "entity": "TR BUILDING"
+   },
+   {
+    "entity": "TR"
+   },
+   {
+    "entity": "MAIN GATE"
+   },
+   {
+    "entity": "MAIN_GATE"
+   },
+   {
+    "entity": "KEELUNG ROAD"
+   },
+   {
+    "entity": "RESEARCH BUILDING"
+   },
+   {
+    "entity": "YOUBIKE2.0_NTUST_MAIN_GATE"
+   },
+   {
+    "entity": "ATHLETIC FIELD"
+   },
+   {
+    "entity": "LANE 155 PARKING LOT"
+   },
+   {
+    "entity": "HUAXIA SHUTTLE BUS STOP"
+   },
+   {
+    "entity": "RB BUILDING"
+   },
+   {
+    "entity": "AD BUILDING"
+   },
+   {
+    "entity": "LANE 155"
+   },
+   {
+    "entity": "COLLEGE OF APPLIED SCIENCES"
+   },
+   {
+    "entity": "GRADUATE INSTITUTE OF APPLIED SCIENCE AND TECHNOLOGY"
+   },
+   {
+    "entity": "FIRST ACADEMIC BUILDING"
+   },
+   {
+    "entity": "IB"
+   },
+   {
+    "entity": "AD"
+   }
+  ],
+  "facts": [
+   "The nearest campus gate to Library is the Main Gate, about 70 m.",
+   "TR Building is about 204 m from Library.",
+   "NTUST(Main Gate) station is about 75 m from Library in a straight line (the nearest). Its nearest campus gate is the Main Gate, about 120 m, the same gate that is nearest to Library. On the campus map it is marked on Keelung Road in front of T1 and RB. In the weekday snapshots it was often short (fewer than 3) of bikes at 21:00-00:00.",
+   "Walking route from Library to TR Building along the campus paths of the 360° tour: Library -> South of T4 (about 29 m) [between the Library, the Auditorium and T4; 360° view A09] -> West end of T4 (about 82 m) [on the path north of the tennis court; 360° view A10] -> By the courts (about 69 m) [on the path between the volleyball and basketball courts; 360° view A11] -> TR Building (about 68 m). In total about 247 m, about 3 min on foot (the straight-line distance is about 204 m)."
+  ]
+ },
+ "route": {
+  "places": [
+   "Library",
+   "TR Building"
+  ],
+  "hour": null,
+  "returning": false,
+  "campus_edges": [
+   [
+    "Library",
+    "Main Gate",
+    "nearest gate, about 70 m"
+   ],
+   [
+    "NTUST(Main Gate) station",
+    "Main Gate",
+    "nearest gate, about 120 m"
+   ],
+   [
+    "Library",
+    "NTUST(Main Gate) station",
+    "about 75 m"
+   ],
+   [
+    "Library",
+    "TR Building",
+    "walk about 247 m"
+   ]
+  ]
+ },
+ "walk": {
+  "origin": "Library",
+  "dest": "TR Building",
+  "nodes": [
+   "A09",
+   "A10",
+   "A11"
+  ],
+  "legs": [
+   [
+    "Library",
+    "South of T4",
+    29
+   ],
+   [
+    "South of T4",
+    "West end of T4",
+    82
+   ],
+   [
+    "West end of T4",
+    "By the courts",
+    69
+   ],
+   [
+    "By the courts",
+    "TR Building",
+    68
+   ]
+  ],
+  "stops": [
+   [
+    "Library",
+    null,
+    0
+   ],
+   [
+    "South of T4",
+    "A09",
+    29
+   ],
+   [
+    "West end of T4",
+    "A10",
+    82
+   ],
+   [
+    "By the courts",
+    "A11",
+    69
+   ],
+   [
+    "TR Building",
+    null,
+    68
+   ]
+  ],
+  "metres": 247,
+  "minutes": 3,
+  "direct": false,
+  "off_route": [],
+  "straight_m": 204,
+  "origin_pt": [
+   25.013844,
+   121.541278
+  ],
+  "dest_pt": [
+   25.014974,
+   121.542877
+  ]
+ },
+ "place_card": {
+  "name": "TR Building",
+  "name_zh": "研揚大樓",
+  "code": "TR",
+  "map_no": "15",
+  "category": "academic",
+  "about": "TR is a narrow building along Lane 155 at the Keelung Road corner of campus, beside the Athletic Field.",
+  "units": [
+   "College of Applied Sciences",
+   "Graduate Institute of Applied Science and Technology",
+   "Graduate Institute of Biomedical Engineering",
+   "Graduate Institute of Patent",
+   "Bachelor's Program of Applied Science and Technology",
+   "Inter-Disciplinary Bachelor's Program",
+   "Graduate Institute of Technology Management",
+   "Hsinchu Campus Office"
+  ],
+  "photo": null,
+  "panorama": {
+   "id": "A12",
+   "name": "Lane 155 entrance",
+   "url": "https://livetour.istaging.com/86265848-08c9-4adf-a1e2-3fb985c62184?index=12",
+   "metres": 44
+  }
+ },
+ "tour_start": "A03",
+ "here": null,
+ "ablation": null,
+ "prompt_tokens": 2857,
+ "completion_tokens": 150,
+ "recorded": "2026-12-05T16:01"
+}

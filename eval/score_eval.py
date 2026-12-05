@@ -26,6 +26,7 @@ scores, with the agreement between the two.
 import argparse
 import csv
 import json
+import math
 import re
 import statistics
 import sys
@@ -36,7 +37,8 @@ ROOT = Path(__file__).resolve().parent.parent
 TYPES = ("fact", "multihop", "global", "station", "unanswerable", "multilingual", "suitability", "route")
 MODE_ORDER = ("basic", "local", "hybrid", "hybrid2", "global", "drift")
 ID_ORDER = "FMGSULRW"
-PAIRS = [("hybrid", "hybrid2")]  # modes compared on the same questions, like the ablation variants
+# modes compared on the same questions, like the ablation variants
+PAIRS = [("hybrid", "hybrid2"), ("basic", "hybrid2"), ("local", "hybrid2")]
 
 REFUSAL = (
     # English
@@ -113,7 +115,12 @@ def file_hit(expected, files):
 
 
 def system_name(rec):
+    """Mode, plus the variant if it is not the default. A run tagged <name>_rerun (the same mode run
+    again later, e.g. --tag h2_rerun) is kept apart as <mode>+rerun, so it does not replace the
+    first run and the ablation variants of that mode are compared with it."""
     v = rec.get("variant") or "default"
+    if v == "default" and str(rec.get("tag", "")).endswith("_rerun"):
+        v = "rerun"
     return rec["mode"] if v == "default" else f"{rec['mode']}+{v}"
 
 
@@ -213,18 +220,42 @@ def load_manual(path):
     return labels
 
 
+def mcnemar(b, c):
+    """Exact two-sided McNemar p from the discordant pairs: b questions only the first system got
+    right, c only the second (binomial test with p = 0.5 on b + c)."""
+    n = b + c
+    if n == 0:
+        return 1.0
+    tail = sum(math.comb(n, k) for k in range(min(b, c) + 1)) / 2 ** n
+    return min(1.0, 2 * tail)
+
+
+def pval(p):
+    return "< 0.001" if p < 0.001 else f"{p:.3f}"
+
+
 def ablation(rows):
-    """Each variant against its base mode on exactly the same questions."""
+    """Each variant against its base mode on exactly the same questions. If the mode was run again
+    (<mode>+rerun), the other variants of that mode are compared with the rerun, which ran with the
+    same code and data, and the rerun itself with the first run."""
     systems = {r["system"] for r in rows}
     variants = [s for s in order(systems) if "+" in s]
-    pairs = [(v.split("+")[0], v) for v in variants] + [(a, b) for a, b in PAIRS if a in systems and b in systems]
+
+    def base_of(v):
+        mode = v.split("+")[0]
+        rerun = f"{mode}+rerun"
+        return rerun if rerun in systems and v != rerun else mode
+
+    pairs = [(base_of(v), v) for v in variants] + [(a, b) for a, b in PAIRS if a in systems and b in systems]
     if not pairs:
         return []
     by = {(r["system"], r["id"]): r for r in rows}
-    out = ["", "## Ablation (same questions as the base mode)", "",
-           "| Change | Questions | Accuracy base → variant | Recall base → variant | Median s base → variant "
-           "| By hand base → variant |",
-           "| --- | ---: | :---: | :---: | :---: | :---: |"]
+    out = ["", "## Ablation and paired comparisons (same questions)", "",
+           "By hand: share fully right. McNemar: exact two-sided test on the questions that only one of "
+           "the two got fully right (hand labels).", "",
+           "| Base → compared | Questions | Accuracy | Recall | Median s | By hand "
+           "| Only base right | Only compared right | McNemar p |",
+           "| --- | ---: | :---: | :---: | :---: | :---: | ---: | ---: | ---: |"]
     for base, v in pairs:
         ids = [i for (s, i) in by if s == v and (base, i) in by]
         if not ids:
@@ -236,13 +267,16 @@ def ablation(rows):
             return statistics.median(t) if t else None
 
         b, w = [p[0] for p in pair], [p[1] for p in pair]
-        hand = ""
+        hand = " | – | – | – | –"
         if all(r.get("manual") not in ("", None) for r in b + w):
-            hand = (f" | {pct(mean(int(float(r['manual']) == 1) for r in b))} → "
-                    f"{pct(mean(int(float(r['manual']) == 1) for r in w))}")
-        out.append(f"| {v} | {len(ids)} | {pct(mean(r['accuracy'] for r in b))} → {pct(mean(r['accuracy'] for r in w))} "
+            right = [(float(x["manual"]) == 1, float(y["manual"]) == 1) for x, y in pair]
+            only_b = sum(1 for x, y in right if x and not y)
+            only_v = sum(1 for x, y in right if y and not x)
+            hand = (f" | {pct(mean(int(x) for x, _ in right))} → {pct(mean(int(y) for _, y in right))}"
+                    f" | {only_b} | {only_v} | {pval(mcnemar(only_b, only_v))}")
+        out.append(f"| {base} → {v} | {len(ids)} | {pct(mean(r['accuracy'] for r in b))} → {pct(mean(r['accuracy'] for r in w))} "
                    f"| {pct(mean(r['recall'] for r in b))} → {pct(mean(r['recall'] for r in w))} "
-                   f"| {secs(med(b))} → {secs(med(w))}{hand or ' | –'} |")
+                   f"| {secs(med(b))} → {secs(med(w))}{hand} |")
     return out
 
 
@@ -330,6 +364,8 @@ def main():
     p.add_argument("--out", default="", help="folder for the tables (default: next to the first results file)")
     p.add_argument("--manual", default="", help="hand labels CSV (default: manual_labels.csv next to the "
                                                  "first results file, if it exists)")
+    p.add_argument("--systems", default="", help="only these systems, e.g. hybrid2,hybrid2+rerun "
+                                                  "(names as in the tables: mode, or mode+variant)")
     args = p.parse_args()
     if hasattr(sys.stdout, "reconfigure"):
         sys.stdout.reconfigure(errors="replace")
@@ -337,6 +373,9 @@ def main():
     with open(args.questions, encoding="utf-8", newline="") as f:
         questions = {r["id"]: r for r in csv.DictReader(f)}
     best = load(args.results)
+    if args.systems:
+        keep = {x.strip() for x in args.systems.split(",") if x.strip()}
+        best = {k: v for k, v in best.items() if k[0] in keep}
     if args.show:
         show([i.strip() for i in args.show.split(",") if i.strip()], best, questions)
         return

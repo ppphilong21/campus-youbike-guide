@@ -1,0 +1,394 @@
+{
+ "extracted_graph": {
+  "nodes": 348,
+  "edges": 414,
+  "components": 87
+ },
+ "after_entity_resolution": {
+  "nodes": 308,
+  "edges": 379,
+  "components": 80
+ },
+ "pagerank_top10_before_er": [
+  [
+   "YOUBIKE",
+   0.0525
+  ],
+  [
+   "IA BUILDING",
+   0.0303
+  ],
+  [
+   "TR BUILDING",
+   0.0233
+  ],
+  [
+   "MAIN GATE",
+   0.0202
+  ],
+  [
+   "BACK GATE",
+   0.0192
+  ],
+  [
+   "RESEARCH BUILDING",
+   0.018
+  ],
+  [
+   "HAOYANG EXPERIMENTAL BUILDING",
+   0.0156
+  ],
+  [
+   "LIBRARY",
+   0.0146
+  ],
+  [
+   "ENGINEERING BUILDING 2",
+   0.0142
+  ],
+  [
+   "ALLEY 68",
+   0.014
+  ]
+ ],
+ "pagerank_top10_after_er": [
+  [
+   "YouBike 2.0 (Taipei)",
+   0.0625
+  ],
+  [
+   "IA Building",
+   0.0342
+  ],
+  [
+   "TR Building",
+   0.0276
+  ],
+  [
+   "Research Building",
+   0.0258
+  ],
+  [
+   "Back Gate (Haoyang side)",
+   0.0204
+  ],
+  [
+   "Main Gate",
+   0.0201
+  ],
+  [
+   "Engineering Building 2",
+   0.0184
+  ],
+  [
+   "Haoyang Experimental Building",
+   0.0157
+  ],
+  [
+   "Administration Building",
+   0.0155
+  ],
+  [
+   "Library",
+   0.0151
+  ]
+ ],
+ "betweenness_top10_after_er": [
+  [
+   "Youbike Station",
+   0.2049
+  ],
+  [
+   "Back Gate (Haoyang side)",
+   0.2013
+  ],
+  [
+   "Taipei City",
+   0.1955
+  ],
+  [
+   "Base Rates",
+   0.186
+  ],
+  [
+   "Tpe City Single Rental",
+   0.1846
+  ],
+  [
+   "Credit Card",
+   0.1804
+  ],
+  [
+   "YouBike 2.0 (Taipei)",
+   0.1539
+  ],
+  [
+   "Lane 41",
+   0.0795
+  ],
+  [
+   "IA Building",
+   0.0737
+  ],
+  [
+   "Main Gate",
+   0.0658
+  ]
+ ],
+ "communities": {
+  "louvain_communities": 88,
+  "leiden_level0_communities": 16,
+  "nodes_compared": 232,
+  "nmi_louvain_vs_leiden": 0.84,
+  "ari_louvain_vs_leiden": 0.707
+ },
+ "largest_communities": [
+  {
+   "size": 43,
+   "top_members": [
+    "Research Building",
+    "Main Gate",
+    "Administration Building",
+    "Library"
+   ],
+   "types": [
+    "BUILDING 7",
+    "FACILITY 7",
+    "OFFICE 7"
+   ]
+  },
+  {
+   "size": 40,
+   "top_members": [
+    "YouBike 2.0 (Taipei)",
+    "Ic Card",
+    "Credit Card",
+    "Membership Agreement"
+   ],
+   "types": [
+    "SERVICE 14",
+    "PAYMENT_METHOD 6",
+    "RULE 6"
+   ]
+  },
+  {
+   "size": 29,
+   "top_members": [
+    "Engineering Building 2",
+    "International Building",
+    "Second Academic Building",
+    "Gongguan Park station"
+   ],
+   "types": [
+    "ROAD 7",
+    "FACILITY 5",
+    "BUILDING 4"
+   ]
+  },
+  {
+   "size": 27,
+   "top_members": [
+    "Back Gate (Haoyang side)",
+    "Haoyang Experimental Building",
+    "Alley 68",
+    "NTUST(Back Gate) station"
+   ],
+   "types": [
+    "BUILDING 9",
+    "FACILITY 4",
+    "DORMITORY 3"
+   ]
+  },
+  {
+   "size": 22,
+   "top_members": [
+    "IA Building",
+    "NTU Cancer Center station",
+    "NTU Cancer Center",
+    "Lane_155"
+   ],
+   "types": [
+    "FACILITY 14",
+    "LANDMARK 2",
+    "ROAD 2"
+   ]
+  },
+  {
+   "size": 22,
+   "top_members": [
+    "TR Building",
+    "Athletic Field",
+    "Lane 155",
+    "Youbike2.0_At_Tr_Building"
+   ],
+   "types": [
+    "DEPARTMENT 5",
+    "ROAD 3",
+    "BUILDING 2"
+   ]
+  },
+  {
+   "size": 19,
+   "top_members": [
+    "Student Activity Center",
+    "Gymnasium",
+    "Third Academic Building",
+    "International House 2"
+   ],
+   "types": [
+    "FACILITY 5",
+    "BUILDING 4",
+    "DEPARTMENT 2"
+   ]
+  },
+  {
+   "size": 10,
+   "top_members": [
+    "Youbike App",
+    "Single Rental",
+    "\"Return Instructions\"",
+    "\"Scan Qr Code\""
+   ],
+   "types": [
+    "SERVICE 6",
+    "OFFICE 3",
+    "RULE 1"
+   ]
+  }
+ ],
+ "catchment_purity": {
+  "communities": 6,
+  "members": 96,
+  "purity": 0.76,
+  "random_purity_mean": 0.382,
+  "p_value": 0.0,
+  "detail": [
+   {
+    "members_with_station": 16,
+    "dominant_station": "NTU Cancer Center station",
+    "purity": 1.0
+   },
+   {
+    "members_with_station": 17,
+    "dominant_station": "NTU Cancer Center station",
+    "purity": 0.82
+   },
+   {
+    "members_with_station": 10,
+    "dominant_station": "NTUST(Side Gate) station",
+    "purity": 0.7
+   },
+   {
+    "members_with_station": 15,
+    "dominant_station": "NTUST(Back Gate) station",
+    "purity": 0.87
+   },
+   {
+    "members_with_station": 14,
+    "dominant_station": "NTU Veterinary Hospital station",
+    "purity": 0.57
+   },
+   {
+    "members_with_station": 24,
+    "dominant_station": "NTUST(Main Gate) station",
+    "purity": 0.62
+   }
+  ]
+ },
+ "walkway": {
+  "betweenness": {
+   "A03": 0.682,
+   "A04": 0.485,
+   "A09": 0.485,
+   "A05": 0.409,
+   "A10": 0.409,
+   "A06": 0.303,
+   "A11": 0.303,
+   "A01": 0.167,
+   "A07": 0.167,
+   "A12": 0.167,
+   "A02": 0.0,
+   "A08": 0.0,
+   "A13": 0.0
+  },
+  "articulation_points": [
+   "A01",
+   "A03",
+   "A04",
+   "A05",
+   "A06",
+   "A07",
+   "A09",
+   "A10",
+   "A11",
+   "A12"
+  ],
+  "is_tree": true,
+  "diameter_clicks": 10,
+  "eccentricity": {
+   "A01": 6,
+   "A02": 7,
+   "A03": 5,
+   "A04": 6,
+   "A05": 7,
+   "A06": 8,
+   "A07": 9,
+   "A08": 10,
+   "A09": 6,
+   "A10": 7,
+   "A11": 8,
+   "A12": 9,
+   "A13": 10
+  }
+ },
+ "station_catchment": [
+  {
+   "station": "NTUST(Side Gate)",
+   "units": 20,
+   "buildings": 3,
+   "in_tour": false
+  },
+  {
+   "station": "NTU Cancer Center",
+   "units": 20,
+   "buildings": 6,
+   "in_tour": true
+  },
+  {
+   "station": "NTUST(Main Gate)",
+   "units": 14,
+   "buildings": 7,
+   "in_tour": true
+  },
+  {
+   "station": "NTUST(Back Gate)",
+   "units": 10,
+   "buildings": 10,
+   "in_tour": true
+  },
+  {
+   "station": "NTU Veterinary Hospital",
+   "units": 8,
+   "buildings": 1,
+   "in_tour": false
+  },
+  {
+   "station": "Gongguan Park",
+   "units": 1,
+   "buildings": 2,
+   "in_tour": false
+  }
+ ],
+ "link_prediction": {
+  "units_with_building": 73,
+  "pairs_in_extracted_graph": 70,
+  "pairs_stated_as_edges": 44,
+  "candidates": 49,
+  "hits@1": 0.029,
+  "hits@3": 0.071,
+  "mrr": 0.099,
+  "random_hits@1": 0.02,
+  "random_hits@3": 0.061,
+  "random_mrr": 0.091
+ }
+}

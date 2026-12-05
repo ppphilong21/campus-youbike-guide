@@ -241,3 +241,96 @@ hybrid2,U02,1,
 hybrid2,U03,1,
 hybrid2,L02,1,
 hybrid2,L03,1,answered in English; matched the dormitory area (90 m)
+hybrid2+rerun,F10,1,
+hybrid2+rerun,M01,1,
+hybrid2+rerun,M02,1,
+hybrid2+rerun,M03,1,
+hybrid2+rerun,M04,0.5,Haoyang right; says the data does not specify its units (same as on 23 Nov)
+hybrid2+rerun,M05,1,
+hybrid2+rerun,M06,1,
+hybrid2+rerun,M11,0.5,RB right; First Academic Building instead of the Library (same as on 23 Nov)
+hybrid2+rerun,M12,1,
+hybrid2+rerun,S01,1,
+hybrid2+rerun,S02,1,backup detail wrong: says the Cancer Center station has free docks at 15:00-18:00 (it is short of docks at 15:00-16:00); not asked
+hybrid2+rerun,S03,1,
+hybrid2+rerun,S04,1,"21:00-23:00 from the newer log (the index says 21:00-22:00); quotes the old sample size (34 snapshots, 17-20 Nov)"
+hybrid2+rerun,S06,1,
+hybrid2+rerun,U02,1,
+hybrid2+rerun,U03,1,
+hybrid2+rerun,L02,1,
+hybrid2+rerun,L03,1,answered in English; matched the dormitory area (90 m)
+hybrid2+rerun,R01,1,Main Gate 91 m; median 1 bike at 21:00-22:00; Back Gate backup
+hybrid2+rerun,R02,1,
+hybrid2+rerun,R03,1,Cancer Center 45 m; median 2 free docks at 15:00-16:00; Veterinary backup
+hybrid2+rerun,R04,1,Side Gate 185 m at Lane 73 beside IB
+hybrid2+rerun,R05,1,"Cancer Center 47 m, short at 17:00-18:00; Main Gate backup (median 4 bikes); a note wrongly says nothing is known for 5:30 pm"
+hybrid2+rerun,R06,1,Cancer Center 124 m (median 4 bikes at 22:00-23:00); Veterinary flagged as short
+hybrid2+rerun,R07,1,Back Gate 125 m; Side Gate flagged as short at 17:00-18:00
+hybrid2+rerun,R08,1,
+hybrid2+h2_nograph,F10,0,"says near the Main Gate, 147 m; no E2, IB or Lane 73 location"
+hybrid2+h2_nograph,M01,0.5,T4 right; says the Main Gate lies between T4 and Keelung Road
+hybrid2+h2_nograph,M02,0.5,RB and the YouBike station right; scooter parking missing
+hybrid2+h2_nograph,M03,1,
+hybrid2+h2_nograph,M04,0,names the Back Gate itself as the building; says the units are not in the data
+hybrid2+h2_nograph,M05,0,says the station nearest the Language Center is not in the data (does not link it to IB)
+hybrid2+h2_nograph,M06,1,
+hybrid2+h2_nograph,M11,0,"says the Computer Center is in the CSIE building, with RB between it and the Main Gate"
+hybrid2+h2_nograph,M12,0,says to park the scooter at the YouBike station; no GO Station or Haoyang
+hybrid2+h2_nograph,S01,1,
+hybrid2+h2_nograph,S02,1,backup detail wrong: says the Cancer Center station is not short of docks at 15:00-16:00; not asked
+hybrid2+h2_nograph,S03,0.5,military base right; no campus buildings
+hybrid2+h2_nograph,S04,1,21:00-00:00 from the newer log (the index says 21:00-22:00)
+hybrid2+h2_nograph,S06,1,
+hybrid2+h2_nograph,U02,1,
+hybrid2+h2_nograph,U03,1,
+hybrid2+h2_nograph,L02,1,
+hybrid2+h2_nograph,L03,1,answered in English
+hybrid2+h2_nograph,R01,1,recommends Back Gate (median 35 bikes at 21:00-22:00) because Main Gate has a median of 1; Main Gate as backup; differs from the reference's first choice but follows the data
+hybrid2+h2_nograph,R02,1,
+hybrid2+h2_nograph,R03,1,
+hybrid2+h2_nograph,R04,1,
+hybrid2+h2_nograph,R05,1,"Cancer Center 47 m, short at 17:00-18:00; Main Gate backup"
+hybrid2+h2_nograph,R06,1,Cancer Center; Veterinary flagged as short; a note wrongly says 10:30 pm is outside the sampled hours
+hybrid2+h2_nograph,R07,0.5,"recommends Back Gate, then lists it among the stations that are short at 17:00-18:00 (self-contradicting)"
+hybrid2+h2_nograph,R08,1,
+hybrid2+h2_nofacts,F10,1,
+hybrid2+h2_nofacts,M01,1,
+hybrid2+h2_nofacts,M02,1,
+hybrid2+h2_nofacts,M03,0.5,Back Gate right; says the Haoyang building is just outside it; no YouBike station
+hybrid2+h2_nofacts,M04,0.5,answers with the station template; names Haoyang next to the Back Gate (and EE); says the units are not in the data
+hybrid2+h2_nofacts,M05,1,
+hybrid2+h2_nofacts,M06,1,
+hybrid2+h2_nofacts,M11,1,RB; the Library lies between RB and the Main Gate (the full run missed this)
+hybrid2+h2_nofacts,M12,1,
+hybrid2+h2_nofacts,S01,0.5,right station; 120 m (75 m)
+hybrid2+h2_nofacts,S02,1,"distance 50 m wrong (91 m), not asked"
+hybrid2+h2_nofacts,S03,1,
+hybrid2+h2_nofacts,S04,1,21:00-22:00 from the station file
+hybrid2+h2_nofacts,S06,1,
+hybrid2+h2_nofacts,U02,1,
+hybrid2+h2_nofacts,U03,1,
+hybrid2+h2_nofacts,L02,1,
+hybrid2+h2_nofacts,L03,1,answered in English
+hybrid2+h2_nofacts,R01,1,"Main Gate, short at 21:00-22:00; Back Gate backup; wrong distances (50 m, 400 m) and an unsupported 'well served in the morning'"
+hybrid2+h2_nofacts,R02,1,
+hybrid2+h2_nofacts,R03,1,"Cancer Center, dock shortage 14:00-16:00; backup Main Gate instead of Veterinary (backup not asked)"
+hybrid2+h2_nofacts,R04,1,"Side Gate beside IB (says 140 m, 185 m); says it has bikes (not in the data); backup is the empty Main Gate station"
+hybrid2+h2_nofacts,R05,0.5,Cancer Center right (reason mixes up docks and bikes); Veterinary as backup although it is short at 17:00-18:00
+hybrid2+h2_nofacts,R06,0,recommends a station 'at TR' with the Side Gate's number (500101025); Cancer Center only as backup
+hybrid2+h2_nofacts,R07,1,
+hybrid2+h2_nofacts,R08,1,"distance 50 m wrong (111 m), not asked"
+basic,W01,0.5,street route along Keelung Road to the Lane 155 corner works; says Lane 155 runs from the Main Gate to TR; no distance
+basic,W02,0,"walks along Keelung Road past RB and T1 (towards Lane 155), then 'turns onto Alley 68', which does not meet Keelung Road"
+basic,W03,0.5,Lane 155 to Keelung Road works; says the route is about 120 m (about 300 m)
+basic,W04,0.5,answered in Vietnamese; Keelung Road to the Lane 155 corner works; says it passes IB and the E2 parking lot (other side of campus)
+basic,W05,0,answered in English; passes RB and T1 (the wrong way); says about 40 m (245 m)
+local,W01,0.5,street route along Keelung Road to the Lane 155 corner works; says a shuttle bus can be used (none runs between IB and TR); no distance
+local,W02,0,heads west along Keelung Road past T1 and RB towards Alley 68 and Lane 41 (the other side); puts the Library between the Main Gate and IB
+local,W03,0.5,Lane 155 to Keelung Road; puts the Main Gate at the Lane 73 corner opposite IB and also between T1 and RB
+local,W04,1,"answered in Vietnamese; out by the Main Gate, along Keelung Road to Lane 155, 270-310 m; misplaces the Library (start only)"
+local,W05,0,"answered in English; west along Keelung Road, then 'turns onto Alley 68' (they do not meet)"
+hybrid2,W01,1,"campus path via the Main Gate, the Library, T4 and the courts; 382 m, 5 min"
+hybrid2,W02,1,"AD west side, central lawn, path to the Back Gate; 245 m, 3 min"
+hybrid2,W03,1,"courts, T4, Library, Main Gate; 315 m, 4 min"
+hybrid2,W04,1,"answered in Vietnamese; 247 m, 3 min"
+hybrid2,W05,1,"answered in Chinese; 245 m, 3 min"

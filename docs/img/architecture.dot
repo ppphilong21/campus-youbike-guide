@@ -1,0 +1,35 @@
+digraph A {
+graph [rankdir=LR, fontname="Helvetica", nodesep=0.35, ranksep=0.6, pad=0.3,
+       label=<<b>Campus YouBike Guide: data → ontology-guided extraction → knowledge graph → GraphRAG → app</b>>, labelloc=t, fontsize=18];
+node [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=11, fillcolor="#FFFFFF", color="#9AA7B8", margin="0.15,0.08"];
+edge [color="#7F8EA3", fontname="Helvetica", fontsize=9, fontcolor="#5B6B80"];
+subgraph cluster_data { label=<<b>1. Data</b>>; color="#D5DEEA"; style=rounded; fontname="Helvetica";
+  csv [label=<Curated tables<br/><font point-size="9">61 places (georeferenced campus map), 79 units,<br/>17 stations, 13 panoramas + 12 links, 13 screen messages</font>>];
+  text [label=<Text corpus<br/><font point-size="9">47 indexed files: buildings, gates, station profiles,<br/>YouBike FAQs (+1 policy file read directly)</font>>];
+  api [label=<YouBike live API<br/><font point-size="9">bikes, free docks, in service; snapshots every 15 min</font>>];
+  tour [label=<iStaging Tour A<br/><font point-size="9">13 panoramas, the links between them, photos</font>>];
+}
+subgraph cluster_onto { label=<<b>2. Ontology</b>>; color="#D5DEEA"; style=rounded; fontname="Helvetica";
+  onto [label=<OWL ontology + SHACL shapes<br/><font point-size="9">45 classes, 16 object properties, rules;<br/>aligned with schema.org, GBFS, W3C Geo</font>>, fillcolor="#E8F1FB", color="#005BAC"];
+}
+subgraph cluster_build { label=<<b>3. KG construction</b>>; color="#D5DEEA"; style=rounded; fontname="Helvetica";
+  rdf [label=<Curated RDF KG<br/><font point-size="9">rule-based, from the tables (rdflib)</font>>];
+  extract [label=<LLM extraction (GraphRAG 3.3)<br/><font point-size="9">qwen3:4b + bge-m3 on Ollama;<br/>entity types from the ontology</font>>];
+  er [label=<Entity resolution<br/><font point-size="9">names, aliases, codes, Chinese names → cy:refersTo</font>>];
+  reason [label=<Reasoning + validation<br/><font point-size="9">OWL 2 RL (owlrl), SHACL (pyshacl)</font>>];
+}
+subgraph cluster_kg { label=<<b>4. Knowledge graphs</b>>; color="#D5DEEA"; style=rounded; fontname="Helvetica";
+  kg [label=<Campus KG (RDF/Turtle)<br/><font point-size="9">SPARQL queries; graph analytics (NetworkX)</font>>, fillcolor="#EAF6EC", color="#2E7D32"];
+  grk [label=<GraphRAG index<br/><font point-size="9">348 entities, 453 relationships,<br/>37 communities with reports, vectors (LanceDB)</font>>, fillcolor="#EAF6EC", color="#2E7D32"];
+}
+subgraph cluster_q { label=<<b>5. Retrieval</b>>; color="#D5DEEA"; style=rounded; fontname="Helvetica";
+  basic [label=<Basic (vector RAG baseline)>];
+  gr [label=<Local / Global / DRIFT>];
+  hyb [label=<<b>Hybrid (graph route)</b><br/><font point-size="9">place → gate → station paths, computed facts,<br/>walking route on the tour graph, policy facts</font>>, fillcolor="#FFF1DC", color="#B26A00"];
+}
+app [label=<<b>Streamlit app</b><br/><font point-size="9">answer with citations, station cards (live),<br/>map, 360° links, graph view</font>>, fillcolor="#0E2A47", fontcolor="white", color="#0E2A47"];
+csv -> rdf; onto -> rdf [label="classes, properties"]; onto -> extract [label="entity types"]; text -> extract;
+tour -> rdf [label="panoramas, links"]; rdf -> reason; extract -> grk; grk -> er; rdf -> er; er -> kg; reason -> kg;
+grk -> basic; grk -> gr; grk -> hyb; csv -> hyb [label="same curated tables:\nplaces, stations, tour,\nscreen messages", constraint=false]; api -> app [label="live counts\n(not via the LLM)"];
+basic -> app; gr -> app; hyb -> app; tour -> app [label="360° links"];
+}

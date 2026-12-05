@@ -1,0 +1,278 @@
+{
+ "places": {
+  "rows": 61,
+  "by_category": [
+   [
+    "academic",
+    10
+   ],
+   [
+    "dormitory",
+    9
+   ],
+   [
+    "sports",
+    7
+   ],
+   [
+    "parking",
+    6
+   ],
+   [
+    "neighbour",
+    6
+   ],
+   [
+    "administration",
+    5
+   ],
+   [
+    "dining",
+    4
+   ],
+   [
+    "public",
+    3
+   ],
+   [
+    "gate",
+    3
+   ],
+   [
+    "transport",
+    3
+   ],
+   [
+    "security",
+    3
+   ],
+   [
+    "service",
+    1
+   ],
+   [
+    "research",
+    1
+   ]
+  ],
+  "with_coordinates": 61,
+  "with_chinese_name": 61,
+  "aliases_total": 298,
+  "coord_source": [
+   [
+    "map_georef",
+    61
+   ]
+  ]
+ },
+ "units": {
+  "rows": 79,
+  "by_type": [
+   [
+    "office",
+    21
+   ],
+   [
+    "center",
+    18
+   ],
+   [
+    "department",
+    14
+   ],
+   [
+    "graduate_institute",
+    10
+   ],
+   [
+    "college",
+    7
+   ],
+   [
+    "facility",
+    6
+   ],
+   [
+    "program",
+    2
+   ],
+   [
+    "association",
+    1
+   ]
+  ],
+  "buildings_used": 16,
+  "top_buildings": [
+   [
+    "ia",
+    14
+   ],
+   [
+    "ib",
+    13
+   ],
+   [
+    "ad",
+    8
+   ],
+   [
+    "tr",
+    8
+   ],
+   [
+    "rb",
+    7
+   ]
+  ]
+ },
+ "stations": {
+  "rows": 17,
+  "by_area": [
+   [
+    "Daan Dist.",
+    12
+   ],
+   [
+    "NTU Dist",
+    5
+   ]
+  ],
+  "distance_to_nearest_campus_place_m": {
+   "min": 18,
+   "median": 217,
+   "max": 296
+  }
+ },
+ "walkway": {
+  "panoramas": 13,
+  "links": 12
+ },
+ "screen_messages": 13,
+ "photos": 7,
+ "corpus": {
+  "files": 48,
+  "by_group": [
+   [
+    "station",
+    17
+   ],
+   [
+    "building",
+    16
+   ],
+   [
+    "faq",
+    8
+   ],
+   [
+    "auditorium",
+    1
+   ],
+   [
+    "campus",
+    1
+   ],
+   [
+    "dining",
+    1
+   ],
+   [
+    "dormitories",
+    1
+   ],
+   [
+    "gates",
+    1
+   ],
+   [
+    "library",
+    1
+   ],
+   [
+    "sports",
+    1
+   ]
+  ],
+  "words_total": 9169,
+  "words_median": 144.0,
+  "words_max": 745
+ },
+ "snapshots": {
+  "rows": 4981,
+  "stations": 96,
+  "from": "2026-11-17T15:53",
+  "to": "2026-11-22T17:22",
+  "times": 134,
+  "share_inactive": 0.0
+ },
+ "graphrag_index": {
+  "documents": 47,
+  "text_units": 60,
+  "tokens_per_text_unit_median": 274,
+  "entities": 348,
+  "relationships": 453,
+  "entity_types": {
+   "FACILITY": 51,
+   "BUILDING": 50,
+   "SERVICE": 35,
+   "ROAD": 30,
+   "DEPARTMENT": 24,
+   "RULE": 24,
+   "OFFICE": 19,
+   "YOUBIKE_STATION": 17,
+   "LANDMARK": 13,
+   "FEE": 12,
+   "PAYMENT_METHOD": 11,
+   "DISTRICT": 10,
+   "YOBIKE_STATION": 10,
+   "USER_GROUP": 8,
+   "PARKING": 8,
+   "GATE": 7,
+   "BUS_STOP": 5,
+   "DORMITORY": 4,
+   "FEES": 3,
+   "SECURITY_POST": 3,
+   "PROGRAM": 2,
+   "BICYCLE": 1,
+   "LIMIT": 1
+  },
+  "communities": 37
+ },
+ "evaluation_questions": {
+  "rows": 57,
+  "by_type": [
+   [
+    "fact",
+    12
+   ],
+   [
+    "multihop",
+    12
+   ],
+   [
+    "suitability",
+    8
+   ],
+   [
+    "global",
+    6
+   ],
+   [
+    "station",
+    6
+   ],
+   [
+    "route",
+    5
+   ],
+   [
+    "unanswerable",
+    4
+   ],
+   [
+    "multilingual",
+    4
+   ]
+  ]
+ }
+}

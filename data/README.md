@@ -13,7 +13,8 @@ All campus data comes from the official Taiwan Tech campus layout map (國立臺
 | `walkway_edges.csv` | 12 | The hotspot links between those panoramas: the walking paths used for routes. |
 | `virtual_tours.csv` | | (optional) `station_id,station_name,tour_url`: a different 360° link for a station card. Without it, a station card opens the Tour A panorama taken at the station. |
 | `place_photos.csv` | 7 | Photos of buildings taken by the team (Nov 2026): `place_id,file,credit` (see `photos/README.md`). |
-| `demo_questions.txt` | 8 | Questions recorded by `scripts/cache_demo.py` for the live demo; the recordings go to `demo_cache/`. |
+| `screen_messages.csv` | 13 | Messages shown on the YouBike 2.0 screen when renting or returning (for example "Out of service", "Tap the IC card again", "Wrong card payment"), from the Taipei City Department of Transportation FAQ: `id, operation, message_en, message_zh, meaning, what_to_do, causes, contact`. Read by `app/policy.py` and turned into `ScreenMessage` instances by `scripts/build_kg.py`. |
+| `demo_questions.txt` | 9 | Questions recorded by `scripts/cache_demo.py` for the live demo; the recordings go to `demo_cache/`. |
 
 ## Getting coordinates
 

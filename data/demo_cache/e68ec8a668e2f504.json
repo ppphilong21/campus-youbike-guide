@@ -1,0 +1,769 @@
+{
+ "question": "Which YouBike station is nearest to the CSIE department?",
+ "mode": "hybrid2",
+ "place": "Fourth Academic Building",
+ "place_coords": [
+  25.01381,
+  121.541891
+ ],
+ "stations": [
+  {
+   "sno": "500101024",
+   "name": "NTUST(Main Gate)",
+   "name_zh": "臺灣科技大學正門",
+   "distance_m": 91,
+   "bikes": 8,
+   "free_docks": 41,
+   "active": true,
+   "updated": "2026-12-05 15:32:02",
+   "tour_url": "https://livetour.istaging.com/86265848-08c9-4adf-a1e2-3fb985c62184?index=9",
+   "lat": 25.01451,
+   "lng": 121.54142,
+   "tour_from": {
+    "id": "A09",
+    "name": "South of T4"
+   },
+   "tour_path": [
+    "A09",
+    "A03",
+    "A01",
+    "A02"
+   ]
+  },
+  {
+   "sno": "500101028",
+   "name": "NTU Cancer Center",
+   "name_zh": "臺大醫學院附設癌醫中心",
+   "distance_m": 201,
+   "bikes": 1,
+   "free_docks": 18,
+   "active": true,
+   "updated": "2026-12-05 15:32:02",
+   "tour_url": "https://livetour.istaging.com/86265848-08c9-4adf-a1e2-3fb985c62184?index=9",
+   "lat": 25.01426,
+   "lng": 121.54382,
+   "tour_from": {
+    "id": "A09",
+    "name": "South of T4"
+   },
+   "tour_path": [
+    "A09",
+    "A10",
+    "A11",
+    "A12",
+    "A13"
+   ]
+  },
+  {
+   "sno": "500101027",
+   "name": "NTUST(Back Gate)",
+   "name_zh": "臺灣科技大學後門",
+   "distance_m": 223,
+   "bikes": 2,
+   "free_docks": 97,
+   "active": true,
+   "updated": "2026-12-05 15:32:02",
+   "tour_url": "https://livetour.istaging.com/86265848-08c9-4adf-a1e2-3fb985c62184?index=9",
+   "lat": 25.01182,
+   "lng": 121.54165,
+   "tour_from": {
+    "id": "A09",
+    "name": "South of T4"
+   },
+   "tour_path": [
+    "A09",
+    "A03",
+    "A04",
+    "A05",
+    "A06",
+    "A07",
+    "A08"
+   ]
+  },
+  {
+   "sno": "500101025",
+   "name": "NTUST(Side Gate)",
+   "name_zh": "臺灣科技大學側門",
+   "distance_m": 238,
+   "bikes": 8,
+   "free_docks": 89,
+   "active": true,
+   "updated": "2026-12-05 15:32:02",
+   "tour_url": "",
+   "lat": 25.01295,
+   "lng": 121.53973
+  }
+ ],
+ "live_error": null,
+ "notes": [],
+ "answer": "**Station:** NTUST(Main Gate) station, about 91 m from the CSIE department.  \n**Why:** The CSIE department is located in the Fourth Academic Building, which is near the Main Gate and RB. The NTUST(Main Gate) station is marked on Keelung Road in front of T1 and RB, directly adjacent to the Fourth Academic Building. It is the nearest YouBike station to the building, and the relationship between the Fourth Academic Building and RB confirms its proximity. The station is also near the Research Building and First Academic Building, which are close to the CSIE department. In our snapshots, the station was often short of bikes at 21:00–00:00, so it may be less reliable during late hours.  \n**Backup:** NTUST(Back Gate) station, about 223 m away. It is not short of bikes or free docks in any sampled hour and is near the Third Academic Building and dormitories. It is a better option if you are going to the back of campus or during peak hours when the Main Gate station is short.  \n\n[Facts: F1, F2, F3, F4, F5; Sources: 14, 375, 373, 183, 187, 399, 198, 196, 201]",
+ "sources": [
+  [
+   "facts",
+   "F1",
+   "The nearest campus gate to Fourth Academic Building is the Main Gate, about 131 m."
+  ],
+  [
+   "facts",
+   "F2",
+   "NTUST(Main Gate) station is about 91 m from Fourth Academic Building in a straight line (the nearest). Its nearest campus gate is the Main Gate, about 120 m, the same gate that is nearest to Fourth Academic Building. On the campus map it is marked on Keelung Road in front of T1 and RB. In the weekday snapshots it was often short (fewer than 3) of bikes at 21:00-00:00."
+  ],
+  [
+   "facts",
+   "F3",
+   "NTU Cancer Center station is about 201 m from Fourth Academic Building in a straight line (number 2 by distance). Its nearest campus gate is the Back Gate (dormitory side), about 130 m. On the campus map it is marked on Lane 155, opposite the Gymnasium and IA. Landmark near it: NTU Cancer Center (臺大醫院癌症醫療中心), about 50 m. In the weekday snapshots it was often short (fewer than 3) of bikes at 17:00-18:00, 21:00-22:00 and of free docks at 15:00-16:00."
+  ],
+  [
+   "facts",
+   "F4",
+   "NTUST(Back Gate) station is about 223 m from Fourth Academic Building in a straight line (number 3 by distance). Its nearest campus gate is the Back Gate (Haoyang side), about 40 m. On the campus map it is marked outside the Back Gate on Alley 68. Landmark near it: Military Base (軍營), about 80 m. In the weekday snapshots it was not short of bikes or free docks in any sampled hour."
+  ],
+  [
+   "facts",
+   "F5",
+   "NTUST(Side Gate) station is about 238 m from Fourth Academic Building in a straight line (number 4 by distance). Its nearest campus gate is the Main Gate, about 120 m, the same gate that is nearest to Fourth Academic Building. On the campus map it is marked at the corner of Keelung Road and Lane 73, beside IB. Landmark near it: Taiwan Power Company Taipei Branch (臺電臺北市區營業處), about 90 m. In the weekday snapshots it was often short (fewer than 3) of bikes at 17:00-18:00, 21:00-23:00."
+  ],
+  [
+   "facts",
+   "F6",
+   "The bike patterns come from snapshots of the stations on 6 weekdays (17 Nov to 04 Dec 2026). Only these hours have enough snapshots (at least 3 on 2 days) to say anything: 15:00-18:00, 21:00-00:00. Nothing is known about the other hours."
+  ],
+  [
+   "relationships",
+   "FOURTH ACADEMIC BUILDING -> RB",
+   "The RB building is located between the Fourth Academic Building and Keelung Road"
+  ],
+  [
+   "relationships",
+   "RB -> YOUBIKE2.0_NTUST_MAIN_GATE",
+   "YOUBIKE2.0_NTUST_MAIN_GATE and RB are two distinct entities located in close proximity along Keelung Road at the National Taiwan University of Science and Technology (NTUST) campus. The relationship between the two is…"
+  ],
+  [
+   "relationships",
+   "FOURTH ACADEMIC BUILDING -> KEELUNG ROAD",
+   "The Fourth Academic Building is situated in front of E1, with the Auditorium and RB buildings between it and Keelung Road"
+  ],
+  [
+   "relationships",
+   "KEELUNG ROAD -> NTUST(MAIN GATE) STATION",
+   "NTUST(Main Gate) station is situated on Keelung Road, specifically at No. 43, Sec. 4"
+  ],
+  [
+   "relationships",
+   "T4 -> TENNIS COURT",
+   "The Tennis Court is located between the Athletic Field and T4"
+  ],
+  [
+   "relationships",
+   "TENNIS COURT -> ATHLETIC FIELD",
+   "The Tennis Court is located between the Athletic Field and T4"
+  ],
+  [
+   "relationships",
+   "ATHLETIC FIELD -> YOUBIKE2.0_NTUST_MAIN_GATE",
+   "Athletic Field is located near the YouBike2.0_NTUST_MAIN_GATE station"
+  ],
+  [
+   "relationships",
+   "KEELUNG ROAD -> MAIN GATE",
+   "The Main Gate is located on Keelung Road Section 4"
+  ],
+  [
+   "relationships",
+   "MAIN GATE -> YOUBIKE2.0_NTUST_MAIN_GATE",
+   "Main Gate is the location of the YouBike2.0_NTUST_MAIN_GATE station"
+  ],
+  [
+   "relationships",
+   "MAIN GATE -> NTUST(MAIN GATE) STATION",
+   "The Main Gate is the campus gate nearest to NTUST(Main Gate) station, about 120 meters away"
+  ],
+  [
+   "relationships",
+   "MAIN GATE -> LANE 155",
+   "The Main Gate is located on Lane 155 at Taiwan Tech campus"
+  ],
+  [
+   "relationships",
+   "LANE 155 -> GYMNASIUM",
+   "The Gymnasium is located across Lane 155 from the NTU Cancer Center"
+  ],
+  [
+   "relationships",
+   "GYMNASIUM -> YOUBIKE2.0_NTU CANCER CENTER",
+   "Gymnasium is located near the YouBike2.0_NTU CANCER CENTER station"
+  ],
+  [
+   "relationships",
+   "LANE 155 -> NTU CANCER CENTER",
+   "The NTU Cancer Center is located across Lane 155 from the Gymnasium and the IA building"
+  ],
+  [
+   "relationships",
+   "MAIN_GATE -> IB",
+   "IB is located near the Main Gate on Keelung Road Section 4"
+  ],
+  [
+   "relationships",
+   "IB -> YOUBIKE2.0_NTUST_SIDE_GATE",
+   "YouBike2.0_NTUST_SIDE_GATE is located beside IB on Keelung Road and Lane 73"
+  ],
+  [
+   "relationships",
+   "YOUBIKE2.0_NTUST_SIDE_GATE -> YOUBIKE2.0_NTUST_MAIN_GATE",
+   "YouBike2.0_NTUST_MAIN_GATE and YouBike2.0_NTUST_SIDE_GATE are both located on Keelung Road and adjacent to IB"
+  ],
+  [
+   "relationships",
+   "BACK GATE (DORMITORY SIDE) -> INTERNATIONAL HOUSE 2",
+   "The Back Gate (dormitory side) is located near the 1st Student Dormitory and International House 2 at the end of the path that passes T3"
+  ],
+  [
+   "relationships",
+   "INTERNATIONAL HOUSE 2 -> BACK GATE",
+   "International House 2 is near the dormitory-side Back Gate"
+  ],
+  [
+   "relationships",
+   "BACK GATE -> NTUST BACK GATE",
+   "Back Gate is the location of the NTUST Back Gate YouBike station"
+  ],
+  [
+   "relationships",
+   "DORMITORY-SIDE BACK GATE -> THIRD ACADEMIC BUILDING",
+   "The dormitory-side Back Gate is located just beyond the Third Academic Building"
+  ],
+  [
+   "relationships",
+   "THIRD ACADEMIC BUILDING -> ALLEY 68",
+   "Third Academic Building is located on the side of Alley 68 on the Taiwan Tech campus"
+  ],
+  [
+   "relationships",
+   "ALLEY 68 -> NTUST(BACK GATE) STATION",
+   "NTUST(Back Gate) station is located on Alley 68 and is marked outside the Back Gate on the official campus map"
+  ],
+  [
+   "relationships",
+   "BACK GATE -> NTU VETERINARY HOSPITAL STATION",
+   "The Back Gate is the campus gate nearest to NTU Veterinary Hospital station and is about 280 meters away"
+  ],
+  [
+   "sources",
+   "building_14_T4",
+   "Source: Official Taiwan Tech campus layout map (國立臺灣科技大學校園平面配置圖, Layout of Taiwan Tech), read by the project team on 2026-11-15.\n\nFourth Academic Building (第四教學大樓)\nType: academic building, number 14 on the campus map, building code T4.\nLocation: T4 is a long building in the front half of campus, between the Tennis Court and the AD building. It stands in front of E1, and the Auditorium and RB are between T4 and Keelung Road.\nUnits in Fourth Academic Building:\n- College of Liberal Arts and Social Sciences (人文社會學院)\n- Department of Applied Foreign Languages (應用外語系)\n- Graduate Institute of Digital Learning and Education (數位學習與教育研究所)\n- Department of Humanities and Social Sciences (人文社會學科)\n- Teacher Education Center (師資培育中心)\n- Department of Computer Science and Information Engineering (資訊工程系)\n"
+  ],
+  [
+   "sources",
+   "station_500101024",
+   "Source: YouBike 2.0 Taipei real-time API (data.gov.tw dataset 137993), station list retrieved 2026-11-18. Distances are straight-line distances computed by the project team from campus map coordinates.\n\nNTUST(Main Gate) station (臺灣科技大學正門) is a YouBike 2.0 station, station number 500101024.\nNTUST(Main Gate) station is in Daan Dist. (大安區), at No. 43， Sec. 4， Keelung Rd. (基隆路四段43號(臺灣科技大學正門旁小側門靠田徑場)).\nCampus places nearest to NTUST(Main Gate) station: Research Building (綜合研究大樓), about 50 m; First Academic Building (第一教學大樓), about 50 m; Auditorium (視聽館), about 70 m.\nThe campus gate nearest to NTUST(Main Gate) station is the Main Gate, about 120 m.\nOn the official campus map, NTUST(Main Gate) station is marked on Keelung Road in front of T1 and RB.\nTypical weekday pattern (from 34 snapshots on 4 weekdays, 2026-11-17 to 2026-11-20): NTUST(Main Gate) station usually has fewer than 3 bikes at 21:00-22:00.\n"
+  ],
+  [
+   "sources",
+   "station_500101028",
+   "Source: YouBike 2.0 Taipei real-time API (data.gov.tw dataset 137993), station list retrieved 2026-11-18. Distances are straight-line distances computed by the project team from campus map coordinates.\n\nNTU Cancer Center station (臺大醫學院附設癌醫中心) is a YouBike 2.0 station, station number 500101028.\nNTU Cancer Center station is in Daan Dist. (大安區), at No. 57， Ln. 155， Sec. 3， Keelung Rd.(West) (基隆路三段155巷57號西側).\nCampus places nearest to NTU Cancer Center station: IA Cafeteria (醫揚餐廳), about 40 m; IA Building (醫揚大樓), about 50 m; Gymnasium (體育館), about 50 m.\nThe campus gate nearest to NTU Cancer Center station is the Back Gate (dormitory side), about 130 m.\nA landmark outside campus near NTU Cancer Center station: NTU Cancer Center (臺大醫院癌症醫療中心), about 50 m.\nOn the official campus map, NTU Cancer Center station is marked on Lane 155, opposite the Gymnasium and IA.\nTypical weekday pattern (from 34 snapshots on 4 weekdays, 2026-11-17 to 2026-11-20): NTU Cancer Center station usually has fewer than 3 free docks for returning a bike at 14:00-16:00.\n"
+  ],
+  [
+   "sources",
+   "station_500101027",
+   "Source: YouBike 2.0 Taipei real-time API (data.gov.tw dataset 137993), station list retrieved 2026-11-18. Distances are straight-line distances computed by the project team from campus map coordinates.\n\nNTUST(Back Gate) station (臺灣科技大學後門) is a YouBike 2.0 station, station number 500101027.\nNTUST(Back Gate) station is in Daan Dist. (大安區), at Aly. 68， Ln. 41， Sec. 4， Keelung Rd. (基隆路四段41巷68弄臺科帆船大樓旁).\nCampus places nearest to NTUST(Back Gate) station: Haoyang Experimental Building (浩揚實驗大樓), about 20 m; EE Building (電資館), about 20 m; 3rd Faculty Dormitory (職務三舍), about 30 m.\nThe campus gate nearest to NTUST(Back Gate) station is the Back Gate (Haoyang side), about 40 m.\nA landmark outside campus near NTUST(Back Gate) station: Military Base (軍營), about 80 m.\nOn the official campus map, NTUST(Back Gate) station is marked outside the Back Gate on Alley 68.\nTypical weekday pattern (from 34 snapshots on 4 weekdays, 2026-11-17 to 2026-11-20): NTUST(Back Gate) station usually has at least 3 bikes and 3 free docks.\n"
+  ],
+  [
+   "sources",
+   "campus_surroundings",
+   "- YouBike 2.0 station: Outside the Back Gate on Alley 68 (Alley 68, Lane 41, Keelung Rd Sec 4), named 臺灣科技大學後門 / NTUST(Back Gate) (station number 500101027). Nearby on the map: Haoyang Experimental Building, Back Gate, 2nd Student Dormitory, 3rd Faculty Dormitory.\n- YouBike 2.0 station: On Lane 41, opposite the EE and T2 buildings (Lane 41, Keelung Rd Sec 4), named YouBike2.0_公館公園 / YouBike2.0_Gongguan Park (station number 500101026). Nearby on the map: T2, EE, Minzu Junior High School.\n- YouBike 2.0 station: On Lane 155, opposite the Gymnasium and IA (Lane 155, Keelung Rd Sec 3), named YouBike2.0_臺大醫學院附設癌醫中心 / YouBike2.0_NTU Cancer Center (station number 500101028). Nearby on the map: Gymnasium, IA, NTU Cancer Center.\n- YouBike 2.0 station: On Lane 155, near the TR building (Lane 155, Keelung Rd Sec 3). Nearby on the map: TR, Athletic Field, NTU Veterinary Hospital.\n- YouBike 2.0 station: On Keelung Road in front of T1 and RB (Keelung Rd Sec 4), named YouBike2.0_臺灣科技大學正門 / YouBike2.0_NTUST(Main Gate) (station number 500101024). Nearby on the map: T1, RB, Athletic Field, Library.\n- YouBike 2.0 station: At the corner of Keelung Road and Lane 73, beside IB (Ke"
+  ],
+  [
+   "sources",
+   "campus_surroundings",
+   ".0 station: On Keelung Road in front of T1 and RB (Keelung Rd Sec 4), named YouBike2.0_臺灣科技大學正門 / YouBike2.0_NTUST(Main Gate) (station number 500101024). Nearby on the map: T1, RB, Athletic Field, Library.\n- YouBike 2.0 station: At the corner of Keelung Road and Lane 73, beside IB (Keelung Rd Sec 4 and Lane 73), named YouBike2.0_臺灣科技大學側門 / YouBike2.0_NTUST(Side Gate) (station number 500101025). Nearby on the map: IB, shuttle stop to NTU and NTNU.\n- YouBike 1.0 station: On Keelung Road in front of IB, near the Main Gate (Keelung Rd Sec 4). Nearby on the map: IB, Main Gate, AD.\n"
+  ]
+ ],
+ "seconds": 142.12426429998595,
+ "graph_context": {
+  "entities": [
+   "FOURTH ACADEMIC BUILDING",
+   "T4",
+   "T4 BUILDING",
+   "MAIN GATE",
+   "MAIN_GATE",
+   "BACK GATE (DORMITORY SIDE)",
+   "DORMITORY-SIDE BACK GATE",
+   "BACK GATE",
+   "BACK GATE (HAOYANG SIDE)",
+   "YOUBIKE2.0_NTUST_MAIN_GATE",
+   "NTUST(MAIN GATE) STATION",
+   "YOUBIKE2.0_NTU CANCER CENTER",
+   "NTU CANCER CENTER",
+   "NTUST(BACK GATE) STATION",
+   "NTUST BACK GATE",
+   "RB",
+   "KEELUNG ROAD",
+   "TENNIS COURT",
+   "ATHLETIC FIELD",
+   "LANE 155",
+   "GYMNASIUM",
+   "IB",
+   "YOUBIKE2.0_NTUST_SIDE_GATE",
+   "INTERNATIONAL HOUSE 2",
+   "THIRD ACADEMIC BUILDING",
+   "ALLEY 68",
+   "NTU VETERINARY HOSPITAL STATION"
+  ],
+  "relationships": [
+   [
+    "FOURTH ACADEMIC BUILDING",
+    "RB"
+   ],
+   [
+    "RB",
+    "YOUBIKE2.0_NTUST_MAIN_GATE"
+   ],
+   [
+    "FOURTH ACADEMIC BUILDING",
+    "KEELUNG ROAD"
+   ],
+   [
+    "KEELUNG ROAD",
+    "NTUST(MAIN GATE) STATION"
+   ],
+   [
+    "T4",
+    "TENNIS COURT"
+   ],
+   [
+    "TENNIS COURT",
+    "ATHLETIC FIELD"
+   ],
+   [
+    "ATHLETIC FIELD",
+    "YOUBIKE2.0_NTUST_MAIN_GATE"
+   ],
+   [
+    "KEELUNG ROAD",
+    "MAIN GATE"
+   ],
+   [
+    "MAIN GATE",
+    "YOUBIKE2.0_NTUST_MAIN_GATE"
+   ],
+   [
+    "MAIN GATE",
+    "NTUST(MAIN GATE) STATION"
+   ],
+   [
+    "MAIN GATE",
+    "LANE 155"
+   ],
+   [
+    "LANE 155",
+    "GYMNASIUM"
+   ],
+   [
+    "GYMNASIUM",
+    "YOUBIKE2.0_NTU CANCER CENTER"
+   ],
+   [
+    "LANE 155",
+    "NTU CANCER CENTER"
+   ],
+   [
+    "MAIN_GATE",
+    "IB"
+   ],
+   [
+    "IB",
+    "YOUBIKE2.0_NTUST_SIDE_GATE"
+   ],
+   [
+    "YOUBIKE2.0_NTUST_SIDE_GATE",
+    "YOUBIKE2.0_NTUST_MAIN_GATE"
+   ],
+   [
+    "BACK GATE (DORMITORY SIDE)",
+    "INTERNATIONAL HOUSE 2"
+   ],
+   [
+    "INTERNATIONAL HOUSE 2",
+    "BACK GATE"
+   ],
+   [
+    "BACK GATE",
+    "NTUST BACK GATE"
+   ],
+   [
+    "DORMITORY-SIDE BACK GATE",
+    "THIRD ACADEMIC BUILDING"
+   ],
+   [
+    "THIRD ACADEMIC BUILDING",
+    "ALLEY 68"
+   ],
+   [
+    "ALLEY 68",
+    "NTUST(BACK GATE) STATION"
+   ],
+   [
+    "BACK GATE",
+    "NTU VETERINARY HOSPITAL STATION"
+   ]
+  ],
+  "reports": [],
+  "sources": 6
+ },
+ "context": {
+  "sources": [
+   {
+    "id": "14",
+    "text": "Source: Official Taiwan Tech campus layout map (國立臺灣科技大學校園平面配置圖, Layout of Taiwan Tech), read by the project team on 2026-11-15.\n\nFourth Academic Building (第四教學大樓)\nType: academic building, number 14 on the campus map, building code T4.\nLocation: T4 is a long building in the front half of campus, between the Tennis Court and the AD building. It stands in front of E1, and the Auditorium and RB are between T4 and Keelung Road.\nUnits in Fourth Academic Building:\n- College of Liberal Arts and Social Sciences (人文社會學院)\n- Department of Applied Foreign Languages (應用外語系)\n- Graduate Institute of Digital Learning and Education (數位學習與教育研究所)\n- Department of Humanities and Social Sciences (人文社會學科)\n- Teacher Education Center (師資培育中心)\n- Department of Computer Science and Information Engineering (資訊工程系)\n",
+    "doc": "building_14_T4"
+   },
+   {
+    "id": "42",
+    "text": "Source: YouBike 2.0 Taipei real-time API (data.gov.tw dataset 137993), station list retrieved 2026-11-18. Distances are straight-line distances computed by the project team from campus map coordinates.\n\nNTUST(Main Gate) station (臺灣科技大學正門) is a YouBike 2.0 station, station number 500101024.\nNTUST(Main Gate) station is in Daan Dist. (大安區), at No. 43， Sec. 4， Keelung Rd. (基隆路四段43號(臺灣科技大學正門旁小側門靠田徑場)).\nCampus places nearest to NTUST(Main Gate) station: Research Building (綜合研究大樓), about 50 m; First Academic Building (第一教學大樓), about 50 m; Auditorium (視聽館), about 70 m.\nThe campus gate nearest to NTUST(Main Gate) station is the Main Gate, about 120 m.\nOn the official campus map, NTUST(Main Gate) station is marked on Keelung Road in front of T1 and RB.\nTypical weekday pattern (from 34 snapshots on 4 weekdays, 2026-11-17 to 2026-11-20): NTUST(Main Gate) station usually has fewer than 3 bikes at 21:00-22:00.\n",
+    "doc": "station_500101024"
+   },
+   {
+    "id": "46",
+    "text": "Source: YouBike 2.0 Taipei real-time API (data.gov.tw dataset 137993), station list retrieved 2026-11-18. Distances are straight-line distances computed by the project team from campus map coordinates.\n\nNTU Cancer Center station (臺大醫學院附設癌醫中心) is a YouBike 2.0 station, station number 500101028.\nNTU Cancer Center station is in Daan Dist. (大安區), at No. 57， Ln. 155， Sec. 3， Keelung Rd.(West) (基隆路三段155巷57號西側).\nCampus places nearest to NTU Cancer Center station: IA Cafeteria (醫揚餐廳), about 40 m; IA Building (醫揚大樓), about 50 m; Gymnasium (體育館), about 50 m.\nThe campus gate nearest to NTU Cancer Center station is the Back Gate (dormitory side), about 130 m.\nA landmark outside campus near NTU Cancer Center station: NTU Cancer Center (臺大醫院癌症醫療中心), about 50 m.\nOn the official campus map, NTU Cancer Center station is marked on Lane 155, opposite the Gymnasium and IA.\nTypical weekday pattern (from 34 snapshots on 4 weekdays, 2026-11-17 to 2026-11-20): NTU Cancer Center station usually has fewer than 3 free docks for returning a bike at 14:00-16:00.\n",
+    "doc": "station_500101028"
+   },
+   {
+    "id": "45",
+    "text": "Source: YouBike 2.0 Taipei real-time API (data.gov.tw dataset 137993), station list retrieved 2026-11-18. Distances are straight-line distances computed by the project team from campus map coordinates.\n\nNTUST(Back Gate) station (臺灣科技大學後門) is a YouBike 2.0 station, station number 500101027.\nNTUST(Back Gate) station is in Daan Dist. (大安區), at Aly. 68， Ln. 41， Sec. 4， Keelung Rd. (基隆路四段41巷68弄臺科帆船大樓旁).\nCampus places nearest to NTUST(Back Gate) station: Haoyang Experimental Building (浩揚實驗大樓), about 20 m; EE Building (電資館), about 20 m; 3rd Faculty Dormitory (職務三舍), about 30 m.\nThe campus gate nearest to NTUST(Back Gate) station is the Back Gate (Haoyang side), about 40 m.\nA landmark outside campus near NTUST(Back Gate) station: Military Base (軍營), about 80 m.\nOn the official campus map, NTUST(Back Gate) station is marked outside the Back Gate on Alley 68.\nTypical weekday pattern (from 34 snapshots on 4 weekdays, 2026-11-17 to 2026-11-20): NTUST(Back Gate) station usually has at least 3 bikes and 3 free docks.\n",
+    "doc": "station_500101027"
+   },
+   {
+    "id": "19",
+    "text": "- YouBike 2.0 station: Outside the Back Gate on Alley 68 (Alley 68, Lane 41, Keelung Rd Sec 4), named 臺灣科技大學後門 / NTUST(Back Gate) (station number 500101027). Nearby on the map: Haoyang Experimental Building, Back Gate, 2nd Student Dormitory, 3rd Faculty Dormitory.\n- YouBike 2.0 station: On Lane 41, opposite the EE and T2 buildings (Lane 41, Keelung Rd Sec 4), named YouBike2.0_公館公園 / YouBike2.0_Gongguan Park (station number 500101026). Nearby on the map: T2, EE, Minzu Junior High School.\n- YouBike 2.0 station: On Lane 155, opposite the Gymnasium and IA (Lane 155, Keelung Rd Sec 3), named YouBike2.0_臺大醫學院附設癌醫中心 / YouBike2.0_NTU Cancer Center (station number 500101028). Nearby on the map: Gymnasium, IA, NTU Cancer Center.\n- YouBike 2.0 station: On Lane 155, near the TR building (Lane 155, Keelung Rd Sec 3). Nearby on the map: TR, Athletic Field, NTU Veterinary Hospital.\n- YouBike 2.0 station: On Keelung Road in front of T1 and RB (Keelung Rd Sec 4), named YouBike2.0_臺灣科技大學正門 / YouBike2.0_NTUST(Main Gate) (station number 500101024). Nearby on the map: T1, RB, Athletic Field, Library.\n- YouBike 2.0 station: At the corner of Keelung Road and Lane 73, beside IB (Ke",
+    "doc": "campus_surroundings"
+   },
+   {
+    "id": "20",
+    "text": ".0 station: On Keelung Road in front of T1 and RB (Keelung Rd Sec 4), named YouBike2.0_臺灣科技大學正門 / YouBike2.0_NTUST(Main Gate) (station number 500101024). Nearby on the map: T1, RB, Athletic Field, Library.\n- YouBike 2.0 station: At the corner of Keelung Road and Lane 73, beside IB (Keelung Rd Sec 4 and Lane 73), named YouBike2.0_臺灣科技大學側門 / YouBike2.0_NTUST(Side Gate) (station number 500101025). Nearby on the map: IB, shuttle stop to NTU and NTNU.\n- YouBike 1.0 station: On Keelung Road in front of IB, near the Main Gate (Keelung Rd Sec 4). Nearby on the map: IB, Main Gate, AD.\n",
+    "doc": "campus_surroundings"
+   }
+  ],
+  "relationships": [
+   {
+    "id": "115",
+    "source": "FOURTH ACADEMIC BUILDING",
+    "target": "RB",
+    "description": "The RB building is located between the Fourth Academic Building and Keelung Road"
+   },
+   {
+    "id": "183",
+    "source": "RB",
+    "target": "YOUBIKE2.0_NTUST_MAIN_GATE",
+    "description": "YOUBIKE2.0_NTUST_MAIN_GATE and RB are two distinct entities located in close proximity along Keelung Road at the National Taiwan University of Science and Technology (NTUST) campus. The relationship between the two is…"
+   },
+   {
+    "id": "116",
+    "source": "FOURTH ACADEMIC BUILDING",
+    "target": "KEELUNG ROAD",
+    "description": "The Fourth Academic Building is situated in front of E1, with the Auditorium and RB buildings between it and Keelung Road"
+   },
+   {
+    "id": "375",
+    "source": "KEELUNG ROAD",
+    "target": "NTUST(MAIN GATE) STATION",
+    "description": "NTUST(Main Gate) station is situated on Keelung Road, specifically at No. 43, Sec. 4"
+   },
+   {
+    "id": "373",
+    "source": "T4",
+    "target": "TENNIS COURT",
+    "description": "The Tennis Court is located between the Athletic Field and T4"
+   },
+   {
+    "id": "368",
+    "source": "TENNIS COURT",
+    "target": "ATHLETIC FIELD",
+    "description": "The Tennis Court is located between the Athletic Field and T4"
+   },
+   {
+    "id": "184",
+    "source": "ATHLETIC FIELD",
+    "target": "YOUBIKE2.0_NTUST_MAIN_GATE",
+    "description": "Athletic Field is located near the YouBike2.0_NTUST_MAIN_GATE station"
+   },
+   {
+    "id": "309",
+    "source": "KEELUNG ROAD",
+    "target": "MAIN GATE",
+    "description": "The Main Gate is located on Keelung Road Section 4"
+   },
+   {
+    "id": "187",
+    "source": "MAIN GATE",
+    "target": "YOUBIKE2.0_NTUST_MAIN_GATE",
+    "description": "Main Gate is the location of the YouBike2.0_NTUST_MAIN_GATE station"
+   },
+   {
+    "id": "379",
+    "source": "MAIN GATE",
+    "target": "NTUST(MAIN GATE) STATION",
+    "description": "The Main Gate is the campus gate nearest to NTUST(Main Gate) station, about 120 meters away"
+   },
+   {
+    "id": "356",
+    "source": "MAIN GATE",
+    "target": "LANE 155",
+    "description": "The Main Gate is located on Lane 155 at Taiwan Tech campus"
+   },
+   {
+    "id": "166",
+    "source": "LANE 155",
+    "target": "GYMNASIUM",
+    "description": "The Gymnasium is located across Lane 155 from the NTU Cancer Center"
+   },
+   {
+    "id": "176",
+    "source": "GYMNASIUM",
+    "target": "YOUBIKE2.0_NTU CANCER CENTER",
+    "description": "Gymnasium is located near the YouBike2.0_NTU CANCER CENTER station"
+   },
+   {
+    "id": "155",
+    "source": "LANE 155",
+    "target": "NTU CANCER CENTER",
+    "description": "The NTU Cancer Center is located across Lane 155 from the Gymnasium and the IA building"
+   },
+   {
+    "id": "198",
+    "source": "MAIN_GATE",
+    "target": "IB",
+    "description": "IB is located near the Main Gate on Keelung Road Section 4"
+   },
+   {
+    "id": "196",
+    "source": "IB",
+    "target": "YOUBIKE2.0_NTUST_SIDE_GATE",
+    "description": "YouBike2.0_NTUST_SIDE_GATE is located beside IB on Keelung Road and Lane 73"
+   },
+   {
+    "id": "201",
+    "source": "YOUBIKE2.0_NTUST_SIDE_GATE",
+    "target": "YOUBIKE2.0_NTUST_MAIN_GATE",
+    "description": "YouBike2.0_NTUST_MAIN_GATE and YouBike2.0_NTUST_SIDE_GATE are both located on Keelung Road and adjacent to IB"
+   },
+   {
+    "id": "315",
+    "source": "BACK GATE (DORMITORY SIDE)",
+    "target": "INTERNATIONAL HOUSE 2",
+    "description": "The Back Gate (dormitory side) is located near the 1st Student Dormitory and International House 2 at the end of the path that passes T3"
+   },
+   {
+    "id": "214",
+    "source": "INTERNATIONAL HOUSE 2",
+    "target": "BACK GATE",
+    "description": "International House 2 is near the dormitory-side Back Gate"
+   },
+   {
+    "id": "186",
+    "source": "BACK GATE",
+    "target": "NTUST BACK GATE",
+    "description": "Back Gate is the location of the NTUST Back Gate YouBike station"
+   },
+   {
+    "id": "45",
+    "source": "DORMITORY-SIDE BACK GATE",
+    "target": "THIRD ACADEMIC BUILDING",
+    "description": "The dormitory-side Back Gate is located just beyond the Third Academic Building"
+   },
+   {
+    "id": "41",
+    "source": "THIRD ACADEMIC BUILDING",
+    "target": "ALLEY 68",
+    "description": "Third Academic Building is located on the side of Alley 68 on the Taiwan Tech campus"
+   },
+   {
+    "id": "399",
+    "source": "ALLEY 68",
+    "target": "NTUST(BACK GATE) STATION",
+    "description": "NTUST(Back Gate) station is located on Alley 68 and is marked outside the Back Gate on the official campus map"
+   },
+   {
+    "id": "413",
+    "source": "BACK GATE",
+    "target": "NTU VETERINARY HOSPITAL STATION",
+    "description": "The Back Gate is the campus gate nearest to NTU Veterinary Hospital station and is about 280 meters away"
+   }
+  ],
+  "entities": [
+   {
+    "entity": "FOURTH ACADEMIC BUILDING"
+   },
+   {
+    "entity": "T4"
+   },
+   {
+    "entity": "T4 BUILDING"
+   },
+   {
+    "entity": "MAIN GATE"
+   },
+   {
+    "entity": "MAIN_GATE"
+   },
+   {
+    "entity": "BACK GATE (DORMITORY SIDE)"
+   },
+   {
+    "entity": "DORMITORY-SIDE BACK GATE"
+   },
+   {
+    "entity": "BACK GATE"
+   },
+   {
+    "entity": "BACK GATE (HAOYANG SIDE)"
+   },
+   {
+    "entity": "YOUBIKE2.0_NTUST_MAIN_GATE"
+   },
+   {
+    "entity": "NTUST(MAIN GATE) STATION"
+   },
+   {
+    "entity": "YOUBIKE2.0_NTU CANCER CENTER"
+   },
+   {
+    "entity": "NTU CANCER CENTER"
+   },
+   {
+    "entity": "NTUST(BACK GATE) STATION"
+   },
+   {
+    "entity": "NTUST BACK GATE"
+   },
+   {
+    "entity": "RB"
+   },
+   {
+    "entity": "KEELUNG ROAD"
+   },
+   {
+    "entity": "TENNIS COURT"
+   },
+   {
+    "entity": "ATHLETIC FIELD"
+   },
+   {
+    "entity": "LANE 155"
+   },
+   {
+    "entity": "GYMNASIUM"
+   },
+   {
+    "entity": "IB"
+   },
+   {
+    "entity": "YOUBIKE2.0_NTUST_SIDE_GATE"
+   },
+   {
+    "entity": "INTERNATIONAL HOUSE 2"
+   },
+   {
+    "entity": "THIRD ACADEMIC BUILDING"
+   },
+   {
+    "entity": "ALLEY 68"
+   },
+   {
+    "entity": "NTU VETERINARY HOSPITAL STATION"
+   }
+  ],
+  "facts": [
+   "The nearest campus gate to Fourth Academic Building is the Main Gate, about 131 m.",
+   "NTUST(Main Gate) station is about 91 m from Fourth Academic Building in a straight line (the nearest). Its nearest campus gate is the Main Gate, about 120 m, the same gate that is nearest to Fourth Academic Building. On the campus map it is marked on Keelung Road in front of T1 and RB. In the weekday snapshots it was often short (fewer than 3) of bikes at 21:00-00:00.",
+   "NTU Cancer Center station is about 201 m from Fourth Academic Building in a straight line (number 2 by distance). Its nearest campus gate is the Back Gate (dormitory side), about 130 m. On the campus map it is marked on Lane 155, opposite the Gymnasium and IA. Landmark near it: NTU Cancer Center (臺大醫院癌症醫療中心), about 50 m. In the weekday snapshots it was often short (fewer than 3) of bikes at 17:00-18:00, 21:00-22:00 and of free docks at 15:00-16:00.",
+   "NTUST(Back Gate) station is about 223 m from Fourth Academic Building in a straight line (number 3 by distance). Its nearest campus gate is the Back Gate (Haoyang side), about 40 m. On the campus map it is marked outside the Back Gate on Alley 68. Landmark near it: Military Base (軍營), about 80 m. In the weekday snapshots it was not short of bikes or free docks in any sampled hour.",
+   "NTUST(Side Gate) station is about 238 m from Fourth Academic Building in a straight line (number 4 by distance). Its nearest campus gate is the Main Gate, about 120 m, the same gate that is nearest to Fourth Academic Building. On the campus map it is marked at the corner of Keelung Road and Lane 73, beside IB. Landmark near it: Taiwan Power Company Taipei Branch (臺電臺北市區營業處), about 90 m. In the weekday snapshots it was often short (fewer than 3) of bikes at 17:00-18:00, 21:00-23:00.",
+   "The bike patterns come from snapshots of the stations on 6 weekdays (17 Nov to 04 Dec 2026). Only these hours have enough snapshots (at least 3 on 2 days) to say anything: 15:00-18:00, 21:00-00:00. Nothing is known about the other hours."
+  ]
+ },
+ "route": {
+  "places": [
+   "Fourth Academic Building"
+  ],
+  "hour": null,
+  "returning": false,
+  "campus_edges": [
+   [
+    "Fourth Academic Building",
+    "Main Gate",
+    "nearest gate, about 131 m"
+   ],
+   [
+    "NTUST(Main Gate) station",
+    "Main Gate",
+    "nearest gate, about 120 m"
+   ],
+   [
+    "Fourth Academic Building",
+    "NTUST(Main Gate) station",
+    "about 91 m"
+   ],
+   [
+    "NTU Cancer Center station",
+    "Back Gate (dormitory side)",
+    "nearest gate, about 130 m"
+   ],
+   [
+    "Fourth Academic Building",
+    "NTU Cancer Center station",
+    "about 201 m"
+   ],
+   [
+    "NTUST(Back Gate) station",
+    "Back Gate (Haoyang side)",
+    "nearest gate, about 40 m"
+   ],
+   [
+    "Fourth Academic Building",
+    "NTUST(Back Gate) station",
+    "about 223 m"
+   ],
+   [
+    "NTUST(Side Gate) station",
+    "Main Gate",
+    "nearest gate, about 120 m"
+   ],
+   [
+    "Fourth Academic Building",
+    "NTUST(Side Gate) station",
+    "about 238 m"
+   ]
+  ]
+ },
+ "walk": null,
+ "place_card": {
+  "name": "Fourth Academic Building",
+  "name_zh": "第四教學大樓",
+  "code": "T4",
+  "map_no": "14",
+  "category": "academic",
+  "about": "T4 is a long building in the front half of campus, between the Tennis Court and the AD building.",
+  "units": [
+   "College of Liberal Arts and Social Sciences",
+   "Department of Applied Foreign Languages",
+   "Graduate Institute of Digital Learning and Education",
+   "Department of Humanities and Social Sciences",
+   "Teacher Education Center",
+   "Department of Computer Science and Information Engineering"
+  ],
+  "photo": null,
+  "panorama": {
+   "id": "A09",
+   "name": "South of T4",
+   "url": "https://livetour.istaging.com/86265848-08c9-4adf-a1e2-3fb985c62184?index=9",
+   "metres": 36
+  }
+ },
+ "tour_start": "A09",
+ "here": null,
+ "ablation": null,
+ "prompt_tokens": 4007,
+ "completion_tokens": 295,
+ "recorded": "2026-12-05T15:36"
+}

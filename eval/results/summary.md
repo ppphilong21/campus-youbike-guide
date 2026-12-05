@@ -32,37 +32,41 @@ Each answer read and marked right (1), partly right (0.5) or wrong (0). Agreemen
 
 Fully right by question type (by hand):
 
-| System | fact | multihop | global | station | unanswerable | multilingual | suitability |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| basic | 92% (12) | 75% (12) | 83% (6) | 50% (6) | 100% (4) | 75% (4) | 25% (8) |
-| local | 75% (12) | 50% (12) | 50% (6) | 50% (6) | 100% (4) | 100% (4) | 12% (8) |
-| hybrid | 75% (12) | 67% (12) | 50% (6) | 83% (6) | 100% (4) | 75% (4) | 38% (8) |
-| hybrid2 | 100% (1) | 75% (8) | – | 100% (5) | 100% (2) | 100% (2) | 100% (8) |
-| global | – | 25% (12) | 17% (6) | – | – | – | – |
-| drift | – | – | 0% (6) | – | – | – | – |
-| local+8b | – | 50% (12) | – | 50% (6) | – | – | – |
-| local+noreports | – | 75% (12) | – | 50% (6) | – | – | – |
+| System | fact | multihop | global | station | unanswerable | multilingual | suitability | route |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| basic | 92% (12) | 75% (12) | 83% (6) | 50% (6) | 100% (4) | 75% (4) | 25% (8) | – |
+| local | 75% (12) | 50% (12) | 50% (6) | 50% (6) | 100% (4) | 100% (4) | 12% (8) | – |
+| hybrid | 75% (12) | 67% (12) | 50% (6) | 83% (6) | 100% (4) | 75% (4) | 38% (8) | – |
+| hybrid2 | 100% (1) | 75% (8) | – | 100% (5) | 100% (2) | 100% (2) | 100% (8) | – |
+| global | – | 25% (12) | 17% (6) | – | – | – | – | – |
+| drift | – | – | 0% (6) | – | – | – | – | – |
+| local+8b | – | 50% (12) | – | 50% (6) | – | – | – | – |
+| local+noreports | – | 75% (12) | – | 50% (6) | – | – | – | – |
 
 ## Accuracy by question type (automatic)
 
-| System | fact | multihop | global | station | unanswerable | multilingual | suitability |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| basic | 100% (12) | 83% (12) | 83% (6) | 83% (6) | 100% (4) | 100% (4) | 38% (8) |
-| local | 75% (12) | 58% (12) | 50% (6) | 67% (6) | 100% (4) | 100% (4) | 25% (8) |
-| hybrid | 67% (12) | 75% (12) | 50% (6) | 83% (6) | 100% (4) | 75% (4) | 88% (8) |
-| hybrid2 | 100% (1) | 88% (8) | – | 100% (5) | 100% (2) | 100% (2) | 100% (8) |
-| global | – | 42% (12) | 17% (6) | – | – | – | – |
-| drift | – | – | 17% (6) | – | – | – | – |
-| local+8b | – | 67% (12) | – | 67% (6) | – | – | – |
-| local+noreports | – | 83% (12) | – | 67% (6) | – | – | – |
+| System | fact | multihop | global | station | unanswerable | multilingual | suitability | route |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| basic | 100% (12) | 83% (12) | 83% (6) | 83% (6) | 100% (4) | 100% (4) | 38% (8) | – |
+| local | 75% (12) | 58% (12) | 50% (6) | 67% (6) | 100% (4) | 100% (4) | 25% (8) | – |
+| hybrid | 67% (12) | 75% (12) | 50% (6) | 83% (6) | 100% (4) | 75% (4) | 88% (8) | – |
+| hybrid2 | 100% (1) | 88% (8) | – | 100% (5) | 100% (2) | 100% (2) | 100% (8) | – |
+| global | – | 42% (12) | 17% (6) | – | – | – | – | – |
+| drift | – | – | 17% (6) | – | – | – | – | – |
+| local+8b | – | 67% (12) | – | 67% (6) | – | – | – | – |
+| local+noreports | – | 83% (12) | – | 67% (6) | – | – | – | – |
 
-## Ablation (same questions as the base mode)
+## Ablation and paired comparisons (same questions)
 
-| Change | Questions | Accuracy base → variant | Recall base → variant | Median s base → variant | By hand base → variant |
-| --- | ---: | :---: | :---: | :---: | :---: |
-| local+8b | 18 | 61% → 67% | 77% → 81% | 234 → 340 | 50% → 50% |
-| local+noreports | 18 | 61% → 78% | 77% → 88% | 234 → 266 | 50% → 67% |
-| hybrid2 | 26 | 81% → 96% | 86% → 98% | 255 → 130 | 62% → 92% |
+By hand: share fully right. McNemar: exact two-sided test on the questions that only one of the two got fully right (hand labels).
+
+| Base → compared | Questions | Accuracy | Recall | Median s | By hand | Only base right | Only compared right | McNemar p |
+| --- | ---: | :---: | :---: | :---: | :---: | ---: | ---: | ---: |
+| local → local+8b | 18 | 61% → 67% | 77% → 81% | 234 → 340 | 50% → 50% | 2 | 2 | 1.000 |
+| local → local+noreports | 18 | 61% → 78% | 77% → 88% | 234 → 266 | 50% → 67% | 0 | 3 | 0.250 |
+| hybrid → hybrid2 | 26 | 81% → 96% | 86% → 98% | 255 → 130 | 62% → 92% | 1 | 9 | 0.021 |
+| basic → hybrid2 | 26 | 69% → 96% | 74% → 98% | 109 → 130 | 58% → 92% | 1 | 10 | 0.012 |
+| local → hybrid2 | 26 | 58% → 96% | 74% → 98% | 261 → 130 | 42% → 92% | 0 | 13 | < 0.001 |
 
 ## Per question
 

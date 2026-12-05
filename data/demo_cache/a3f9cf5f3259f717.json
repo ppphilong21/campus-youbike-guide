@@ -1,0 +1,798 @@
+{
+ "question": "I live in the dormitory. Which station should I use to get to the CSIE department?",
+ "mode": "hybrid2",
+ "place": "Student dormitory area",
+ "place_coords": [
+  25.012616,
+  121.54252
+ ],
+ "stations": [
+  {
+   "sno": "500101027",
+   "name": "NTUST(Back Gate)",
+   "name_zh": "臺灣科技大學後門",
+   "distance_m": 125,
+   "bikes": 4,
+   "free_docks": 95,
+   "active": true,
+   "updated": "2026-12-05 16:00:03",
+   "tour_url": "https://livetour.istaging.com/86265848-08c9-4adf-a1e2-3fb985c62184?index=7",
+   "lat": 25.01182,
+   "lng": 121.54165,
+   "tour_from": {
+    "id": "A07",
+    "name": "Back Gate (Haoyang side)"
+   },
+   "tour_path": [
+    "A07",
+    "A08"
+   ]
+  },
+  {
+   "sno": "500101028",
+   "name": "NTU Cancer Center",
+   "name_zh": "臺大醫學院附設癌醫中心",
+   "distance_m": 225,
+   "bikes": 0,
+   "free_docks": 19,
+   "active": true,
+   "updated": "2026-12-05 16:00:03",
+   "tour_url": "https://livetour.istaging.com/86265848-08c9-4adf-a1e2-3fb985c62184?index=7",
+   "lat": 25.01426,
+   "lng": 121.54382,
+   "tour_from": {
+    "id": "A07",
+    "name": "Back Gate (Haoyang side)"
+   },
+   "tour_path": [
+    "A07",
+    "A06",
+    "A05",
+    "A04",
+    "A03",
+    "A09",
+    "A10",
+    "A11",
+    "A12",
+    "A13"
+   ]
+  },
+  {
+   "sno": "500101026",
+   "name": "Gongguan Park",
+   "name_zh": "公館公園",
+   "distance_m": 236,
+   "bikes": 0,
+   "free_docks": 51,
+   "active": true,
+   "updated": "2026-12-05 16:00:03",
+   "tour_url": "",
+   "lat": 25.01137,
+   "lng": 121.54062
+  },
+  {
+   "sno": "500101024",
+   "name": "NTUST(Main Gate)",
+   "name_zh": "臺灣科技大學正門",
+   "distance_m": 238,
+   "bikes": 11,
+   "free_docks": 38,
+   "active": true,
+   "updated": "2026-12-05 16:00:03",
+   "tour_url": "https://livetour.istaging.com/86265848-08c9-4adf-a1e2-3fb985c62184?index=7",
+   "lat": 25.01451,
+   "lng": 121.54142,
+   "tour_from": {
+    "id": "A07",
+    "name": "Back Gate (Haoyang side)"
+   },
+   "tour_path": [
+    "A07",
+    "A06",
+    "A05",
+    "A04",
+    "A03",
+    "A01",
+    "A02"
+   ]
+  }
+ ],
+ "live_error": null,
+ "notes": [],
+ "answer": "**Station:** NTUST(Back Gate) station, about 125 m from the student dormitory area.  \n**Why:** This station is located on Alley 68, outside the Back Gate (Haoyang side), which is the nearest campus gate to the dormitory area [Facts (F1); Relationships (399, 315)]. It is marked on the official campus map near the Haoyang Experimental Building and EE Building, both of which are close to the CSIE department [Facts (F4); Sources (46)]. In our snapshots, it consistently had at least 3 bikes and 3 free docks during sampled hours (15:00–18:00 and 21:00–00:00), ensuring availability [Facts (F3); Sources (44)]. The CSIE department is near the EE Building, which is adjacent to this station [Relationships (91)].  \n**Backup:** NTU Cancer Center station, about 225 m from the dormitory area. Use this only during off-peak hours (e.g., before 15:00 or after 18:00), as it is often short of bikes between 17:00–18:00 and 21:00–22:00 [Facts (F4)].  \n**Way:** From the dormitory, walk along Alley 68 to the Back Gate, then follow the path to the station marked outside the gate on Alley 68.  \n\n*Note: The bike patterns are based on snapshots from 6 weekdays (17 Nov to 04 Dec 2026), covering only 15:00–18:00 and 21:00–00:00. No data is available for other hours.*",
+ "sources": [
+  [
+   "facts",
+   "F1",
+   "The nearest campus gate to Student dormitory area is the Back Gate (Haoyang side), about 90 m."
+  ],
+  [
+   "facts",
+   "F2",
+   "Fourth Academic Building is about 147 m from Student dormitory area."
+  ],
+  [
+   "facts",
+   "F3",
+   "NTUST(Back Gate) station is about 125 m from Student dormitory area in a straight line (the nearest). Its nearest campus gate is the Back Gate (Haoyang side), about 40 m, the same gate that is nearest to Student dormitory area. On the campus map it is marked outside the Back Gate on Alley 68. Landmark near it: Military Base (軍營), about 80 m. In the weekday snapshots it was not short of bikes or free docks in any sampled hour."
+  ],
+  [
+   "facts",
+   "F4",
+   "NTU Cancer Center station is about 225 m from Student dormitory area in a straight line (number 2 by distance). Its nearest campus gate is the Back Gate (dormitory side), about 130 m. On the campus map it is marked on Lane 155, opposite the Gymnasium and IA. Landmark near it: NTU Cancer Center (臺大醫院癌症醫療中心), about 50 m. In the weekday snapshots it was often short (fewer than 3) of bikes at 17:00-18:00, 21:00-22:00 and of free docks at 15:00-16:00."
+  ],
+  [
+   "facts",
+   "F5",
+   "Gongguan Park station is about 236 m from Student dormitory area in a straight line (number 3 by distance). Its nearest campus gate is the Back Gate (Haoyang side), about 150 m, the same gate that is nearest to Student dormitory area. On the campus map it is marked on Lane 41, opposite the EE and T2 buildings. Landmark near it: Taipei Municipal Minzu Junior High School (民族國中), about 30 m. In the weekday snapshots it was often short (fewer than 3) of bikes at 16:00-18:00."
+  ],
+  [
+   "facts",
+   "F6",
+   "NTUST(Main Gate) station is about 238 m from Student dormitory area in a straight line (number 4 by distance). Its nearest campus gate is the Main Gate, about 120 m. On the campus map it is marked on Keelung Road in front of T1 and RB. In the weekday snapshots it was often short (fewer than 3) of bikes at 21:00-00:00."
+  ],
+  [
+   "facts",
+   "F7",
+   "The bike patterns come from snapshots of the stations on 6 weekdays (17 Nov to 04 Dec 2026). Only these hours have enough snapshots (at least 3 on 2 days) to say anything: 15:00-18:00, 21:00-00:00. Nothing is known about the other hours."
+  ],
+  [
+   "facts",
+   "F8",
+   "Fourth Academic Building is about 147 m from Student dormitory area in a straight line; the photographed campus paths do not go that way (about 2 min on foot)."
+  ],
+  [
+   "relationships",
+   "STUDENT DORMITORY AREA -> ALLEY 68",
+   "The student dormitories form a row along the Alley 68 side of campus"
+  ],
+  [
+   "relationships",
+   "ALLEY 68 -> NTUST(BACK GATE) STATION",
+   "NTUST(Back Gate) station is located on Alley 68 and is marked outside the Back Gate on the official campus map"
+  ],
+  [
+   "relationships",
+   "STUDENT DORMITORY AREA -> BACK GATE",
+   "The student dormitories are located between the two back gates"
+  ],
+  [
+   "relationships",
+   "BACK GATE -> NTUST BACK GATE",
+   "Back Gate is the location of the NTUST Back Gate YouBike station"
+  ],
+  [
+   "relationships",
+   "ALLEY 68 -> HAOYANG EXPERIMENTAL BUILDING",
+   "The Haoyang Experimental Building is situated on Alley 68, a key academic corridor within the campus. This positioning places it in close proximity to the EE Building, reinforcing its integration into the broader…"
+  ],
+  [
+   "relationships",
+   "HAOYANG EXPERIMENTAL BUILDING -> BACK GATE (HAOYANG SIDE)",
+   "The Back Gate (Haoyang side) is located between the 2nd Student Dormitory and the Haoyang Experimental Building on Alley 68"
+  ],
+  [
+   "relationships",
+   "BACK GATE -> INTERNATIONAL HOUSE 2",
+   "International House 2 is near the dormitory-side Back Gate"
+  ],
+  [
+   "relationships",
+   "INTERNATIONAL HOUSE 2 -> BACK GATE (DORMITORY SIDE)",
+   "The Back Gate (dormitory side) is located near the 1st Student Dormitory and International House 2 at the end of the path that passes T3"
+  ],
+  [
+   "relationships",
+   "ALLEY 68 -> THIRD ACADEMIC BUILDING",
+   "Third Academic Building is located on the side of Alley 68 on the Taiwan Tech campus"
+  ],
+  [
+   "relationships",
+   "THIRD ACADEMIC BUILDING -> DORMITORY-SIDE BACK GATE",
+   "The dormitory-side Back Gate is located just beyond the Third Academic Building"
+  ],
+  [
+   "relationships",
+   "BACK GATE -> HAOYANG EXPERIMENTAL BUILDING",
+   "The Haoyang Experimental Building is located next to the Back Gate on Alley 68"
+  ],
+  [
+   "relationships",
+   "HAOYANG EXPERIMENTAL BUILDING -> NTUST(BACK GATE) STATION",
+   "Haoyang Experimental Building is located about 20 meters from the NTUST(Back Gate) station on campus"
+  ],
+  [
+   "relationships",
+   "BACK GATE -> KEELUNG RD. & CHANGXING ST. INTERSECTION STATION",
+   "The Back Gate is the campus gate nearest to Keelung Rd. & Changxing St. Intersection station, located about 440 m away"
+  ],
+  [
+   "relationships",
+   "KEELUNG RD. & CHANGXING ST. INTERSECTION STATION -> IA BUILDING",
+   "IA Building is about 300 m from Keelung Rd. & Changxing St. Intersection station"
+  ],
+  [
+   "relationships",
+   "IA BUILDING -> NTU CANCER CENTER",
+   "The NTU Cancer Center is located across Lane 155 from the IA building"
+  ],
+  [
+   "relationships",
+   "NTUST BACK GATE -> LANE_41",
+   "Lane 41 is the road segment where the NTUST Back Gate YouBike station is located"
+  ],
+  [
+   "relationships",
+   "LANE_41 -> YOUBIKE2.0_GONGGUAN PARK",
+   "Lane 41 is the road segment where the YouBike2.0_Gongguan Park station is located"
+  ],
+  [
+   "relationships",
+   "BACK GATE (HAOYANG SIDE) -> NTUST(BACK GATE) STATION",
+   "The Back Gate (Haoyang side) is located about 40 meters from the NTUST(Back Gate) station"
+  ],
+  [
+   "relationships",
+   "HAOYANG EXPERIMENTAL BUILDING -> NTUST BACK GATE",
+   "Haoyang Experimental Building is located near the NTUST Back Gate YouBike station"
+  ],
+  [
+   "relationships",
+   "FOURTH ACADEMIC BUILDING -> TENNIS COURT",
+   "The Fourth Academic Building is located between the Tennis Court and the AD Building"
+  ],
+  [
+   "relationships",
+   "TENNIS COURT -> T4",
+   "The Tennis Court is located between the Athletic Field and T4"
+  ],
+  [
+   "relationships",
+   "FOURTH ACADEMIC BUILDING -> AD BUILDING",
+   "The Fourth Academic Building is located between the Tennis Court and the AD Building"
+  ],
+  [
+   "relationships",
+   "FOURTH ACADEMIC BUILDING -> AUDITORIUM",
+   "The Auditorium is located between the Fourth Academic Building and Keelung Road"
+  ],
+  [
+   "relationships",
+   "T4 BUILDING -> ADMINISTRATION BUILDING",
+   "The T4 building is further to the left of the entrance path to the Administration Building"
+  ],
+  [
+   "sources",
+   "dormitories",
+   "Source: Official Taiwan Tech campus layout map (國立臺灣科技大學校園平面配置圖, Layout of Taiwan Tech), read by the project team on 2026-11-15.\n\nStudent and faculty dormitories at Taiwan Tech\n\n1st Student Dormitory (第一學生宿舍)\nType: dormitory, number 26 on the campus map.\nLocation: The 1st Student Dormitory is on the Alley 68 side of campus, between the dormitory-side Back Gate and International House 1, which is attached to it.\n\n2nd Student Dormitory (第二學生宿舍)\nType: dormitory, number 27 on the campus map.\nLocation: The 2nd Student Dormitory is on the Alley 68 side of campus, between the 3rd Student Dormitory and the Back Gate near the Haoyang Experimental Building.\n\n3rd Student Dormitory (第三學生宿舍)\nType: dormitory, number 28 on the campus map.\nLocation: The 3rd Student Dormitory is on the Alley 68 side of campus, between International House 1 and the 2nd Student Dormitory.\n\n1st Faculty Dormitory (職務一舍)\nType: dormitory, number 29 on the campus map.\nLocation: The 1st Faculty Dormitory is outside the campus wall, across Alley 68 from the student dormitories.\n\n2nd Faculty Dormitory (職務二舍)\nType: dormitory, number 30 on the campus map.\nLocation: The 2nd Faculty Dormitory is outside the campus wall across Alley 68, between the 1st and 3rd Faculty Dormitories.\n\n3rd Faculty Dormitory (職務三舍)\nType: dormitory, number 31 on the campus map.\nLocation: The 3rd Faculty Dormitory is outside the campus wall across Alley 68, opposite the Back Gate near the Haoyang Experimental Building.\n\nInternational House 1 (國際"
+  ],
+  [
+   "sources",
+   "dormitories",
+   "30 on the campus map.\nLocation: The 2nd Faculty Dormitory is outside the campus wall across Alley 68, between the 1st and 3rd Faculty Dormitories.\n\n3rd Faculty Dormitory (職務三舍)\nType: dormitory, number 31 on the campus map.\nLocation: The 3rd Faculty Dormitory is outside the campus wall across Alley 68, opposite the Back Gate near the Haoyang Experimental Building.\n\nInternational House 1 (國際會館一館)\nType: dormitory, number 32 on the campus map.\nLocation: International House 1 is attached to the 1st Student Dormitory on the Alley 68 side of campus, next to the 3rd Student Dormitory.\n\nInternational House 2 (國際會館二館)\nType: dormitory, number 33 on the campus map.\nLocation: International House 2 is near the dormitory-side Back Gate, between the Swimming Pool and the T3 building.\n\nStudent dormitory area (學生宿舍區)\nType: dormitory.\nLocation: The student dormitories (the 1st, 2nd and 3rd Student Dormitories and International House 1) form a row along the Alley 68 side of campus, between the two back gates.\n"
+  ],
+  [
+   "sources",
+   "building_14_T4",
+   "Source: Official Taiwan Tech campus layout map (國立臺灣科技大學校園平面配置圖, Layout of Taiwan Tech), read by the project team on 2026-11-15.\n\nFourth Academic Building (第四教學大樓)\nType: academic building, number 14 on the campus map, building code T4.\nLocation: T4 is a long building in the front half of campus, between the Tennis Court and the AD building. It stands in front of E1, and the Auditorium and RB are between T4 and Keelung Road.\nUnits in Fourth Academic Building:\n- College of Liberal Arts and Social Sciences (人文社會學院)\n- Department of Applied Foreign Languages (應用外語系)\n- Graduate Institute of Digital Learning and Education (數位學習與教育研究所)\n- Department of Humanities and Social Sciences (人文社會學科)\n- Teacher Education Center (師資培育中心)\n- Department of Computer Science and Information Engineering (資訊工程系)\n"
+  ],
+  [
+   "sources",
+   "station_500101027",
+   "Source: YouBike 2.0 Taipei real-time API (data.gov.tw dataset 137993), station list retrieved 2026-11-18. Distances are straight-line distances computed by the project team from campus map coordinates.\n\nNTUST(Back Gate) station (臺灣科技大學後門) is a YouBike 2.0 station, station number 500101027.\nNTUST(Back Gate) station is in Daan Dist. (大安區), at Aly. 68， Ln. 41， Sec. 4， Keelung Rd. (基隆路四段41巷68弄臺科帆船大樓旁).\nCampus places nearest to NTUST(Back Gate) station: Haoyang Experimental Building (浩揚實驗大樓), about 20 m; EE Building (電資館), about 20 m; 3rd Faculty Dormitory (職務三舍), about 30 m.\nThe campus gate nearest to NTUST(Back Gate) station is the Back Gate (Haoyang side), about 40 m.\nA landmark outside campus near NTUST(Back Gate) station: Military Base (軍營), about 80 m.\nOn the official campus map, NTUST(Back Gate) station is marked outside the Back Gate on Alley 68.\nTypical weekday pattern (from 34 snapshots on 4 weekdays, 2026-11-17 to 2026-11-20): NTUST(Back Gate) station usually has at least 3 bikes and 3 free docks.\n"
+  ],
+  [
+   "sources",
+   "station_500101028",
+   "Source: YouBike 2.0 Taipei real-time API (data.gov.tw dataset 137993), station list retrieved 2026-11-18. Distances are straight-line distances computed by the project team from campus map coordinates.\n\nNTU Cancer Center station (臺大醫學院附設癌醫中心) is a YouBike 2.0 station, station number 500101028.\nNTU Cancer Center station is in Daan Dist. (大安區), at No. 57， Ln. 155， Sec. 3， Keelung Rd.(West) (基隆路三段155巷57號西側).\nCampus places nearest to NTU Cancer Center station: IA Cafeteria (醫揚餐廳), about 40 m; IA Building (醫揚大樓), about 50 m; Gymnasium (體育館), about 50 m.\nThe campus gate nearest to NTU Cancer Center station is the Back Gate (dormitory side), about 130 m.\nA landmark outside campus near NTU Cancer Center station: NTU Cancer Center (臺大醫院癌症醫療中心), about 50 m.\nOn the official campus map, NTU Cancer Center station is marked on Lane 155, opposite the Gymnasium and IA.\nTypical weekday pattern (from 34 snapshots on 4 weekdays, 2026-11-17 to 2026-11-20): NTU Cancer Center station usually has fewer than 3 free docks for returning a bike at 14:00-16:00.\n"
+  ],
+  [
+   "sources",
+   "station_500101026",
+   "Source: YouBike 2.0 Taipei real-time API (data.gov.tw dataset 137993), station list retrieved 2026-11-18. Distances are straight-line distances computed by the project team from campus map coordinates.\n\nGongguan Park station (公館公園) is a YouBike 2.0 station, station number 500101026.\nGongguan Park station is in Daan Dist. (大安區), at Ln. 113， Sec. 4， Roosevelt Rd. & Ln. 41， Sec. 4， Keelung Rd. Intersection (羅斯福路四段113巷基隆路四段41巷口).\nCampus places nearest to Gongguan Park station: Second Academic Building (第二教學大樓), about 80 m; EE Building (電資館), about 100 m; T2 Cafeteria (第二教學大樓餐廳), about 110 m.\nThe campus gate nearest to Gongguan Park station is the Back Gate (Haoyang side), about 150 m.\nA landmark outside campus near Gongguan Park station: Taipei Municipal Minzu Junior High School (民族國中), about 30 m.\nOn the official campus map, Gongguan Park station is marked on Lane 41, opposite the EE and T2 buildings.\nTypical weekday pattern (from 34 snapshots on 4 weekdays, 2026-11-17 to 2026-11-20): Gongguan Park station usually has fewer than 3 bikes at 16:00-18:00.\n"
+  ]
+ ],
+ "seconds": 180.64703469991218,
+ "graph_context": {
+  "entities": [
+   "STUDENT DORMITORY AREA",
+   "FOURTH ACADEMIC BUILDING",
+   "T4",
+   "T4 BUILDING",
+   "BACK GATE",
+   "BACK GATE (HAOYANG SIDE)",
+   "BACK GATE (DORMITORY SIDE)",
+   "DORMITORY-SIDE BACK GATE",
+   "NTUST(BACK GATE) STATION",
+   "NTUST BACK GATE",
+   "YOUBIKE2.0_NTU CANCER CENTER",
+   "NTU CANCER CENTER",
+   "YOUBIKE2.0_GONGGUAN PARK",
+   "ALLEY 68",
+   "HAOYANG EXPERIMENTAL BUILDING",
+   "INTERNATIONAL HOUSE 2",
+   "THIRD ACADEMIC BUILDING",
+   "KEELUNG RD. & CHANGXING ST. INTERSECTION STATION",
+   "IA BUILDING",
+   "LANE_41",
+   "TENNIS COURT",
+   "AD BUILDING",
+   "AUDITORIUM",
+   "ADMINISTRATION BUILDING"
+  ],
+  "relationships": [
+   [
+    "STUDENT DORMITORY AREA",
+    "ALLEY 68"
+   ],
+   [
+    "ALLEY 68",
+    "NTUST(BACK GATE) STATION"
+   ],
+   [
+    "STUDENT DORMITORY AREA",
+    "BACK GATE"
+   ],
+   [
+    "BACK GATE",
+    "NTUST BACK GATE"
+   ],
+   [
+    "ALLEY 68",
+    "HAOYANG EXPERIMENTAL BUILDING"
+   ],
+   [
+    "HAOYANG EXPERIMENTAL BUILDING",
+    "BACK GATE (HAOYANG SIDE)"
+   ],
+   [
+    "BACK GATE",
+    "INTERNATIONAL HOUSE 2"
+   ],
+   [
+    "INTERNATIONAL HOUSE 2",
+    "BACK GATE (DORMITORY SIDE)"
+   ],
+   [
+    "ALLEY 68",
+    "THIRD ACADEMIC BUILDING"
+   ],
+   [
+    "THIRD ACADEMIC BUILDING",
+    "DORMITORY-SIDE BACK GATE"
+   ],
+   [
+    "BACK GATE",
+    "HAOYANG EXPERIMENTAL BUILDING"
+   ],
+   [
+    "HAOYANG EXPERIMENTAL BUILDING",
+    "NTUST(BACK GATE) STATION"
+   ],
+   [
+    "BACK GATE",
+    "KEELUNG RD. & CHANGXING ST. INTERSECTION STATION"
+   ],
+   [
+    "KEELUNG RD. & CHANGXING ST. INTERSECTION STATION",
+    "IA BUILDING"
+   ],
+   [
+    "IA BUILDING",
+    "NTU CANCER CENTER"
+   ],
+   [
+    "NTUST BACK GATE",
+    "LANE_41"
+   ],
+   [
+    "LANE_41",
+    "YOUBIKE2.0_GONGGUAN PARK"
+   ],
+   [
+    "BACK GATE (HAOYANG SIDE)",
+    "NTUST(BACK GATE) STATION"
+   ],
+   [
+    "HAOYANG EXPERIMENTAL BUILDING",
+    "NTUST BACK GATE"
+   ],
+   [
+    "FOURTH ACADEMIC BUILDING",
+    "TENNIS COURT"
+   ],
+   [
+    "TENNIS COURT",
+    "T4"
+   ],
+   [
+    "FOURTH ACADEMIC BUILDING",
+    "AD BUILDING"
+   ],
+   [
+    "FOURTH ACADEMIC BUILDING",
+    "AUDITORIUM"
+   ],
+   [
+    "T4 BUILDING",
+    "ADMINISTRATION BUILDING"
+   ]
+  ],
+  "reports": [],
+  "sources": 6
+ },
+ "context": {
+  "sources": [
+   {
+    "id": "22",
+    "text": "Source: Official Taiwan Tech campus layout map (國立臺灣科技大學校園平面配置圖, Layout of Taiwan Tech), read by the project team on 2026-11-15.\n\nStudent and faculty dormitories at Taiwan Tech\n\n1st Student Dormitory (第一學生宿舍)\nType: dormitory, number 26 on the campus map.\nLocation: The 1st Student Dormitory is on the Alley 68 side of campus, between the dormitory-side Back Gate and International House 1, which is attached to it.\n\n2nd Student Dormitory (第二學生宿舍)\nType: dormitory, number 27 on the campus map.\nLocation: The 2nd Student Dormitory is on the Alley 68 side of campus, between the 3rd Student Dormitory and the Back Gate near the Haoyang Experimental Building.\n\n3rd Student Dormitory (第三學生宿舍)\nType: dormitory, number 28 on the campus map.\nLocation: The 3rd Student Dormitory is on the Alley 68 side of campus, between International House 1 and the 2nd Student Dormitory.\n\n1st Faculty Dormitory (職務一舍)\nType: dormitory, number 29 on the campus map.\nLocation: The 1st Faculty Dormitory is outside the campus wall, across Alley 68 from the student dormitories.\n\n2nd Faculty Dormitory (職務二舍)\nType: dormitory, number 30 on the campus map.\nLocation: The 2nd Faculty Dormitory is outside the campus wall across Alley 68, between the 1st and 3rd Faculty Dormitories.\n\n3rd Faculty Dormitory (職務三舍)\nType: dormitory, number 31 on the campus map.\nLocation: The 3rd Faculty Dormitory is outside the campus wall across Alley 68, opposite the Back Gate near the Haoyang Experimental Building.\n\nInternational House 1 (國際",
+    "doc": "dormitories"
+   },
+   {
+    "id": "23",
+    "text": "30 on the campus map.\nLocation: The 2nd Faculty Dormitory is outside the campus wall across Alley 68, between the 1st and 3rd Faculty Dormitories.\n\n3rd Faculty Dormitory (職務三舍)\nType: dormitory, number 31 on the campus map.\nLocation: The 3rd Faculty Dormitory is outside the campus wall across Alley 68, opposite the Back Gate near the Haoyang Experimental Building.\n\nInternational House 1 (國際會館一館)\nType: dormitory, number 32 on the campus map.\nLocation: International House 1 is attached to the 1st Student Dormitory on the Alley 68 side of campus, next to the 3rd Student Dormitory.\n\nInternational House 2 (國際會館二館)\nType: dormitory, number 33 on the campus map.\nLocation: International House 2 is near the dormitory-side Back Gate, between the Swimming Pool and the T3 building.\n\nStudent dormitory area (學生宿舍區)\nType: dormitory.\nLocation: The student dormitories (the 1st, 2nd and 3rd Student Dormitories and International House 1) form a row along the Alley 68 side of campus, between the two back gates.\n",
+    "doc": "dormitories"
+   },
+   {
+    "id": "14",
+    "text": "Source: Official Taiwan Tech campus layout map (國立臺灣科技大學校園平面配置圖, Layout of Taiwan Tech), read by the project team on 2026-11-15.\n\nFourth Academic Building (第四教學大樓)\nType: academic building, number 14 on the campus map, building code T4.\nLocation: T4 is a long building in the front half of campus, between the Tennis Court and the AD building. It stands in front of E1, and the Auditorium and RB are between T4 and Keelung Road.\nUnits in Fourth Academic Building:\n- College of Liberal Arts and Social Sciences (人文社會學院)\n- Department of Applied Foreign Languages (應用外語系)\n- Graduate Institute of Digital Learning and Education (數位學習與教育研究所)\n- Department of Humanities and Social Sciences (人文社會學科)\n- Teacher Education Center (師資培育中心)\n- Department of Computer Science and Information Engineering (資訊工程系)\n",
+    "doc": "building_14_T4"
+   },
+   {
+    "id": "45",
+    "text": "Source: YouBike 2.0 Taipei real-time API (data.gov.tw dataset 137993), station list retrieved 2026-11-18. Distances are straight-line distances computed by the project team from campus map coordinates.\n\nNTUST(Back Gate) station (臺灣科技大學後門) is a YouBike 2.0 station, station number 500101027.\nNTUST(Back Gate) station is in Daan Dist. (大安區), at Aly. 68， Ln. 41， Sec. 4， Keelung Rd. (基隆路四段41巷68弄臺科帆船大樓旁).\nCampus places nearest to NTUST(Back Gate) station: Haoyang Experimental Building (浩揚實驗大樓), about 20 m; EE Building (電資館), about 20 m; 3rd Faculty Dormitory (職務三舍), about 30 m.\nThe campus gate nearest to NTUST(Back Gate) station is the Back Gate (Haoyang side), about 40 m.\nA landmark outside campus near NTUST(Back Gate) station: Military Base (軍營), about 80 m.\nOn the official campus map, NTUST(Back Gate) station is marked outside the Back Gate on Alley 68.\nTypical weekday pattern (from 34 snapshots on 4 weekdays, 2026-11-17 to 2026-11-20): NTUST(Back Gate) station usually has at least 3 bikes and 3 free docks.\n",
+    "doc": "station_500101027"
+   },
+   {
+    "id": "46",
+    "text": "Source: YouBike 2.0 Taipei real-time API (data.gov.tw dataset 137993), station list retrieved 2026-11-18. Distances are straight-line distances computed by the project team from campus map coordinates.\n\nNTU Cancer Center station (臺大醫學院附設癌醫中心) is a YouBike 2.0 station, station number 500101028.\nNTU Cancer Center station is in Daan Dist. (大安區), at No. 57， Ln. 155， Sec. 3， Keelung Rd.(West) (基隆路三段155巷57號西側).\nCampus places nearest to NTU Cancer Center station: IA Cafeteria (醫揚餐廳), about 40 m; IA Building (醫揚大樓), about 50 m; Gymnasium (體育館), about 50 m.\nThe campus gate nearest to NTU Cancer Center station is the Back Gate (dormitory side), about 130 m.\nA landmark outside campus near NTU Cancer Center station: NTU Cancer Center (臺大醫院癌症醫療中心), about 50 m.\nOn the official campus map, NTU Cancer Center station is marked on Lane 155, opposite the Gymnasium and IA.\nTypical weekday pattern (from 34 snapshots on 4 weekdays, 2026-11-17 to 2026-11-20): NTU Cancer Center station usually has fewer than 3 free docks for returning a bike at 14:00-16:00.\n",
+    "doc": "station_500101028"
+   },
+   {
+    "id": "44",
+    "text": "Source: YouBike 2.0 Taipei real-time API (data.gov.tw dataset 137993), station list retrieved 2026-11-18. Distances are straight-line distances computed by the project team from campus map coordinates.\n\nGongguan Park station (公館公園) is a YouBike 2.0 station, station number 500101026.\nGongguan Park station is in Daan Dist. (大安區), at Ln. 113， Sec. 4， Roosevelt Rd. & Ln. 41， Sec. 4， Keelung Rd. Intersection (羅斯福路四段113巷基隆路四段41巷口).\nCampus places nearest to Gongguan Park station: Second Academic Building (第二教學大樓), about 80 m; EE Building (電資館), about 100 m; T2 Cafeteria (第二教學大樓餐廳), about 110 m.\nThe campus gate nearest to Gongguan Park station is the Back Gate (Haoyang side), about 150 m.\nA landmark outside campus near Gongguan Park station: Taipei Municipal Minzu Junior High School (民族國中), about 30 m.\nOn the official campus map, Gongguan Park station is marked on Lane 41, opposite the EE and T2 buildings.\nTypical weekday pattern (from 34 snapshots on 4 weekdays, 2026-11-17 to 2026-11-20): Gongguan Park station usually has fewer than 3 bikes at 16:00-18:00.\n",
+    "doc": "station_500101026"
+   }
+  ],
+  "relationships": [
+   {
+    "id": "217",
+    "source": "STUDENT DORMITORY AREA",
+    "target": "ALLEY 68",
+    "description": "The student dormitories form a row along the Alley 68 side of campus"
+   },
+   {
+    "id": "399",
+    "source": "ALLEY 68",
+    "target": "NTUST(BACK GATE) STATION",
+    "description": "NTUST(Back Gate) station is located on Alley 68 and is marked outside the Back Gate on the official campus map"
+   },
+   {
+    "id": "218",
+    "source": "STUDENT DORMITORY AREA",
+    "target": "BACK GATE",
+    "description": "The student dormitories are located between the two back gates"
+   },
+   {
+    "id": "186",
+    "source": "BACK GATE",
+    "target": "NTUST BACK GATE",
+    "description": "Back Gate is the location of the NTUST Back Gate YouBike station"
+   },
+   {
+    "id": "91",
+    "source": "ALLEY 68",
+    "target": "HAOYANG EXPERIMENTAL BUILDING",
+    "description": "The Haoyang Experimental Building is situated on Alley 68, a key academic corridor within the campus. This positioning places it in close proximity to the EE Building, reinforcing its integration into the broader…"
+   },
+   {
+    "id": "312",
+    "source": "HAOYANG EXPERIMENTAL BUILDING",
+    "target": "BACK GATE (HAOYANG SIDE)",
+    "description": "The Back Gate (Haoyang side) is located between the 2nd Student Dormitory and the Haoyang Experimental Building on Alley 68"
+   },
+   {
+    "id": "214",
+    "source": "BACK GATE",
+    "target": "INTERNATIONAL HOUSE 2",
+    "description": "International House 2 is near the dormitory-side Back Gate"
+   },
+   {
+    "id": "315",
+    "source": "INTERNATIONAL HOUSE 2",
+    "target": "BACK GATE (DORMITORY SIDE)",
+    "description": "The Back Gate (dormitory side) is located near the 1st Student Dormitory and International House 2 at the end of the path that passes T3"
+   },
+   {
+    "id": "41",
+    "source": "ALLEY 68",
+    "target": "THIRD ACADEMIC BUILDING",
+    "description": "Third Academic Building is located on the side of Alley 68 on the Taiwan Tech campus"
+   },
+   {
+    "id": "45",
+    "source": "THIRD ACADEMIC BUILDING",
+    "target": "DORMITORY-SIDE BACK GATE",
+    "description": "The dormitory-side Back Gate is located just beyond the Third Academic Building"
+   },
+   {
+    "id": "132",
+    "source": "BACK GATE",
+    "target": "HAOYANG EXPERIMENTAL BUILDING",
+    "description": "The Haoyang Experimental Building is located next to the Back Gate on Alley 68"
+   },
+   {
+    "id": "394",
+    "source": "HAOYANG EXPERIMENTAL BUILDING",
+    "target": "NTUST(BACK GATE) STATION",
+    "description": "Haoyang Experimental Building is located about 20 meters from the NTUST(Back Gate) station on campus"
+   },
+   {
+    "id": "420",
+    "source": "BACK GATE",
+    "target": "KEELUNG RD. & CHANGXING ST. INTERSECTION STATION",
+    "description": "The Back Gate is the campus gate nearest to Keelung Rd. & Changxing St. Intersection station, located about 440 m away"
+   },
+   {
+    "id": "418",
+    "source": "KEELUNG RD. & CHANGXING ST. INTERSECTION STATION",
+    "target": "IA BUILDING",
+    "description": "IA Building is about 300 m from Keelung Rd. & Changxing St. Intersection station"
+   },
+   {
+    "id": "50",
+    "source": "IA BUILDING",
+    "target": "NTU CANCER CENTER",
+    "description": "The NTU Cancer Center is located across Lane 155 from the IA building"
+   },
+   {
+    "id": "191",
+    "source": "NTUST BACK GATE",
+    "target": "LANE_41",
+    "description": "Lane 41 is the road segment where the NTUST Back Gate YouBike station is located"
+   },
+   {
+    "id": "190",
+    "source": "LANE_41",
+    "target": "YOUBIKE2.0_GONGGUAN PARK",
+    "description": "Lane 41 is the road segment where the YouBike2.0_Gongguan Park station is located"
+   },
+   {
+    "id": "397",
+    "source": "BACK GATE (HAOYANG SIDE)",
+    "target": "NTUST(BACK GATE) STATION",
+    "description": "The Back Gate (Haoyang side) is located about 40 meters from the NTUST(Back Gate) station"
+   },
+   {
+    "id": "170",
+    "source": "HAOYANG EXPERIMENTAL BUILDING",
+    "target": "NTUST BACK GATE",
+    "description": "Haoyang Experimental Building is located near the NTUST Back Gate YouBike station"
+   },
+   {
+    "id": "112",
+    "source": "FOURTH ACADEMIC BUILDING",
+    "target": "TENNIS COURT",
+    "description": "The Fourth Academic Building is located between the Tennis Court and the AD Building"
+   },
+   {
+    "id": "373",
+    "source": "TENNIS COURT",
+    "target": "T4",
+    "description": "The Tennis Court is located between the Athletic Field and T4"
+   },
+   {
+    "id": "113",
+    "source": "FOURTH ACADEMIC BUILDING",
+    "target": "AD BUILDING",
+    "description": "The Fourth Academic Building is located between the Tennis Court and the AD Building"
+   },
+   {
+    "id": "114",
+    "source": "FOURTH ACADEMIC BUILDING",
+    "target": "AUDITORIUM",
+    "description": "The Auditorium is located between the Fourth Academic Building and Keelung Road"
+   },
+   {
+    "id": "4",
+    "source": "T4 BUILDING",
+    "target": "ADMINISTRATION BUILDING",
+    "description": "The T4 building is further to the left of the entrance path to the Administration Building"
+   }
+  ],
+  "entities": [
+   {
+    "entity": "STUDENT DORMITORY AREA"
+   },
+   {
+    "entity": "FOURTH ACADEMIC BUILDING"
+   },
+   {
+    "entity": "T4"
+   },
+   {
+    "entity": "T4 BUILDING"
+   },
+   {
+    "entity": "BACK GATE"
+   },
+   {
+    "entity": "BACK GATE (HAOYANG SIDE)"
+   },
+   {
+    "entity": "BACK GATE (DORMITORY SIDE)"
+   },
+   {
+    "entity": "DORMITORY-SIDE BACK GATE"
+   },
+   {
+    "entity": "NTUST(BACK GATE) STATION"
+   },
+   {
+    "entity": "NTUST BACK GATE"
+   },
+   {
+    "entity": "YOUBIKE2.0_NTU CANCER CENTER"
+   },
+   {
+    "entity": "NTU CANCER CENTER"
+   },
+   {
+    "entity": "YOUBIKE2.0_GONGGUAN PARK"
+   },
+   {
+    "entity": "ALLEY 68"
+   },
+   {
+    "entity": "HAOYANG EXPERIMENTAL BUILDING"
+   },
+   {
+    "entity": "INTERNATIONAL HOUSE 2"
+   },
+   {
+    "entity": "THIRD ACADEMIC BUILDING"
+   },
+   {
+    "entity": "KEELUNG RD. & CHANGXING ST. INTERSECTION STATION"
+   },
+   {
+    "entity": "IA BUILDING"
+   },
+   {
+    "entity": "LANE_41"
+   },
+   {
+    "entity": "TENNIS COURT"
+   },
+   {
+    "entity": "AD BUILDING"
+   },
+   {
+    "entity": "AUDITORIUM"
+   },
+   {
+    "entity": "ADMINISTRATION BUILDING"
+   }
+  ],
+  "facts": [
+   "The nearest campus gate to Student dormitory area is the Back Gate (Haoyang side), about 90 m.",
+   "Fourth Academic Building is about 147 m from Student dormitory area.",
+   "NTUST(Back Gate) station is about 125 m from Student dormitory area in a straight line (the nearest). Its nearest campus gate is the Back Gate (Haoyang side), about 40 m, the same gate that is nearest to Student dormitory area. On the campus map it is marked outside the Back Gate on Alley 68. Landmark near it: Military Base (軍營), about 80 m. In the weekday snapshots it was not short of bikes or free docks in any sampled hour.",
+   "NTU Cancer Center station is about 225 m from Student dormitory area in a straight line (number 2 by distance). Its nearest campus gate is the Back Gate (dormitory side), about 130 m. On the campus map it is marked on Lane 155, opposite the Gymnasium and IA. Landmark near it: NTU Cancer Center (臺大醫院癌症醫療中心), about 50 m. In the weekday snapshots it was often short (fewer than 3) of bikes at 17:00-18:00, 21:00-22:00 and of free docks at 15:00-16:00.",
+   "Gongguan Park station is about 236 m from Student dormitory area in a straight line (number 3 by distance). Its nearest campus gate is the Back Gate (Haoyang side), about 150 m, the same gate that is nearest to Student dormitory area. On the campus map it is marked on Lane 41, opposite the EE and T2 buildings. Landmark near it: Taipei Municipal Minzu Junior High School (民族國中), about 30 m. In the weekday snapshots it was often short (fewer than 3) of bikes at 16:00-18:00.",
+   "NTUST(Main Gate) station is about 238 m from Student dormitory area in a straight line (number 4 by distance). Its nearest campus gate is the Main Gate, about 120 m. On the campus map it is marked on Keelung Road in front of T1 and RB. In the weekday snapshots it was often short (fewer than 3) of bikes at 21:00-00:00.",
+   "The bike patterns come from snapshots of the stations on 6 weekdays (17 Nov to 04 Dec 2026). Only these hours have enough snapshots (at least 3 on 2 days) to say anything: 15:00-18:00, 21:00-00:00. Nothing is known about the other hours.",
+   "Fourth Academic Building is about 147 m from Student dormitory area in a straight line; the photographed campus paths do not go that way (about 2 min on foot)."
+  ]
+ },
+ "route": {
+  "places": [
+   "Student dormitory area",
+   "Fourth Academic Building"
+  ],
+  "hour": null,
+  "returning": false,
+  "campus_edges": [
+   [
+    "Student dormitory area",
+    "Back Gate (Haoyang side)",
+    "nearest gate, about 90 m"
+   ],
+   [
+    "NTUST(Back Gate) station",
+    "Back Gate (Haoyang side)",
+    "nearest gate, about 40 m"
+   ],
+   [
+    "Student dormitory area",
+    "NTUST(Back Gate) station",
+    "about 125 m"
+   ],
+   [
+    "NTU Cancer Center station",
+    "Back Gate (dormitory side)",
+    "nearest gate, about 130 m"
+   ],
+   [
+    "Student dormitory area",
+    "NTU Cancer Center station",
+    "about 225 m"
+   ],
+   [
+    "Gongguan Park station",
+    "Back Gate (Haoyang side)",
+    "nearest gate, about 150 m"
+   ],
+   [
+    "Student dormitory area",
+    "Gongguan Park station",
+    "about 236 m"
+   ],
+   [
+    "NTUST(Main Gate) station",
+    "Main Gate",
+    "nearest gate, about 120 m"
+   ],
+   [
+    "Student dormitory area",
+    "NTUST(Main Gate) station",
+    "about 238 m"
+   ],
+   [
+    "Student dormitory area",
+    "Fourth Academic Building",
+    "walk about 147 m"
+   ]
+  ]
+ },
+ "walk": {
+  "origin": "Student dormitory area",
+  "dest": "Fourth Academic Building",
+  "nodes": [],
+  "legs": [],
+  "stops": [],
+  "metres": 147,
+  "minutes": 2,
+  "direct": true,
+  "off_route": [],
+  "straight_m": 147,
+  "detour": true,
+  "origin_pt": [
+   25.012616,
+   121.54252
+  ],
+  "dest_pt": [
+   25.01381,
+   121.541891
+  ]
+ },
+ "place_card": {
+  "name": "Fourth Academic Building",
+  "name_zh": "第四教學大樓",
+  "code": "T4",
+  "map_no": "14",
+  "category": "academic",
+  "about": "T4 is a long building in the front half of campus, between the Tennis Court and the AD building.",
+  "units": [
+   "College of Liberal Arts and Social Sciences",
+   "Department of Applied Foreign Languages",
+   "Graduate Institute of Digital Learning and Education",
+   "Department of Humanities and Social Sciences",
+   "Teacher Education Center",
+   "Department of Computer Science and Information Engineering"
+  ],
+  "photo": null,
+  "panorama": {
+   "id": "A09",
+   "name": "South of T4",
+   "url": "https://livetour.istaging.com/86265848-08c9-4adf-a1e2-3fb985c62184?index=9",
+   "metres": 36
+  }
+ },
+ "tour_start": "A07",
+ "here": null,
+ "ablation": null,
+ "prompt_tokens": 4154,
+ "completion_tokens": 395,
+ "recorded": "2026-12-05T16:04"
+}

@@ -1,0 +1,4 @@
+﻿system,answers,accuracy,recall,unanswerable_correct,refusal_rate,file_hit,median_seconds,mean_seconds,acc_fact,n_fact,acc_multihop,n_multihop,acc_global,n_global,acc_station,n_station,acc_unanswerable,n_unanswerable,acc_multilingual,n_multilingual,acc_suitability,n_suitability,acc_route,n_route,manual_n,manual_correct,manual_score,auto_on_checked,agreement,man_fact,man_multihop,man_global,man_station,man_unanswerable,man_multilingual,man_suitability,man_route
+basic,5,1.0,1.0,,0.0,1.0,118.7,120.28,,0,,0,,0,,0,,0,,0,,0,1.0,5,5,0.0,0.3,1.0,0.0,,,,,,,,0.0
+local,5,0.6,0.8,,0.0,1.0,326.6,313.1,,0,,0,,0,,0,,0,,0,,0,0.6,5,5,0.2,0.4,0.6,0.2,,,,,,,,0.2
+hybrid2,5,0.6,0.8,,0.0,1.0,95.9,101.42,,0,,0,,0,,0,,0,,0,,0,0.6,5,5,1.0,1.0,0.6,0.6,,,,,,,,1.0

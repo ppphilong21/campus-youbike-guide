@@ -1,0 +1,35 @@
+digraph R {
+graph [rankdir=LR, nodesep=0.12, ranksep=0.5, fontname="Helvetica", labelloc=t, fontsize=18, pad=0.3, label=<<b>Object properties</b> between the main classes (domain → range)>];
+node [shape=box, style="rounded,filled", fontname="Helvetica", fontsize=11, margin="0.12,0.05"];
+edge [fontname="Helvetica", fontsize=10];
+"Building" [label=<Building>, fillcolor="#E8F1FB", color="#005BAC"];
+"Cause" [label=<<b>Cause</b>>, fillcolor="#FDEBEC", color="#B42318", penwidth=2];
+"ExtractedEntity" [label=<<b>ExtractedEntity</b><br/><font point-size="8" color="#5B6B80">prov:Entity</font>>, fillcolor="#F4F6F9", color="#5B6B80", penwidth=2];
+"Gate" [label=<Gate>, fillcolor="#E8F1FB", color="#005BAC"];
+"Operation" [label=<<b>Operation</b>>, fillcolor="#FDEBEC", color="#B42318", penwidth=2];
+"OrganizationUnit" [label=<<b>OrganizationUnit</b><br/><font point-size="8" color="#5B6B80">schema:Organization</font>>, fillcolor="#EAF6EC", color="#2E7D32", penwidth=2];
+"Place" [label=<<b>Place</b><br/><font point-size="8" color="#5B6B80">schema:Place</font>>, fillcolor="#E8F1FB", color="#005BAC", penwidth=2];
+"ScreenMessage" [label=<<b>ScreenMessage</b>>, fillcolor="#FDEBEC", color="#B42318", penwidth=2];
+"Service" [label=<<b>Service</b><br/><font point-size="8" color="#5B6B80">schema:Service</font>>, fillcolor="#FFF1DC", color="#B26A00", penwidth=2];
+"ServiceChannel" [label=<<b>ServiceChannel</b><br/><font point-size="8" color="#5B6B80">schema:ContactPoint</font>>, fillcolor="#FDEBEC", color="#B42318", penwidth=2];
+"VirtualPoint" [label=<VirtualPoint>, fillcolor="#E8F1FB", color="#005BAC"];
+"YouBikeStation" [label=<YouBikeStation>, fillcolor="#E8F1FB", color="#005BAC"];
+"YouBikeStation" -> "Place" [arrowhead=empty, color="#C5CED9", style=dashed];
+"VirtualPoint" -> "Place" [arrowhead=empty, color="#C5CED9", style=dashed];
+"Building" -> "Place" [arrowhead=empty, color="#C5CED9", style=dashed];
+"Gate" -> "Place" [arrowhead=empty, color="#C5CED9", style=dashed];
+"ScreenMessage" -> "ServiceChannel" [label="contactChannel", color="#005BAC", fontcolor="#005BAC", penwidth=1.6];
+"OrganizationUnit" -> "Building" [label="housedIn\n(inverse hosts)", color="#2E7D32", fontcolor="#2E7D32", penwidth=1.6];
+"YouBikeStation" -> "Place" [label="landmarkNear", color="#B26A00", fontcolor="#B26A00", penwidth=1.6];
+"VirtualPoint" -> "VirtualPoint" [label="linksTo\n(symmetric)", color="#B42318", fontcolor="#B42318", penwidth=1.6];
+"Place" -> "Place" [label="locatedIn\n(transitive)", color="#5B3FB5", fontcolor="#5B3FB5", penwidth=1.6];
+"Place" -> "Gate" [label="nearestGate", color="#0E7490", fontcolor="#0E7490", penwidth=1.6];
+"Place" -> "YouBikeStation" [label="nearestStation\n(chain: housedIn o nearestStation)", color="#005BAC", fontcolor="#005BAC", penwidth=1.6];
+"YouBikeStation" -> "Service" [label="partOfSystem", color="#2E7D32", fontcolor="#2E7D32", penwidth=1.6];
+"ScreenMessage" -> "Cause" [label="possibleCause", color="#B26A00", fontcolor="#B26A00", penwidth=1.6];
+"ExtractedEntity" -> "Place" [label="refersTo", color="#B42318", fontcolor="#B42318", penwidth=1.6];
+"ExtractedEntity" -> "ExtractedEntity" [label="relatedTo\n(symmetric)", color="#5B3FB5", fontcolor="#5B3FB5", penwidth=1.6];
+"ScreenMessage" -> "Operation" [label="shownDuring", color="#0E7490", fontcolor="#0E7490", penwidth=1.6];
+"VirtualPoint" -> "Place" [label="shows\n(inverse shownIn)", color="#005BAC", fontcolor="#005BAC", penwidth=1.6];
+"VirtualPoint" -> "YouBikeStation" [label="stationAt", color="#2E7D32", fontcolor="#2E7D32", penwidth=1.6];
+}

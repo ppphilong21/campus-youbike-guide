@@ -1,0 +1,349 @@
+extracted_id,title,type,ontology_class,degree,matched,family,matched_in,rule,score
+0,AUDITORIUM,BUILDING,Building,3,au,place,place,"exact name, alias, code or Chinese name",1.0
+1,ADMINISTRATION BUILDING,BUILDING,Building,18,ad,place,place,"exact name, alias, code or Chinese name",1.0
+2,MAIN GATE,GATE,Gate,21,gate_main,place,place,"exact name, alias, code or Chinese name",1.0
+3,LIBRARY,BUILDING,Building,10,library,place,place,"exact name, alias, code or Chinese name",1.0
+4,RB BUILDING,BUILDING,Building,5,rb,place,place,"exact name, alias, code or Chinese name",1.0
+5,IB BUILDING,BUILDING,Building,9,ib,place,place,"exact name, alias, code or Chinese name",1.0
+6,T4 BUILDING,BUILDING,Building,1,t4,place,place,"exact name, alias, code or Chinese name",1.0
+7,OFFICE OF THE PRESIDENT,OFFICE,Office,1,unit_office_of_the_president,unit,unit,"exact name, alias, code or Chinese name",1.0
+8,OFFICE OF THE EXECUTIVE VICE PRESIDENT,OFFICE,Office,1,unit_office_of_the_executive_vice_president,unit,unit,"exact name, alias, code or Chinese name",1.0
+9,SECRETARIAL OFFICE,OFFICE,Office,1,unit_secretarial_office,unit,unit,"exact name, alias, code or Chinese name",1.0
+10,ACCOUNTING OFFICE,OFFICE,Office,1,unit_accounting_office,unit,unit,"exact name, alias, code or Chinese name",1.0
+11,PERSONNEL OFFICE,OFFICE,Office,1,unit_personnel_office,unit,unit,"exact name, alias, code or Chinese name",1.0
+12,OFFICE OF ACADEMIC AFFAIRS,OFFICE,Office,1,unit_office_of_academic_affairs,unit,unit,"exact name, alias, code or Chinese name",1.0
+13,OFFICE OF GENERAL AFFAIRS,OFFICE,Office,1,unit_office_of_general_affairs,unit,unit,"exact name, alias, code or Chinese name",1.0
+14,UNIVERSITY ARCHIVES,FACILITY,Facility,1,unit_university_archives,place,unit,"exact name, alias, code or Chinese name",1.0
+15,STUDENT ACTIVITY CENTER,BUILDING,Building,9,s,place,place,"exact name, alias, code or Chinese name",1.0
+16,OFFICE OF STUDENT AFFAIRS,OFFICE,Office,1,unit_office_of_student_affairs,unit,unit,"exact name, alias, code or Chinese name",1.0
+17,INDIGENOUS STUDENTS RESOURCE CENTER,FACILITY,Facility,1,unit_indigenous_students_resource_center,place,unit,"exact name, alias, code or Chinese name",1.0
+18,GYMNASIUM,BUILDING,Building,9,gym,place,place,"exact name, alias, code or Chinese name",1.0
+19,E1 BUILDING,BUILDING,Building,2,e1,place,place,"exact name, alias, code or Chinese name",1.0
+20,SECOND CAFETERIA,FACILITY,Facility,1,caf2,place,place,"exact name, alias, code or Chinese name",1.0
+21,POST OFFICE,FACILITY,Facility,1,post,place,place,"exact name, alias, code or Chinese name",1.0
+22,FIRST CAFETERIA,FACILITY,Facility,1,caf1,place,place,"exact name, alias, code or Chinese name",1.0
+23,VOLLEYBALL COURT,LANDMARK,Landmark,2,volleyball,place,place,"exact name, alias, code or Chinese name",1.0
+24,PHYSICAL EDUCATION OFFICE,OFFICE,Office,1,unit_physical_education_office,unit,unit,"exact name, alias, code or Chinese name",1.0
+25,HEALTH CENTER,FACILITY,Facility,1,unit_health_center,place,unit,"exact name, alias, code or Chinese name",1.0
+26,LANE 155,ROAD,Road,9,,place,,,
+27,SWIMMING POOL,LANDMARK,Landmark,6,pool,place,place,"exact name, alias, code or Chinese name",1.0
+28,IA BUILDING,BUILDING,Building,20,ia,place,place,"exact name, alias, code or Chinese name",1.0
+29,INTERNATIONAL BUILDING,BUILDING,Building,12,ib,place,place,"exact name, alias, code or Chinese name",1.0
+30,KEELUNG ROAD,ROAD,Road,15,,place,,,
+31,LANE 73,ROAD,Road,8,,place,,,
+32,UNDERGROUND CAR PARK,PARKING,ParkingFacility,2,parking_entrance,place,place,"exact name, alias, code or Chinese name",1.0
+33,SHUTTLE BUS STOP,BUS_STOP,BusStop,4,,place,,,
+34,YOUBIKE 2.0 STATION,YOBIKE_STATION,YouBikeStation,5,,station,,,
+35,YOUBIKE 1.0 STATION,YOBIKE_STATION,YouBikeStation,2,,station,,,
+36,OFFICE OF RESEARCH & DEVELOPMENT,OFFICE,Office,0,unit_office_of_research_development,unit,unit,"exact name, alias, code or Chinese name",1.0
+37,OFFICE OF INTERNATIONAL AFFAIRS,OFFICE,Office,0,unit_office_of_international_affairs,unit,unit,"exact name, alias, code or Chinese name",1.0
+38,OFFICE OF ENVIRONMENTAL AND SAFETY,OFFICE,Office,0,unit_office_of_environmental_and_safety,unit,unit,"exact name, alias, code or Chinese name",1.0
+39,UPTP PROJECT OFFICE,OFFICE,Office,0,unit_uptp_project_office,unit,unit,"exact name, alias, code or Chinese name",1.0
+40,CONTINUING EDUCATION CENTER,FACILITY,Facility,0,unit_continuing_education_center,place,unit,"exact name, alias, code or Chinese name",1.0
+41,LANGUAGE CENTER,FACILITY,Facility,0,unit_language_center,place,unit,"exact name, alias, code or Chinese name",1.0
+42,CENTER FOR TEACHING AND LEARNING DEVELOPMENT,FACILITY,Facility,0,unit_center_for_teaching_and_learning_development,place,unit,"exact name, alias, code or Chinese name",1.0
+43,GENERAL ACADEMIC AFFAIRS DIVISION,DEPARTMENT,Department,0,unit_general_academic_affairs_division,unit,unit,"exact name, alias, code or Chinese name",1.0
+44,STUDENT LEARNING CENTER LEARNING DISCUSSION ROOMS,FACILITY,Facility,0,unit_student_learning_center_learning_discussion_rooms,place,place,"exact name, alias, code or Chinese name",1.0
+45,GRADUATE INSTITUTE OF FINANCE,FACILITY,Facility,0,unit_graduate_institute_of_finance,place,unit,"exact name, alias, code or Chinese name",1.0
+46,GRADUATE INSTITUTE OF COLOR AND ILLUMINATION TECHNOLOGY,FACILITY,Facility,0,unit_graduate_institute_of_color_and_illumination_technology,place,unit,"exact name, alias, code or Chinese name",1.0
+47,IB CONFERENCE ROOMS,FACILITY,Facility,0,,place,,,
+48,IB EXHIBITION AREA A AND B,FACILITY,Facility,0,unit_ib_exhibition_area_a_and_b,place,place,"exact name, alias, code or Chinese name",1.0
+49,THIRD ACADEMIC BUILDING,BUILDING,Building,7,t3,place,place,"exact name, alias, code or Chinese name",1.0
+50,PROPERTY MANAGEMENT DIVISION,DEPARTMENT,Department,1,unit_property_management_division,unit,unit,"exact name, alias, code or Chinese name",1.0
+51,DOCUMENTATION DIVISION,DEPARTMENT,Department,1,unit_documentation_division,unit,unit,"exact name, alias, code or Chinese name",1.0
+52,ALLEY 68,ROAD,Road,13,,place,,,
+53,INTERNATIONAL HOUSE 2,BUILDING,Building,6,ih2,place,place,"exact name, alias, code or Chinese name",1.0
+54,DORMITORY-SIDE BACK GATE,GATE,Gate,1,gate_back_dorm,place,place,"exact name, alias, code or Chinese name",1.0
+55,IA CAFETERIA,FACILITY,Facility,2,caf_ia,place,place,"exact name, alias, code or Chinese name",1.0
+56,NTU CANCER CENTER,LANDMARK,Landmark,3,ntu_cancer,place,place,"exact name, alias, code or Chinese name",1.0
+57,ADVANCED MEMBRANE MATERIALS RESEARCH CENTER,FACILITY,Facility,1,unit_advanced_membrane_materials_research_center,place,unit,"exact name, alias, code or Chinese name",1.0
+58,IGS & NTUST AI GAME RESEARCH CENTER,FACILITY,Facility,1,unit_igs_ntust_ai_game_research_center,place,unit,"exact name, alias, code or Chinese name",1.0
+59,DIGITAL DEVELOPMENT RESEARCH CENTER,FACILITY,Facility,1,unit_digital_development_research_center,place,unit,"exact name, alias, code or Chinese name",1.0
+60,TAIWAN TECH ALUMNI ASSOCIATION,FACILITY,Facility,1,unit_taiwan_tech_alumni_association,place,unit,"exact name, alias, code or Chinese name",1.0
+61,OFFICE OF INDUSTRY-ACADEMY COLLABORATION,OFFICE,Office,1,unit_office_of_industry_academia_collaboration,unit,unit,fuzzy name,0.96
+62,BUSINESS INCUBATOR CENTER,FACILITY,Facility,1,unit_business_incubator_center,place,unit,"exact name, alias, code or Chinese name",1.0
+63,ENTERPRISE SERVICE CENTER,FACILITY,Facility,1,unit_enterprise_service_center,place,unit,"exact name, alias, code or Chinese name",1.0
+64,INTELLECTUAL PROPERTY AND TECHNOLOGY TRANSFER CENTER,FACILITY,Facility,1,unit_intellectual_property_and_technology_transfer_center,place,unit,"exact name, alias, code or Chinese name",1.0
+65,TAIWAN TECH GLORIA,FACILITY,Facility,1,unit_taiwan_tech_gloria,place,unit,"exact name, alias, code or Chinese name",1.0
+66,WIRELESS COMMUNICATION AND ELECTROMAGNETIC COMPATIBILITY RESEARCH CENTER,FACILITY,Facility,1,unit_wireless_communication_and_electromagnetic_compatibility_research_center,place,unit,"exact name, alias, code or Chinese name",1.0
+67,CENTER FOR IOT INNOVATION,FACILITY,Facility,1,unit_center_for_iot_innovation,place,unit,"exact name, alias, code or Chinese name",1.0
+68,CENTER FOR GENERAL EDUCATION,FACILITY,Facility,1,unit_center_for_general_education,place,unit,"exact name, alias, code or Chinese name",1.0
+69,TAIWAN INFORMATION SECURITY CENTER,FACILITY,Facility,1,unit_taiwan_information_security_center_twisc,place,unit,fuzzy name,0.93
+70,CENTER FOR SUSTAINABILITY DEVELOPMENT AND INSTITUTIONAL RESEARCH,FACILITY,Facility,1,unit_center_for_sustainability_development_and_institutional_research,place,unit,"exact name, alias, code or Chinese name",1.0
+71,FIRST ACADEMIC BUILDING,BUILDING,Building,8,t1,place,place,"exact name, alias, code or Chinese name",1.0
+72,ATHLETIC FIELD,LANDMARK,Landmark,13,athletic_field,place,place,"exact name, alias, code or Chinese name",1.0
+73,COLLEGE OF ENGINEERING,DEPARTMENT,Department,1,unit_college_of_engineering,unit,unit,"exact name, alias, code or Chinese name",1.0
+74,GRADUATE INSTITUTE OF AUTOMATION AND CONTROL,FACILITY,Facility,1,unit_graduate_institute_of_automation_and_control,place,unit,"exact name, alias, code or Chinese name",1.0
+75,ENGINEERING BUILDING 1,BUILDING,Building,0,e1,place,place,"exact name, alias, code or Chinese name",1.0
+76,DEPARTMENT OF MECHANICAL ENGINEERING,DEPARTMENT,Department,0,unit_department_of_mechanical_engineering,unit,unit,"exact name, alias, code or Chinese name",1.0
+77,DEPARTMENT OF MATERIALS SCIENCE AND ENGINEERING,DEPARTMENT,Department,0,unit_department_of_materials_science_and_engineering,unit,unit,"exact name, alias, code or Chinese name",1.0
+78,CENTRAL LAWN,LANDMARK,Landmark,1,,place,,,
+79,ENGINEERING BUILDING 2,BUILDING,Building,10,e2,place,place,"exact name, alias, code or Chinese name",1.0
+80,DEPARTMENT OF CHEMICAL ENGINEERING,DEPARTMENT,Department,1,unit_department_of_chemical_engineering,unit,unit,"exact name, alias, code or Chinese name",1.0
+81,LANE 41,ROAD,Road,11,,place,,,
+82,EE-MA-T2 COMPLEX,BUILDING,Building,4,,place,,,
+83,AD BUILDING,BUILDING,Building,4,ad,place,place,"exact name, alias, code or Chinese name",1.0
+84,CAR PARK SIGN,FACILITY,Facility,1,,place,,,
+85,SECURITY POST,FACILITY,Facility,4,,place,,,
+86,MANAGEMENT BUILDING,BUILDING,Building,5,ma,place,place,"exact name, alias, code or Chinese name",1.0
+87,COLLEGE OF MANAGEMENT,DEPARTMENT,Department,0,unit_college_of_management,unit,unit,"exact name, alias, code or Chinese name",1.0
+88,DEPARTMENT OF INDUSTRIAL MANAGEMENT,DEPARTMENT,Department,0,unit_department_of_industrial_management,unit,unit,"exact name, alias, code or Chinese name",1.0
+89,DEPARTMENT OF BUSINESS ADMINISTRATION,DEPARTMENT,Department,0,unit_department_of_business_administration,unit,unit,"exact name, alias, code or Chinese name",1.0
+90,DEPARTMENT OF INFORMATION MANAGEMENT,DEPARTMENT,Department,0,unit_department_of_information_management,unit,unit,"exact name, alias, code or Chinese name",1.0
+91,GRADUATE INSTITUTE OF MANAGEMENT,FACILITY,Facility,0,unit_graduate_institute_of_management,place,unit,"exact name, alias, code or Chinese name",1.0
+92,MIDDLE LINK,GATE,Gate,2,,place,,,
+93,T2,BUILDING,Building,3,t2,place,place,"exact name, alias, code or Chinese name",1.0
+94,EE,BUILDING,Building,2,ee,place,place,"exact name, alias, code or Chinese name",1.0
+95,EE BUILDING,BUILDING,Building,7,ee,place,place,"exact name, alias, code or Chinese name",1.0
+96,HAOYANG EXPERIMENTAL BUILDING,BUILDING,Building,12,haoyang,place,place,"exact name, alias, code or Chinese name",1.0
+97,BACK GATE,GATE,Gate,18,gate_back,place,place,"exact name, alias, code or Chinese name",1.0
+98,DEPARTMENT OF ELECTRONIC ENGINEERING,DEPARTMENT,Department,0,unit_department_of_electronic_engineering,unit,unit,"exact name, alias, code or Chinese name",1.0
+99,DEPARTMENT OF ELECTRICAL ENGINEERING,DEPARTMENT,Department,0,unit_department_of_electrical_engineering,unit,unit,"exact name, alias, code or Chinese name",1.0
+100,GRADUATE INSTITUTE OF ELECTRO-OPTICAL ENGINEERING,FACILITY,Facility,0,unit_graduate_institute_of_electro_optical_engineering,place,unit,"exact name, alias, code or Chinese name",1.0
+101,SECOND ACADEMIC BUILDING,BUILDING,Building,3,t2,place,place,"exact name, alias, code or Chinese name",1.0
+102,T2 CAFETERIA,FACILITY,Facility,1,caf_t2,place,place,"exact name, alias, code or Chinese name",1.0
+103,TAIPEI MUNICIPAL MINZU JUNIOR HIGH SCHOOL,BUILDING,Building,2,minzu_jhs,place,place,"exact name, alias, code or Chinese name",1.0
+104,RESEARCH BUILDING,BUILDING,Building,14,rb,place,place,"exact name, alias, code or Chinese name",1.0
+105,T1,BUILDING,Building,5,t1,place,place,"exact name, alias, code or Chinese name",1.0
+106,SCOOTER PARKING AREA,PARKING,ParkingFacility,3,,place,,,
+107,COLLEGE OF DESIGN,FACILITY,Facility,1,unit_college_of_design,place,unit,"exact name, alias, code or Chinese name",1.0
+108,DEPARTMENT OF ARCHITECTURE,DEPARTMENT,Department,1,unit_department_of_architecture,unit,unit,"exact name, alias, code or Chinese name",1.0
+109,DEPARTMENT OF DESIGN,DEPARTMENT,Department,1,unit_department_of_design,unit,unit,"exact name, alias, code or Chinese name",1.0
+110,COMPUTER CENTER,FACILITY,Facility,1,unit_computer_center,place,unit,"exact name, alias, code or Chinese name",1.0
+111,RB-101 CONFERENCE ROOM,FACILITY,Facility,1,unit_rb_101_conference_room,place,place,"exact name, alias, code or Chinese name",1.0
+112,RB-102 INTERNATIONAL CONFERENCE ROOM,FACILITY,Facility,1,unit_rb_102_international_conference_room,place,place,"exact name, alias, code or Chinese name",1.0
+113,RB-105 LECTURE HALL,FACILITY,Facility,1,unit_rb_105_lecture_hall,place,place,"exact name, alias, code or Chinese name",1.0
+114,FOURTH ACADEMIC BUILDING,BUILDING,Building,5,t4,place,place,"exact name, alias, code or Chinese name",1.0
+115,COLLEGE OF LIBERAL ARTS AND SOCIAL SCIENCES,DEPARTMENT,Department,0,unit_college_of_liberal_arts_and_social_sciences,unit,unit,"exact name, alias, code or Chinese name",1.0
+116,DEPARTMENT OF APPLIED FOREIGN LANGUAGES,DEPARTMENT,Department,0,unit_department_of_applied_foreign_languages,unit,unit,"exact name, alias, code or Chinese name",1.0
+117,GRADUATE INSTITUTE OF DIGITAL LEARNING AND EDUCATION,FACILITY,Facility,0,unit_graduate_institute_of_digital_learning_and_education,place,unit,"exact name, alias, code or Chinese name",1.0
+118,DEPARTMENT OF HUMANITIES AND SOCIAL SCIENCES,DEPARTMENT,Department,0,unit_department_of_humanities_and_social_sciences,unit,unit,"exact name, alias, code or Chinese name",1.0
+119,TEACHER EDUCATION CENTER,FACILITY,Facility,0,unit_teacher_education_center,place,unit,"exact name, alias, code or Chinese name",1.0
+120,DEPARTMENT OF COMPUTER SCIENCE AND INFORMATION ENGINEERING,DEPARTMENT,Department,0,unit_department_of_computer_science_and_information_engineering,unit,unit,"exact name, alias, code or Chinese name",1.0
+121,TENNIS COURT,LANDMARK,Landmark,4,tennis,place,place,"exact name, alias, code or Chinese name",1.0
+122,RB,BUILDING,Building,3,rb,place,place,"exact name, alias, code or Chinese name",1.0
+123,TR BUILDING,BUILDING,Building,17,tr,place,place,"exact name, alias, code or Chinese name",1.0
+124,COLLEGE OF APPLIED SCIENCES,DEPARTMENT,Department,1,unit_college_of_applied_sciences,unit,unit,"exact name, alias, code or Chinese name",1.0
+125,GRADUATE INSTITUTE OF APPLIED SCIENCE AND TECHNOLOGY,DEPARTMENT,Department,1,unit_graduate_institute_of_applied_science_and_technology,unit,unit,"exact name, alias, code or Chinese name",1.0
+126,GRADUATE INSTITUTE OF BIOMEDICAL ENGINEERING,DEPARTMENT,Department,1,unit_graduate_institute_of_biomedical_engineering,unit,unit,"exact name, alias, code or Chinese name",1.0
+127,GRADUATE INSTITUTE OF PATENT,DEPARTMENT,Department,1,unit_graduate_institute_of_patent,unit,unit,"exact name, alias, code or Chinese name",1.0
+128,BACHELOR'S PROGRAM OF APPLIED SCIENCE AND TECHNOLOGY,PROGRAM,Program,1,unit_bachelor_s_program_of_applied_science_and_technology,unit,unit,"exact name, alias, code or Chinese name",1.0
+129,INTER-DISCIPLINARY BACHELOR'S PROGRAM,PROGRAM,Program,1,unit_inter_disciplinary_bachelor_s_program,unit,unit,"exact name, alias, code or Chinese name",1.0
+130,GRADUATE INSTITUTE OF TECHNOLOGY MANAGEMENT,DEPARTMENT,Department,1,unit_graduate_institute_of_technology_management,unit,unit,"exact name, alias, code or Chinese name",1.0
+131,HSINCHU CAMPAIGN OFFICE,OFFICE,Office,1,,unit,,,
+132,LANE 155 PARKING LOT,PARKING,ParkingFacility,5,parking_ln155,place,place,"exact name, alias, code or Chinese name",1.0
+133,NTU VETERINARY HOSPITAL,BUILDING,Building,6,ntu_vet,place,place,"exact name, alias, code or Chinese name",1.0
+134,GO STATION BATTERY SWAP POINT,FACILITY,Facility,1,,place,,,
+135,INDUSTRY-ACADEMY INNOVATION COLLEGE,FACILITY,Facility,1,unit_industry_academia_innovation_college,place,unit,fuzzy name,0.95
+136,TAIWAN HIGH SPEED 3D PRINTING RESEARCH CENTER,FACILITY,Facility,1,unit_taiwan_high_speed_3d_printing_research_center,place,unit,"exact name, alias, code or Chinese name",1.0
+137,NATIONAL TAIWAN UNIVERSITY OF SCIENCE AND TECHNOLOGY,BUILDING,Building,1,,place,,,
+138,KEELUNG ROAD SECTION 4,ROAD,Road,2,,place,,,
+139,LANE 155 OF KEELUNG ROAD SECTION 3,ROAD,Road,3,,place,,,
+140,ALLEY 68 OF LANE 41,ROAD,Road,2,,place,,,
+141,LANE 41 OF KEELUNG ROAD SECTION 4,ROAD,Road,4,,place,,,
+142,LANE 73 OF KEELUNG ROAD SECTION 4,ROAD,Road,0,,place,,,
+143,T2 BUILDING,BUILDING,Building,2,t2,place,place,"exact name, alias, code or Chinese name",1.0
+144,E2 BUILDING,BUILDING,Building,1,e2,place,place,"exact name, alias, code or Chinese name",1.0
+145,TAIWAN TECH INDUSTRY 4.0 IMPLEMENTATION CENTER,FACILITY,Facility,1,industry40,place,place,"exact name, alias, code or Chinese name",1.0
+146,GONG GUAN ELEMENTARY SCHOOL,LANDMARK,Landmark,2,gongguan_es,place,place,"exact name, alias, code or Chinese name",1.0
+147,MILITARY BASE,BUILDING,Building,4,military_base,place,place,"exact name, alias, code or Chinese name",1.0
+148,TAIWAN POWER COMPANY TAIBEI BRANCH,BUILDING,Building,2,taipower,place,place,fuzzy name,0.97
+149,YOUBIKE STATION,YOBIKE_STATION,YouBikeStation,5,,station,,,
+150,2ND STUDENT DORMITORY,BUILDING,Building,2,dorm2,place,place,"exact name, alias, code or Chinese name",1.0
+151,3RD FACULTY DORMITORY,BUILDING,Building,5,fdorm3,place,place,"exact name, alias, code or Chinese name",1.0
+152,GRADUATE STUDENT PARKING LOT,PARKING,ParkingFacility,3,grad_parking,place,place,"exact name, alias, code or Chinese name",1.0
+153,NTUST BACK GATE,YOBIKE_STATION,YouBikeStation,5,station_500101027,station,station,"exact name, alias, code or Chinese name",1.0
+154,YOUBIKE2.0_GONGGUAN PARK,YOBIKE_STATION,YouBikeStation,5,station_500101026,station,station,"exact name, alias, code or Chinese name",1.0
+155,YOUBIKE2.0_NTU CANCER CENTER,YOBIKE_STATION,YouBikeStation,5,station_500101028,station,station,"exact name, alias, code or Chinese name",1.0
+156,YOUBIKE2.0_AT_TR_BUILDING,YOBIKE_STATION,YouBikeStation,4,,station,,,
+157,YOUBIKE2.0_NTUST_MAIN_GATE,YOBIKE_STATION,YouBikeStation,8,station_500101024,station,station,"exact name, alias, code or Chinese name",1.0
+158,IB_CORNER_STATION,YOBIKE_STATION,YouBikeStation,0,,station,,,
+159,IA,BUILDING,Building,1,ia,place,place,"exact name, alias, code or Chinese name",1.0
+160,TR,BUILDING,Building,3,tr,place,place,"exact name, alias, code or Chinese name",1.0
+161,MINZU JUNIOR HIGH SCHOOL,LANDMARK,Landmark,1,minzu_jhs,place,place,"exact name, alias, code or Chinese name",1.0
+162,KEELUNG RD_SEC_4,ROAD,Road,2,,place,,,
+163,LANE_41,ROAD,Road,2,,place,,,
+164,LANE_155,ROAD,Road,2,,place,,,
+165,KEELUNG RD_SEC_3,ROAD,Road,1,,place,,,
+166,ALLEY_68,ROAD,Road,0,,place,,,
+167,IB,BUILDING,Building,2,ib,place,place,"exact name, alias, code or Chinese name",1.0
+168,YOUBIKE2.0_NTUST_SIDE_GATE,YOBIKE_STATION,YouBikeStation,3,station_500101025,station,station,"exact name, alias, code or Chinese name",1.0
+169,MAIN_GATE,BUILDING,Building,2,gate_main,place,place,"exact name, alias, code or Chinese name",1.0
+170,ATHLETIC_FIELD,LANDMARK,Landmark,1,athletic_field,place,place,"exact name, alias, code or Chinese name",1.0
+171,AD,LANDMARK,Landmark,1,ad,place,place,"exact name, alias, code or Chinese name",1.0
+172,SHUTTLE_STOP_TO_NTU_AND_NTNU,BUS_STOP,BusStop,1,shuttle_3u,place,place,fuzzy name,0.94
+173,E1,ROAD,Road,0,e1,place,place,"exact name, alias, code or Chinese name",1.0
+174,T4,ROAD,Road,1,t4,place,place,"exact name, alias, code or Chinese name",1.0
+175,1ST STUDENT DORMITORY,DORMITORY,Dormitory,3,dorm1,place,place,"exact name, alias, code or Chinese name",1.0
+176,3RD STUDENT DORMITORY,DORMITORY,Dormitory,1,dorm3,place,place,"exact name, alias, code or Chinese name",1.0
+177,1ST FACULTY DORMITORY,DORMITORY,Dormitory,2,fdorm1,place,place,"exact name, alias, code or Chinese name",1.0
+178,2ND FACULTY DORMITORY,DORMITORY,Dormitory,3,fdorm2,place,place,"exact name, alias, code or Chinese name",1.0
+179,INTERNATIONAL HOUSE 1,BUILDING,Building,3,ih1,place,place,"exact name, alias, code or Chinese name",1.0
+180,STUDENT DORMITORY AREA,DISTRICT,District,2,,district,,,
+181,T3 BUILDING,BUILDING,Building,3,t3,place,place,"exact name, alias, code or Chinese name",1.0
+182,YOUBIKE,SERVICE,Service,25,YouBike_Taipei,service,service,"exact name, alias, code or Chinese name",1.0
+183,INJURY INSURANCE,SERVICE,Service,3,,service,,,
+184,THIRD-PARTY LIABILITY INSURANCE,SERVICE,Service,2,,service,,,
+185,TAIPEI CITY,DISTRICT,District,3,,district,,,
+186,YOUBIKE 2,BICYCLE,Service,1,,,,,
+187,IC CARD,PAYMENT_METHOD,PaymentMethod,6,,,,,
+188,MEMBERSHIP AGREEMENT,RULE,Rule,6,,,,,
+189,ARTICLE 5.11,RULE,Rule,3,,,,,
+190,ARTICLE 5.12,RULE,Rule,2,,,,,
+191,ARTICLE 5.5,RULE,Rule,4,,,,,
+192,"NT$15,000",FEE,Fee,1,,,,,
+193,119,SERVICE,Service,0,,service,,,
+194,TRAFFIC VIOLATIONS,RULE,Rule,1,,,,,
+195,YOUBIKE 2.0,FEES,Fee,5,,,,,
+196,YOUBIKE 2.0E,FEES,Fee,2,,,,,
+197,POLICE,OFFICE,Office,1,,unit,,,
+198,SINGLE RENTAL,SERVICE,Service,6,,service,,,
+199,YOUBIKE APP,OFFICE,Office,6,,unit,,,
+200,CREDIT CARD,PAYMENT_METHOD,PaymentMethod,4,,,,,
+201,PUBLIC BICYCLE INJURY INSURANCE,SERVICE,Service,2,,service,,,
+202,BASE RATES,FEE,Fee,2,,,,,
+203,APP STORE,OFFICE,Office,1,,unit,,,
+204,GOOGLE PLAY,OFFICE,Office,1,,unit,,,
+205,REGISTRATION,SERVICE,Service,2,,service,,,
+206,EMAIL VERIFICATION,SERVICE,Service,1,,service,,,
+207,SCANNING QR CODE,SERVICE,Service,1,,service,,,
+208,PULL THE BIKE BACKWARDS,RULE,Rule,1,,,,,
+209,TPE CITY SINGLE RENTAL,SERVICE,Service,3,,service,,,
+210,PRE-AUTHORIZATION,RULE,Rule,2,,,,,
+211,NT$3000 DEPOSIT,FEE,Fee,1,,,,,
+212,FOREIGN NATIONALS,USER_GROUP,UserGroup,1,,,,,
+213,TPE CITY FAQ,FACILITY,Facility,1,,place,,,
+214,"""FULL-STATION EXTRA-TIME""",SERVICE,Service,1,,service,,,
+215,CUSTOMER SERVICE,SERVICE,Service,1,,service,,,
+216,QR CODE,PAYMENT_METHOD,PaymentMethod,3,,,,,
+217,RENTING VIA IC CARD,SERVICE,Service,3,,service,,,
+218,RETURNING VIA IC CARD,SERVICE,Service,2,,service,,,
+219,RENTING VIA QR CODE,SERVICE,Service,2,,service,,,
+220,WHEEL ALIGNMENT GROOVE,ROAD,Road,1,,place,,,
+221,BIKE DOCK,FACILITY,Facility,3,,place,,,
+222,TAICHUNG,DISTRICT,District,1,,district,,,
+223,"""RENT VIA QR CODE""",SERVICE,Service,1,,service,,,
+224,"""SCAN QR CODE""",SERVICE,Service,1,,service,,,
+225,"""PULL THE BIKE BACKWARDS""",SERVICE,Service,1,,service,,,
+226,"""RETURN INSTRUCTIONS""",SERVICE,Service,1,,service,,,
+227,"""WHEEL ALIGNMENT GROOVE""",ROAD,Road,0,,place,,,
+228,"""LOCK SLOT""",GATE,Gate,0,,place,,,
+229,"""THANK YOU SCREEN""",SERVICE,Service,0,,service,,,
+230,"""SINGLE RENTAL""",USER_GROUP,UserGroup,0,,,,,
+231,"""FOREIGN VISITORS""",USER_GROUP,UserGroup,0,,,,,
+232,NATIONAL ID NUMBER,PAYMENT_METHOD,PaymentMethod,0,,,,,
+233,ARC NUMBER,PAYMENT_METHOD,PaymentMethod,0,,,,,
+234,PASSPORT NUMBER,PAYMENT_METHOD,PaymentMethod,0,,,,,
+235,E-PAYMENT,PAYMENT_METHOD,PaymentMethod,1,,,,,
+236,EASYCARD,PAYMENT_METHOD,PaymentMethod,1,,,,,
+237,IPASS,PAYMENT_METHOD,PaymentMethod,1,,,,,
+238,ONE BICYCLE PER ACCOUNT,RULE,Rule,1,,,,,
+239,FIVE IC CARDS PER ACCOUNT,LIMIT,Rule,1,,,,,
+240,TPASS,USER_GROUP,UserGroup,3,,,,,
+241,TAIPEI CITY SENIOR CARD,USER_GROUP,UserGroup,1,,,,,
+242,TAIPEI CITY CHARITY CARD,USER_GROUP,UserGroup,1,,,,,
+243,NT$10 SUBSIDY,FEE,Fee,1,,,,,
+244,TAIPEI CITY RATES,SERVICE,Service,1,,service,,,
+245,TAIPEI CITY FAQ,SERVICE,Service,1,,service,,,
+246,INSURANCE PAGE,SERVICE,Service,1,,service,,,
+247,YOUBIKE_2_0,SERVICE,Service,4,YouBike_Taipei,service,service,"exact name, alias, code or Chinese name",1.0
+248,TAIPEI_CITY_SENIOR_CARD,SERVICE,Service,2,,service,,,
+249,TAIPEI_CITY_CHARITY_CARD,SERVICE,Service,2,,service,,,
+250,NT_10_SUBSIDY,FEES,Fee,0,,,,,
+251,PUBLIC_BICYCLE_INJURY_INSURANCE,SERVICE,Service,1,,service,,,
+252,IC_CARD,PAYMENT_METHOD,PaymentMethod,3,,,,,
+253,ACCOUNT,USER_GROUP,UserGroup,2,,,,,
+254,MEMBERSHIP_RULE,RULE,Rule,2,,,,,
+255,YOUBIKE_2_0E,SERVICE,Service,4,,service,,,
+256,MEMBER_SUBSIDY,FEE,Fee,2,,,,,
+257,CREDIT_CARD_DEPOSIT,FEE,Fee,0,,,,,
+258,ROADSIDE_ASSISTANCE_FEE,FEE,Fee,0,,,,,
+259,DISPATCH_FEE,FEE,Fee,0,,,,,
+260,DEPOSIT,FEE,Fee,0,,,,,
+261,ROADSIDE ASSISTANCE,SERVICE,Service,0,,service,,,
+262,DISPATCH FEE,FEE,Fee,0,,,,,
+263,CROSS-AREA DISPATCH FEE,FEE,Fee,0,,,,,
+264,SERVICE AREA,DISTRICT,District,0,,district,,,
+265,YOUBIKE RIDING RULES,RULE,Rule,0,,,,,
+266,ROAD,ROAD,Road,1,,place,,,
+267,ROAD TRAFFIC MANAGEMENT PENALTY ACT,RULE,Rule,0,,,,,
+268,ROAD TRAFFIC SAFETY REGULATIONS,RULE,Rule,0,,,,,
+269,YOUBIKE SERVICE,SERVICE,Service,0,YouBike_Taipei,service,service,"exact name, alias, code or Chinese name",1.0
+270,MINIMUM HEIGHT REQUIREMENT,RULE,Rule,0,,,,,
+271,LEGAL REPRESENTATIVE AGREEMENT,RULE,Rule,0,,,,,
+272,YOUBIKE RENTAL SAFETY GUIDELINES,SERVICE,Service,0,,service,,,
+273,OVERLOADING,RULE,Rule,0,,,,,
+274,MODIFYING BIKE,RULE,Rule,0,,,,,
+275,RIDER PHYSICAL OR MENTAL CONDITION,RULE,Rule,0,,,,,
+276,BREAKING BRAKE RULE,RULE,Rule,0,,,,,
+277,POOR VISIBILITY OR SLIPPERY ROADS,RULE,Rule,0,,,,,
+278,RACING OR RIDING ABREAST,RULE,Rule,0,,,,,
+279,OVERTAKING RULE,RULE,Rule,0,,,,,
+280,ROAD TRAFFIC SIGN AND MARKINGS,RULE,Rule,0,,,,,
+281,SLOW VEHICLES RULE,RULE,Rule,0,,,,,
+282,RULE,RULE,Rule,3,,,,,
+283,FEES,FEE,Fee,2,,,,,
+284,PAYMENT_METHOD,PAYMENT_METHOD,PaymentMethod,1,,,,,
+285,SERVICE,SERVICE,Service,0,,service,,,
+286,USER_GROUP,USER_GROUP,UserGroup,1,,,,,
+287,BACK GATE (HAOYANG SIDE),GATE,Gate,4,gate_back,place,place,"exact name, alias, code or Chinese name",1.0
+288,BACK GATE (DORMITORY SIDE),GATE,Gate,2,gate_back_dorm,place,place,"exact name, alias, code or Chinese name",1.0
+289,UNDERGROUND PARKING ENTRANCE,PARKING,ParkingFacility,6,parking_entrance,place,place,"exact name, alias, code or Chinese name",1.0
+290,E2,BUILDING,Building,4,e2,place,place,"exact name, alias, code or Chinese name",1.0
+291,T3,BUILDING,Building,0,t3,place,place,"exact name, alias, code or Chinese name",1.0
+292,SECOND STUDENT DORMITORY,BUILDING,Building,1,dorm2,place,place,"exact name, alias, code or Chinese name",1.0
+293,FIRST STUDENT DORMITORY,BUILDING,Building,1,dorm1,place,place,"exact name, alias, code or Chinese name",1.0
+294,SCHOOL CAMPUS,DISTRICT,District,0,,district,,,
+295,SCHOLAR SERVICES,SERVICE,Service,1,,service,,,
+296,SHUTTLE BUS SERVICE,SERVICE,Service,1,,service,,,
+297,PARKING LOT,PARKING,ParkingFacility,0,,place,,,
+298,SCOOTER PARKING (KEELUNG ROAD FRONT),PARKING,ParkingFacility,1,scooter_front,place,place,"exact name, alias, code or Chinese name",1.0
+299,GO STATION,FACILITY,Facility,2,go_station,place,place,"exact name, alias, code or Chinese name",1.0
+300,SHUTTLE BUS STOP TO HUAXIA CAMPUSES,BUS_STOP,BusStop,2,shuttle_huaxia,place,place,fuzzy name,0.97
+301,SECURITY POST (MAIN GATE),SECURITY_POST,SecurityPost,1,security_main,place,place,"exact name, alias, code or Chinese name",1.0
+302,SHUTTLE BUS STOP TO NTU AND NTNU,BUS_STOP,BusStop,2,shuttle_3u,place,place,"exact name, alias, code or Chinese name",1.0
+303,CAR PARKING (LANE 41 SIDE),PARKING,ParkingFacility,1,car_parking_ln41,place,place,"exact name, alias, code or Chinese name",1.0
+304,UNDERGROUND PARKING,FACILITY,Facility,1,parking_entrance,place,place,"exact name, alias, code or Chinese name",1.0
+305,LANE 41 SIDE,ROAD,Road,2,,place,,,
+306,RECYCLING FIELD,SERVICE,Service,1,,service,,,
+307,SECURITY POST (LANE 155 PARKING LOT),SECURITY_POST,SecurityPost,1,security_ln155,place,place,"exact name, alias, code or Chinese name",1.0
+308,SECURITY POST (LANE 41 SIDE),SECURITY_POST,SecurityPost,1,security_ln41,place,place,"exact name, alias, code or Chinese name",1.0
+309,HUAXIA CAMPUS,DISTRICT,District,1,,district,,,
+310,HUAXIA SHUTTLE BUS STOP,BUS_STOP,BusStop,1,,place,,,
+311,CEREMONIAL STAND,FACILITY,Facility,1,ceremonial_stand,place,place,"exact name, alias, code or Chinese name",1.0
+312,BASKETBALL COURT,FACILITY,Facility,4,basketball,place,place,"exact name, alias, code or Chinese name",1.0
+313,NTUST(MAIN GATE) STATION,YOUBIKE_STATION,YouBikeStation,7,station_500101024,station,station,"exact name, alias, code or Chinese name",1.0
+314,DAAN DISTRICT,DISTRICT,District,3,Daan_District,district,district,"exact name, alias, code or Chinese name",1.0
+315,NTUST(SIDE GATE) STATION,YOUBIKE_STATION,YouBikeStation,8,station_500101025,station,station,"exact name, alias, code or Chinese name",1.0
+316,KEELUNG ROAD FOURTH SEGMENT,ROAD,Road,1,,place,,,
+317,TAIWAN POWER COMPANY TAIPEI BRANCH,LANDMARK,Landmark,1,taipower,place,place,"exact name, alias, code or Chinese name",1.0
+318,GONGGUAN PARK STATION,YOUBIKE_STATION,YouBikeStation,0,station_500101026,station,station,"exact name, alias, code or Chinese name",1.0
+319,ROSFORD RD SEC 4 LN 113,ROAD,Road,0,,place,,,
+320,KEELUNG RD SEC 4 LN 41,ROAD,Road,0,,place,,,
+321,NTUST(BACK GATE) STATION,YOUBIKE_STATION,YouBikeStation,7,station_500101027,station,station,"exact name, alias, code or Chinese name",1.0
+322,KEELUNG RD,ROAD,Road,1,,place,,,
+323,NTU CANCER CENTER STATION,YOUBIKE_STATION,YouBikeStation,0,station_500101028,station,station,"exact name, alias, code or Chinese name",1.0
+324,NTU CAMPUS,DISTRICT,District,1,NTU_Dist,district,district,"exact name, alias, code or Chinese name",1.0
+325,NTU ENVIRONMENT RESEARCH BUILDING STATION,YOUBIKE_STATION,YouBikeStation,6,station_500101029,station,station,"exact name, alias, code or Chinese name",1.0
+326,DAAN DIST.,DISTRICT,District,1,Daan_District,district,district,"exact name, alias, code or Chinese name",1.0
+327,"FANGLAN RD & LN. 155, SEC. 3, KEELUNG RD. INTERSECTION",ROAD,Road,0,,place,,,
+328,NTU ENVIRONMENT RESEARCH BUILDING,BUILDING,Building,1,,place,,,
+329,NTU YONGLIN BIOMEDICAL ENGINEERING HALL STATION,YOUBIKE_STATION,YouBikeStation,0,station_500101030,station,station,"exact name, alias, code or Chinese name",1.0
+330,FANGLAN RD NORTHWEST,ROAD,Road,0,,place,,,
+331,NTU 1ST MEN'S DORM STATION,YOUBIKE_STATION,YouBikeStation,0,station_500101032,station,station,"exact name, alias, code or Chinese name",1.0
+332,NTU 6TH MEN'S DORM STATION,YOUBIKE_STATION,YouBikeStation,0,station_500101033,station,station,"exact name, alias, code or Chinese name",1.0
+333,NTU VETERINARY HOSPITAL STATION,YOUBIKE_STATION,YouBikeStation,7,station_500101034,station,station,"exact name, alias, code or Chinese name",1.0
+334,KEELUNG RD INTERSECTION,ROAD,Road,1,,place,,,
+335,KEELUNG RD. & CHANGXING ST. INTERSECTION STATION,YOUBIKE_STATION,YouBikeStation,6,station_500101193,station,station,"exact name, alias, code or Chinese name",1.0
+336,KEELUNG RD. & CHANGXING ST. INTERSECTION (SOUTHEAST),LANDMARK,Landmark,1,,place,,,
+337,"ALY. 19, LN. 113, SEC. 4, ROOSEVELT RD. STATION",YOUBIKE_STATION,YouBikeStation,1,station_500101219,station,station,"exact name, alias, code or Chinese name",1.0
+338,"ROOSEVELT RD. LN. 119, SEC. 4, NO. 84",ROAD,Road,0,,place,,,
+339,NTU COURTIERY HOUSE(SE) STATION,YOUBIKE_STATION,YouBikeStation,6,,station,,,
+340,NTU DIST,DISTRICT,District,3,NTU_Dist,district,district,"exact name, alias, code or Chinese name",1.0
+341,NTU THE APEX BUILDING(SE),BUILDING,Building,1,,place,,,
+342,NTU PARKING LOT (MOTORCYCLE) STATION,YOUBIKE_STATION,YouBikeStation,6,station_500119051,station,station,"exact name, alias, code or Chinese name",1.0
+343,KEELUNG RD INTERSECTION (NORTH),ROAD,Road,1,,place,,,
+344,NTU GONGGUAN CAR PARK (NORTHWEST) STATION,YOUBIKE_STATION,YouBikeStation,4,station_500119062,station,station,"exact name, alias, code or Chinese name",1.0
+345,NTU TEACHING AND RESEARCH BUILDING (NORTH) STATION,YOUBIKE_STATION,YouBikeStation,7,station_500119081,station,station,"exact name, alias, code or Chinese name",1.0
+346,NTU THE ODEUM SQUARE (SOUTHEAST),LANDMARK,Landmark,1,,place,,,
+347,NTU BLDG.1 COLLEGE OF MANAGEMENT STATION,YOUBIKE_STATION,YouBikeStation,4,station_500119092,station,station,"exact name, alias, code or Chinese name",1.0

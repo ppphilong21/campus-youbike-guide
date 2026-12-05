@@ -1,0 +1,724 @@
+{
+ "question": "Which station near the library should I use at 8 am, and how do I recognise it?",
+ "mode": "hybrid2",
+ "place": "Library",
+ "place_coords": [
+  25.013844,
+  121.541278
+ ],
+ "stations": [
+  {
+   "sno": "500101024",
+   "name": "NTUST(Main Gate)",
+   "name_zh": "臺灣科技大學正門",
+   "distance_m": 75,
+   "bikes": 8,
+   "free_docks": 41,
+   "active": true,
+   "updated": "2026-12-05 15:40:03",
+   "tour_url": "https://livetour.istaging.com/86265848-08c9-4adf-a1e2-3fb985c62184?index=3",
+   "lat": 25.01451,
+   "lng": 121.54142,
+   "tour_from": {
+    "id": "A03",
+    "name": "Library"
+   },
+   "tour_path": [
+    "A03",
+    "A01",
+    "A02"
+   ]
+  },
+  {
+   "sno": "500101025",
+   "name": "NTUST(Side Gate)",
+   "name_zh": "臺灣科技大學側門",
+   "distance_m": 185,
+   "bikes": 7,
+   "free_docks": 90,
+   "active": true,
+   "updated": "2026-12-05 15:40:03",
+   "tour_url": "",
+   "lat": 25.01295,
+   "lng": 121.53973
+  },
+  {
+   "sno": "500119081",
+   "name": "NTU Teaching and Research Building(North)",
+   "name_zh": "臺大教研館北側",
+   "distance_m": 227,
+   "bikes": 10,
+   "free_docks": 16,
+   "active": true,
+   "updated": "2026-12-05 15:40:03",
+   "tour_url": "",
+   "lat": 25.01337,
+   "lng": 121.53909
+  },
+  {
+   "sno": "500101027",
+   "name": "NTUST(Back Gate)",
+   "name_zh": "臺灣科技大學後門",
+   "distance_m": 228,
+   "bikes": 3,
+   "free_docks": 96,
+   "active": true,
+   "updated": "2026-12-05 15:40:03",
+   "tour_url": "https://livetour.istaging.com/86265848-08c9-4adf-a1e2-3fb985c62184?index=3",
+   "lat": 25.01182,
+   "lng": 121.54165,
+   "tour_from": {
+    "id": "A03",
+    "name": "Library"
+   },
+   "tour_path": [
+    "A03",
+    "A04",
+    "A05",
+    "A06",
+    "A07",
+    "A08"
+   ]
+  }
+ ],
+ "live_error": null,
+ "notes": [],
+ "answer": "**Station:** NTUST(Main Gate) station, about 75 m from the Library.  \n**Why:** It is the nearest YouBike station to the Library, located on Keelung Road in front of T1 and RB, directly adjacent to the Main Gate. The Library is situated between the Main Gate and the RB building on Lane 155, and the station is marked on the campus map near T1 and RB. The Main Gate is the closest campus gate to both the Library and this station, and it is clearly visible at the entrance. However, no weekday snapshots were taken between 08:00–09:00, so the bike availability at 8 am is not known from the data.  \n\n**Backup:** NTUST(Side Gate) station, about 185 m from the Library. It is located at the corner of Keelung Road and Lane 73, beside the International Building (IB), and is near the Taiwan Power Company Taipei Branch. While it is farther from the Library, it is still on Keelung Road and accessible via the same main road. However, it also has no snapshots from 08:00–09:00, and in our snapshots, it usually has fewer than 3 bikes during 17:00–18:00 and 21:00–22:00, so it is not ideal at 8 am.  \n\nNote: The bike patterns from the snapshots only cover 15:00–18:00 and 21:00–00:00, so data about the 8 am period is not available. Therefore, the station choice is based on proximity and visibility, not bike availability at that time. [Data: Facts (F1), (F2); Sources (185), (40), (20)]",
+ "sources": [
+  [
+   "facts",
+   "F1",
+   "The nearest campus gate to Library is the Main Gate, about 70 m."
+  ],
+  [
+   "facts",
+   "F2",
+   "NTUST(Main Gate) station is about 75 m from Library in a straight line (the nearest). Its nearest campus gate is the Main Gate, about 120 m, the same gate that is nearest to Library. On the campus map it is marked on Keelung Road in front of T1 and RB. No weekday snapshots of NTUST(Main Gate) station were taken between 08:00-09:00, so how many bikes it has then is not known."
+  ],
+  [
+   "facts",
+   "F3",
+   "NTUST(Side Gate) station is about 185 m from Library in a straight line (number 2 by distance). Its nearest campus gate is the Main Gate, about 120 m, the same gate that is nearest to Library. On the campus map it is marked at the corner of Keelung Road and Lane 73, beside IB. Landmark near it: Taiwan Power Company Taipei Branch (臺電臺北市區營業處), about 90 m. No weekday snapshots of NTUST(Side Gate) station were taken between 08:00-09:00, so how many bikes it has then is not known."
+  ],
+  [
+   "facts",
+   "F4",
+   "NTU Teaching and Research Building(North) station is about 227 m from Library in a straight line (number 3 by distance). Its nearest campus gate is the Main Gate, about 160 m, the same gate that is nearest to Library. On the campus map it is marked on Keelung Road in front of IB, near the Main Gate. Landmark near it: Taiwan Power Company Taipei Branch (臺電臺北市區營業處), about 140 m. No weekday snapshots of NTU Teaching and Research Building(North) station were taken between 08:00-09:00, so how many bikes it has then is not known."
+  ],
+  [
+   "facts",
+   "F5",
+   "NTUST(Back Gate) station is about 228 m from Library in a straight line (number 4 by distance). Its nearest campus gate is the Back Gate (Haoyang side), about 40 m. On the campus map it is marked outside the Back Gate on Alley 68. Landmark near it: Military Base (軍營), about 80 m. No weekday snapshots of NTUST(Back Gate) station were taken between 08:00-09:00, so how many bikes it has then is not known."
+  ],
+  [
+   "facts",
+   "F6",
+   "The bike patterns come from snapshots of the stations on 6 weekdays (17 Nov to 04 Dec 2026). Only these hours have enough snapshots (at least 3 on 2 days) to say anything: 15:00-18:00, 21:00-00:00. Nothing is known about the other hours."
+  ],
+  [
+   "relationships",
+   "LIBRARY -> YOUBIKE2.0_NTUST_MAIN_GATE",
+   "YOUBIKE2.0_NTUST_MAIN_GATE and the LIBRARY are closely situated, with the LIBRARY serving as a prominent landmark near the YouBike2.0_NTUST_MAIN_GATE station. This proximity indicates that the library is physically…"
+  ],
+  [
+   "relationships",
+   "LIBRARY -> RESEARCH BUILDING",
+   "The Research Building is located between T1 and the Library on Keelung Road"
+  ],
+  [
+   "relationships",
+   "RESEARCH BUILDING -> NTUST(MAIN GATE) STATION",
+   "The Research Building is approximately 50 meters from NTUST(Main Gate) station"
+  ],
+  [
+   "relationships",
+   "LIBRARY -> ADMINISTRATION BUILDING",
+   "The Library is located on the left of the entrance path to the Administration Building"
+  ],
+  [
+   "relationships",
+   "ADMINISTRATION BUILDING -> NTUST(SIDE GATE) STATION",
+   "Administration Building is located about 140 meters from NTUST(Side Gate) station"
+  ],
+  [
+   "relationships",
+   "YOUBIKE2.0_NTUST_MAIN_GATE -> YOUBIKE2.0_NTUST_SIDE_GATE",
+   "YouBike2.0_NTUST_MAIN_GATE and YouBike2.0_NTUST_SIDE_GATE are both located on Keelung Road and adjacent to IB"
+  ],
+  [
+   "relationships",
+   "ADMINISTRATION BUILDING -> NTU TEACHING AND RESEARCH BUILDING (NORTH) STATION",
+   "Administration Building is located about 200 meters from NTU Teaching and Research Building(North) station"
+  ],
+  [
+   "relationships",
+   "LIBRARY -> MAIN GATE",
+   "The Main Gate is located between the Library and the IB building on Keelung Road Section 4"
+  ],
+  [
+   "relationships",
+   "MAIN GATE -> YOUBIKE2.0_NTUST_MAIN_GATE",
+   "Main Gate is the location of the YouBike2.0_NTUST_MAIN_GATE station"
+  ],
+  [
+   "relationships",
+   "MAIN GATE -> NTUST(MAIN GATE) STATION",
+   "The Main Gate is the campus gate nearest to NTUST(Main Gate) station, about 120 meters away"
+  ],
+  [
+   "relationships",
+   "MAIN GATE -> NTUST(SIDE GATE) STATION",
+   "The Main Gate is located about 120 meters from NTUST(Side Gate) station"
+  ],
+  [
+   "relationships",
+   "MAIN GATE -> NTU TEACHING AND RESEARCH BUILDING (NORTH) STATION",
+   "The Main Gate is the campus gate nearest to NTU Teaching and Research Building(North) station, located about 160 meters away"
+  ],
+  [
+   "relationships",
+   "MAIN_GATE -> IB",
+   "IB is located near the Main Gate on Keelung Road Section 4"
+  ],
+  [
+   "relationships",
+   "IB -> YOUBIKE2.0_NTUST_SIDE_GATE",
+   "YouBike2.0_NTUST_SIDE_GATE is located beside IB on Keelung Road and Lane 73"
+  ],
+  [
+   "relationships",
+   "LIBRARY -> HUAXIA SHUTTLE BUS STOP",
+   "The shuttle bus stop for the Huaxia campus is located in front of the Library"
+  ],
+  [
+   "relationships",
+   "LIBRARY -> RB BUILDING",
+   "The Library is located between the Main Gate and the RB building on Lane 155"
+  ],
+  [
+   "relationships",
+   "LIBRARY -> AD BUILDING",
+   "The Library is located between the Main Gate and the AD building on Lane 155"
+  ],
+  [
+   "relationships",
+   "MAIN GATE -> FIRST ACADEMIC BUILDING",
+   "The First Academic Building is located near the Main Gate on the Lane 155 side of Keelung Road"
+  ],
+  [
+   "relationships",
+   "MAIN GATE -> LANE 155",
+   "The Main Gate is located on Lane 155 at Taiwan Tech campus"
+  ],
+  [
+   "relationships",
+   "MAIN GATE -> RESEARCH BUILDING",
+   "The Research Building is located on the Lane 155 side of the Main Gate"
+  ],
+  [
+   "relationships",
+   "MAIN_GATE -> AD",
+   "AD is a landmark located near the Main Gate on Keelung Road Section 4"
+  ],
+  [
+   "relationships",
+   "YOUBIKE2.0_NTUST_MAIN_GATE -> T1",
+   "YOUBIKE2.0_NTUST_MAIN_GATE and T1 are situated adjacent to each other along Keelung Road at the National Taiwan University of Science and Technology (NTUST) campus. The T1 building is positioned directly in front of the…"
+  ],
+  [
+   "relationships",
+   "YOUBIKE2.0_NTUST_MAIN_GATE -> RB",
+   "YOUBIKE2.0_NTUST_MAIN_GATE and RB are two distinct entities located in close proximity along Keelung Road at the National Taiwan University of Science and Technology (NTUST) campus. The relationship between the two is…"
+  ],
+  [
+   "relationships",
+   "NTUST(MAIN GATE) STATION -> KEELUNG ROAD",
+   "NTUST(Main Gate) station is situated on Keelung Road, specifically at No. 43, Sec. 4"
+  ],
+  [
+   "sources",
+   "library",
+   "Source: Official Taiwan Tech campus layout map (國立臺灣科技大學校園平面配置圖, Layout of Taiwan Tech), read by the project team on 2026-11-15.\n\nLibrary (圖書館)\nType: public facility, number 17 on the campus map.\nLocation: The Library is near the Main Gate, on the Lane 155 side of the entrance path, between RB and the AD building. The shuttle bus stop for the Huaxia campus is in front of it.\n"
+  ],
+  [
+   "sources",
+   "station_500101024",
+   "Source: YouBike 2.0 Taipei real-time API (data.gov.tw dataset 137993), station list retrieved 2026-11-18. Distances are straight-line distances computed by the project team from campus map coordinates.\n\nNTUST(Main Gate) station (臺灣科技大學正門) is a YouBike 2.0 station, station number 500101024.\nNTUST(Main Gate) station is in Daan Dist. (大安區), at No. 43， Sec. 4， Keelung Rd. (基隆路四段43號(臺灣科技大學正門旁小側門靠田徑場)).\nCampus places nearest to NTUST(Main Gate) station: Research Building (綜合研究大樓), about 50 m; First Academic Building (第一教學大樓), about 50 m; Auditorium (視聽館), about 70 m.\nThe campus gate nearest to NTUST(Main Gate) station is the Main Gate, about 120 m.\nOn the official campus map, NTUST(Main Gate) station is marked on Keelung Road in front of T1 and RB.\nTypical weekday pattern (from 34 snapshots on 4 weekdays, 2026-11-17 to 2026-11-20): NTUST(Main Gate) station usually has fewer than 3 bikes at 21:00-22:00.\n"
+  ],
+  [
+   "sources",
+   "station_500101025",
+   "Source: YouBike 2.0 Taipei real-time API (data.gov.tw dataset 137993), station list retrieved 2026-11-18. Distances are straight-line distances computed by the project team from campus map coordinates.\n\nNTUST(Side Gate) station (臺灣科技大學側門) is a YouBike 2.0 station, station number 500101025.\nNTUST(Side Gate) station is in Daan Dist. (大安區), at Ln. 73， Sec. 4， Keelung Rd. Intersection (基隆路四段73巷與基隆路口).\nCampus places nearest to NTUST(Side Gate) station: International Building (國際大樓), about 60 m; Engineering Building 2 (工程二館), about 110 m; Administration Building (行政大樓), about 140 m.\nThe campus gate nearest to NTUST(Side Gate) station is the Main Gate, about 120 m.\nA landmark outside campus near NTUST(Side Gate) station: Taiwan Power Company Taipei Branch (臺電臺北市區營業處), about 90 m.\nOn the official campus map, NTUST(Side Gate) station is marked at the corner of Keelung Road and Lane 73, beside IB.\nTypical weekday pattern (from 34 snapshots on 4 weekdays, 2026-11-17 to 2026-11-20): NTUST(Side Gate) station usually has fewer than 3 bikes at 17:00-18:00, 21:00-22:00.\n"
+  ],
+  [
+   "sources",
+   "station_500119081",
+   "Source: YouBike 2.0 Taipei real-time API (data.gov.tw dataset 137993), station list retrieved 2026-11-18. Distances are straight-line distances computed by the project team from campus map coordinates.\n\nNTU Teaching and Research Building(North) station (臺大教研館北側) is a YouBike 2.0 station, station number 500119081.\nNTU Teaching and Research Building(North) station is in NTU Dist (臺大公館校區), at NTU The Odeum Square(Southeast) (臺大雅頌廣場東南側).\nCampus places nearest to NTU Teaching and Research Building(North) station: International Building (國際大樓), about 120 m; Engineering Building 2 (工程二館), about 190 m; Administration Building (行政大樓), about 200 m.\nThe campus gate nearest to NTU Teaching and Research Building(North) station is the Main Gate, about 160 m.\nA landmark outside campus near NTU Teaching and Research Building(North) station: Taiwan Power Company Taipei Branch (臺電臺北市區營業處), about 140 m.\nOn the official campus map, NTU Teaching and Research Building(North) station is marked on Keelung Road in front of IB, near the Main Gate.\nTypical weekday pattern (from 34 snapshots on 4 weekdays, 2026-11-17 to 2026-11-20): NTU Teaching and Research Building(North) station usually has fewer than 3 bikes at 00:00-01:00, 17:00-18:00, 21:00-24:00; it usually has fewer than 3 free docks for returning a bike at 15:00-16:00.\n"
+  ],
+  [
+   "sources",
+   "campus_surroundings",
+   ".0 station: On Keelung Road in front of T1 and RB (Keelung Rd Sec 4), named YouBike2.0_臺灣科技大學正門 / YouBike2.0_NTUST(Main Gate) (station number 500101024). Nearby on the map: T1, RB, Athletic Field, Library.\n- YouBike 2.0 station: At the corner of Keelung Road and Lane 73, beside IB (Keelung Rd Sec 4 and Lane 73), named YouBike2.0_臺灣科技大學側門 / YouBike2.0_NTUST(Side Gate) (station number 500101025). Nearby on the map: IB, shuttle stop to NTU and NTNU.\n- YouBike 1.0 station: On Keelung Road in front of IB, near the Main Gate (Keelung Rd Sec 4). Nearby on the map: IB, Main Gate, AD.\n"
+  ],
+  [
+   "sources",
+   "campus_surroundings",
+   "- YouBike 2.0 station: Outside the Back Gate on Alley 68 (Alley 68, Lane 41, Keelung Rd Sec 4), named 臺灣科技大學後門 / NTUST(Back Gate) (station number 500101027). Nearby on the map: Haoyang Experimental Building, Back Gate, 2nd Student Dormitory, 3rd Faculty Dormitory.\n- YouBike 2.0 station: On Lane 41, opposite the EE and T2 buildings (Lane 41, Keelung Rd Sec 4), named YouBike2.0_公館公園 / YouBike2.0_Gongguan Park (station number 500101026). Nearby on the map: T2, EE, Minzu Junior High School.\n- YouBike 2.0 station: On Lane 155, opposite the Gymnasium and IA (Lane 155, Keelung Rd Sec 3), named YouBike2.0_臺大醫學院附設癌醫中心 / YouBike2.0_NTU Cancer Center (station number 500101028). Nearby on the map: Gymnasium, IA, NTU Cancer Center.\n- YouBike 2.0 station: On Lane 155, near the TR building (Lane 155, Keelung Rd Sec 3). Nearby on the map: TR, Athletic Field, NTU Veterinary Hospital.\n- YouBike 2.0 station: On Keelung Road in front of T1 and RB (Keelung Rd Sec 4), named YouBike2.0_臺灣科技大學正門 / YouBike2.0_NTUST(Main Gate) (station number 500101024). Nearby on the map: T1, RB, Athletic Field, Library.\n- YouBike 2.0 station: At the corner of Keelung Road and Lane 73, beside IB (Ke"
+  ]
+ ],
+ "seconds": 171.78658479999285,
+ "graph_context": {
+  "entities": [
+   "LIBRARY",
+   "MAIN GATE",
+   "MAIN_GATE",
+   "YOUBIKE2.0_NTUST_MAIN_GATE",
+   "NTUST(MAIN GATE) STATION",
+   "NTUST(SIDE GATE) STATION",
+   "YOUBIKE2.0_NTUST_SIDE_GATE",
+   "NTU TEACHING AND RESEARCH BUILDING (NORTH) STATION",
+   "RESEARCH BUILDING",
+   "ADMINISTRATION BUILDING",
+   "IB",
+   "HUAXIA SHUTTLE BUS STOP",
+   "RB BUILDING",
+   "AD BUILDING",
+   "FIRST ACADEMIC BUILDING",
+   "LANE 155",
+   "AD",
+   "T1",
+   "RB",
+   "KEELUNG ROAD"
+  ],
+  "relationships": [
+   [
+    "LIBRARY",
+    "YOUBIKE2.0_NTUST_MAIN_GATE"
+   ],
+   [
+    "LIBRARY",
+    "RESEARCH BUILDING"
+   ],
+   [
+    "RESEARCH BUILDING",
+    "NTUST(MAIN GATE) STATION"
+   ],
+   [
+    "LIBRARY",
+    "ADMINISTRATION BUILDING"
+   ],
+   [
+    "ADMINISTRATION BUILDING",
+    "NTUST(SIDE GATE) STATION"
+   ],
+   [
+    "YOUBIKE2.0_NTUST_MAIN_GATE",
+    "YOUBIKE2.0_NTUST_SIDE_GATE"
+   ],
+   [
+    "ADMINISTRATION BUILDING",
+    "NTU TEACHING AND RESEARCH BUILDING (NORTH) STATION"
+   ],
+   [
+    "LIBRARY",
+    "MAIN GATE"
+   ],
+   [
+    "MAIN GATE",
+    "YOUBIKE2.0_NTUST_MAIN_GATE"
+   ],
+   [
+    "MAIN GATE",
+    "NTUST(MAIN GATE) STATION"
+   ],
+   [
+    "MAIN GATE",
+    "NTUST(SIDE GATE) STATION"
+   ],
+   [
+    "MAIN GATE",
+    "NTU TEACHING AND RESEARCH BUILDING (NORTH) STATION"
+   ],
+   [
+    "MAIN_GATE",
+    "IB"
+   ],
+   [
+    "IB",
+    "YOUBIKE2.0_NTUST_SIDE_GATE"
+   ],
+   [
+    "LIBRARY",
+    "HUAXIA SHUTTLE BUS STOP"
+   ],
+   [
+    "LIBRARY",
+    "RB BUILDING"
+   ],
+   [
+    "LIBRARY",
+    "AD BUILDING"
+   ],
+   [
+    "MAIN GATE",
+    "FIRST ACADEMIC BUILDING"
+   ],
+   [
+    "MAIN GATE",
+    "LANE 155"
+   ],
+   [
+    "MAIN GATE",
+    "RESEARCH BUILDING"
+   ],
+   [
+    "MAIN_GATE",
+    "AD"
+   ],
+   [
+    "YOUBIKE2.0_NTUST_MAIN_GATE",
+    "T1"
+   ],
+   [
+    "YOUBIKE2.0_NTUST_MAIN_GATE",
+    "RB"
+   ],
+   [
+    "NTUST(MAIN GATE) STATION",
+    "KEELUNG ROAD"
+   ]
+  ],
+  "reports": [],
+  "sources": 6
+ },
+ "context": {
+  "sources": [
+   {
+    "id": "40",
+    "text": "Source: Official Taiwan Tech campus layout map (國立臺灣科技大學校園平面配置圖, Layout of Taiwan Tech), read by the project team on 2026-11-15.\n\nLibrary (圖書館)\nType: public facility, number 17 on the campus map.\nLocation: The Library is near the Main Gate, on the Lane 155 side of the entrance path, between RB and the AD building. The shuttle bus stop for the Huaxia campus is in front of it.\n",
+    "doc": "library"
+   },
+   {
+    "id": "42",
+    "text": "Source: YouBike 2.0 Taipei real-time API (data.gov.tw dataset 137993), station list retrieved 2026-11-18. Distances are straight-line distances computed by the project team from campus map coordinates.\n\nNTUST(Main Gate) station (臺灣科技大學正門) is a YouBike 2.0 station, station number 500101024.\nNTUST(Main Gate) station is in Daan Dist. (大安區), at No. 43， Sec. 4， Keelung Rd. (基隆路四段43號(臺灣科技大學正門旁小側門靠田徑場)).\nCampus places nearest to NTUST(Main Gate) station: Research Building (綜合研究大樓), about 50 m; First Academic Building (第一教學大樓), about 50 m; Auditorium (視聽館), about 70 m.\nThe campus gate nearest to NTUST(Main Gate) station is the Main Gate, about 120 m.\nOn the official campus map, NTUST(Main Gate) station is marked on Keelung Road in front of T1 and RB.\nTypical weekday pattern (from 34 snapshots on 4 weekdays, 2026-11-17 to 2026-11-20): NTUST(Main Gate) station usually has fewer than 3 bikes at 21:00-22:00.\n",
+    "doc": "station_500101024"
+   },
+   {
+    "id": "43",
+    "text": "Source: YouBike 2.0 Taipei real-time API (data.gov.tw dataset 137993), station list retrieved 2026-11-18. Distances are straight-line distances computed by the project team from campus map coordinates.\n\nNTUST(Side Gate) station (臺灣科技大學側門) is a YouBike 2.0 station, station number 500101025.\nNTUST(Side Gate) station is in Daan Dist. (大安區), at Ln. 73， Sec. 4， Keelung Rd. Intersection (基隆路四段73巷與基隆路口).\nCampus places nearest to NTUST(Side Gate) station: International Building (國際大樓), about 60 m; Engineering Building 2 (工程二館), about 110 m; Administration Building (行政大樓), about 140 m.\nThe campus gate nearest to NTUST(Side Gate) station is the Main Gate, about 120 m.\nA landmark outside campus near NTUST(Side Gate) station: Taiwan Power Company Taipei Branch (臺電臺北市區營業處), about 90 m.\nOn the official campus map, NTUST(Side Gate) station is marked at the corner of Keelung Road and Lane 73, beside IB.\nTypical weekday pattern (from 34 snapshots on 4 weekdays, 2026-11-17 to 2026-11-20): NTUST(Side Gate) station usually has fewer than 3 bikes at 17:00-18:00, 21:00-22:00.\n",
+    "doc": "station_500101025"
+   },
+   {
+    "id": "58",
+    "text": "Source: YouBike 2.0 Taipei real-time API (data.gov.tw dataset 137993), station list retrieved 2026-11-18. Distances are straight-line distances computed by the project team from campus map coordinates.\n\nNTU Teaching and Research Building(North) station (臺大教研館北側) is a YouBike 2.0 station, station number 500119081.\nNTU Teaching and Research Building(North) station is in NTU Dist (臺大公館校區), at NTU The Odeum Square(Southeast) (臺大雅頌廣場東南側).\nCampus places nearest to NTU Teaching and Research Building(North) station: International Building (國際大樓), about 120 m; Engineering Building 2 (工程二館), about 190 m; Administration Building (行政大樓), about 200 m.\nThe campus gate nearest to NTU Teaching and Research Building(North) station is the Main Gate, about 160 m.\nA landmark outside campus near NTU Teaching and Research Building(North) station: Taiwan Power Company Taipei Branch (臺電臺北市區營業處), about 140 m.\nOn the official campus map, NTU Teaching and Research Building(North) station is marked on Keelung Road in front of IB, near the Main Gate.\nTypical weekday pattern (from 34 snapshots on 4 weekdays, 2026-11-17 to 2026-11-20): NTU Teaching and Research Building(North) station usually has fewer than 3 bikes at 00:00-01:00, 17:00-18:00, 21:00-24:00; it usually has fewer than 3 free docks for returning a bike at 15:00-16:00.\n",
+    "doc": "station_500119081"
+   },
+   {
+    "id": "20",
+    "text": ".0 station: On Keelung Road in front of T1 and RB (Keelung Rd Sec 4), named YouBike2.0_臺灣科技大學正門 / YouBike2.0_NTUST(Main Gate) (station number 500101024). Nearby on the map: T1, RB, Athletic Field, Library.\n- YouBike 2.0 station: At the corner of Keelung Road and Lane 73, beside IB (Keelung Rd Sec 4 and Lane 73), named YouBike2.0_臺灣科技大學側門 / YouBike2.0_NTUST(Side Gate) (station number 500101025). Nearby on the map: IB, shuttle stop to NTU and NTNU.\n- YouBike 1.0 station: On Keelung Road in front of IB, near the Main Gate (Keelung Rd Sec 4). Nearby on the map: IB, Main Gate, AD.\n",
+    "doc": "campus_surroundings"
+   },
+   {
+    "id": "19",
+    "text": "- YouBike 2.0 station: Outside the Back Gate on Alley 68 (Alley 68, Lane 41, Keelung Rd Sec 4), named 臺灣科技大學後門 / NTUST(Back Gate) (station number 500101027). Nearby on the map: Haoyang Experimental Building, Back Gate, 2nd Student Dormitory, 3rd Faculty Dormitory.\n- YouBike 2.0 station: On Lane 41, opposite the EE and T2 buildings (Lane 41, Keelung Rd Sec 4), named YouBike2.0_公館公園 / YouBike2.0_Gongguan Park (station number 500101026). Nearby on the map: T2, EE, Minzu Junior High School.\n- YouBike 2.0 station: On Lane 155, opposite the Gymnasium and IA (Lane 155, Keelung Rd Sec 3), named YouBike2.0_臺大醫學院附設癌醫中心 / YouBike2.0_NTU Cancer Center (station number 500101028). Nearby on the map: Gymnasium, IA, NTU Cancer Center.\n- YouBike 2.0 station: On Lane 155, near the TR building (Lane 155, Keelung Rd Sec 3). Nearby on the map: TR, Athletic Field, NTU Veterinary Hospital.\n- YouBike 2.0 station: On Keelung Road in front of T1 and RB (Keelung Rd Sec 4), named YouBike2.0_臺灣科技大學正門 / YouBike2.0_NTUST(Main Gate) (station number 500101024). Nearby on the map: T1, RB, Athletic Field, Library.\n- YouBike 2.0 station: At the corner of Keelung Road and Lane 73, beside IB (Ke",
+    "doc": "campus_surroundings"
+   }
+  ],
+  "relationships": [
+   {
+    "id": "185",
+    "source": "LIBRARY",
+    "target": "YOUBIKE2.0_NTUST_MAIN_GATE",
+    "description": "YOUBIKE2.0_NTUST_MAIN_GATE and the LIBRARY are closely situated, with the LIBRARY serving as a prominent landmark near the YouBike2.0_NTUST_MAIN_GATE station. This proximity indicates that the library is physically…"
+   },
+   {
+    "id": "100",
+    "source": "LIBRARY",
+    "target": "RESEARCH BUILDING",
+    "description": "The Research Building is located between T1 and the Library on Keelung Road"
+   },
+   {
+    "id": "376",
+    "source": "RESEARCH BUILDING",
+    "target": "NTUST(MAIN GATE) STATION",
+    "description": "The Research Building is approximately 50 meters from NTUST(Main Gate) station"
+   },
+   {
+    "id": "1",
+    "source": "LIBRARY",
+    "target": "ADMINISTRATION BUILDING",
+    "description": "The Library is located on the left of the entrance path to the Administration Building"
+   },
+   {
+    "id": "386",
+    "source": "ADMINISTRATION BUILDING",
+    "target": "NTUST(SIDE GATE) STATION",
+    "description": "Administration Building is located about 140 meters from NTUST(Side Gate) station"
+   },
+   {
+    "id": "201",
+    "source": "YOUBIKE2.0_NTUST_MAIN_GATE",
+    "target": "YOUBIKE2.0_NTUST_SIDE_GATE",
+    "description": "YouBike2.0_NTUST_MAIN_GATE and YouBike2.0_NTUST_SIDE_GATE are both located on Keelung Road and adjacent to IB"
+   },
+   {
+    "id": "446",
+    "source": "ADMINISTRATION BUILDING",
+    "target": "NTU TEACHING AND RESEARCH BUILDING (NORTH) STATION",
+    "description": "Administration Building is located about 200 meters from NTU Teaching and Research Building(North) station"
+   },
+   {
+    "id": "310",
+    "source": "LIBRARY",
+    "target": "MAIN GATE",
+    "description": "The Main Gate is located between the Library and the IB building on Keelung Road Section 4"
+   },
+   {
+    "id": "187",
+    "source": "MAIN GATE",
+    "target": "YOUBIKE2.0_NTUST_MAIN_GATE",
+    "description": "Main Gate is the location of the YouBike2.0_NTUST_MAIN_GATE station"
+   },
+   {
+    "id": "379",
+    "source": "MAIN GATE",
+    "target": "NTUST(MAIN GATE) STATION",
+    "description": "The Main Gate is the campus gate nearest to NTUST(Main Gate) station, about 120 meters away"
+   },
+   {
+    "id": "387",
+    "source": "MAIN GATE",
+    "target": "NTUST(SIDE GATE) STATION",
+    "description": "The Main Gate is located about 120 meters from NTUST(Side Gate) station"
+   },
+   {
+    "id": "447",
+    "source": "MAIN GATE",
+    "target": "NTU TEACHING AND RESEARCH BUILDING (NORTH) STATION",
+    "description": "The Main Gate is the campus gate nearest to NTU Teaching and Research Building(North) station, located about 160 meters away"
+   },
+   {
+    "id": "198",
+    "source": "MAIN_GATE",
+    "target": "IB",
+    "description": "IB is located near the Main Gate on Keelung Road Section 4"
+   },
+   {
+    "id": "196",
+    "source": "IB",
+    "target": "YOUBIKE2.0_NTUST_SIDE_GATE",
+    "description": "YouBike2.0_NTUST_SIDE_GATE is located beside IB on Keelung Road and Lane 73"
+   },
+   {
+    "id": "357",
+    "source": "LIBRARY",
+    "target": "HUAXIA SHUTTLE BUS STOP",
+    "description": "The shuttle bus stop for the Huaxia campus is located in front of the Library"
+   },
+   {
+    "id": "354",
+    "source": "LIBRARY",
+    "target": "RB BUILDING",
+    "description": "The Library is located between the Main Gate and the RB building on Lane 155"
+   },
+   {
+    "id": "355",
+    "source": "LIBRARY",
+    "target": "AD BUILDING",
+    "description": "The Library is located between the Main Gate and the AD building on Lane 155"
+   },
+   {
+    "id": "66",
+    "source": "MAIN GATE",
+    "target": "FIRST ACADEMIC BUILDING",
+    "description": "The First Academic Building is located near the Main Gate on the Lane 155 side of Keelung Road"
+   },
+   {
+    "id": "356",
+    "source": "MAIN GATE",
+    "target": "LANE 155",
+    "description": "The Main Gate is located on Lane 155 at Taiwan Tech campus"
+   },
+   {
+    "id": "98",
+    "source": "MAIN GATE",
+    "target": "RESEARCH BUILDING",
+    "description": "The Research Building is located on the Lane 155 side of the Main Gate"
+   },
+   {
+    "id": "199",
+    "source": "MAIN_GATE",
+    "target": "AD",
+    "description": "AD is a landmark located near the Main Gate on Keelung Road Section 4"
+   },
+   {
+    "id": "182",
+    "source": "YOUBIKE2.0_NTUST_MAIN_GATE",
+    "target": "T1",
+    "description": "YOUBIKE2.0_NTUST_MAIN_GATE and T1 are situated adjacent to each other along Keelung Road at the National Taiwan University of Science and Technology (NTUST) campus. The T1 building is positioned directly in front of the…"
+   },
+   {
+    "id": "183",
+    "source": "YOUBIKE2.0_NTUST_MAIN_GATE",
+    "target": "RB",
+    "description": "YOUBIKE2.0_NTUST_MAIN_GATE and RB are two distinct entities located in close proximity along Keelung Road at the National Taiwan University of Science and Technology (NTUST) campus. The relationship between the two is…"
+   },
+   {
+    "id": "375",
+    "source": "NTUST(MAIN GATE) STATION",
+    "target": "KEELUNG ROAD",
+    "description": "NTUST(Main Gate) station is situated on Keelung Road, specifically at No. 43, Sec. 4"
+   }
+  ],
+  "entities": [
+   {
+    "entity": "LIBRARY"
+   },
+   {
+    "entity": "MAIN GATE"
+   },
+   {
+    "entity": "MAIN_GATE"
+   },
+   {
+    "entity": "YOUBIKE2.0_NTUST_MAIN_GATE"
+   },
+   {
+    "entity": "NTUST(MAIN GATE) STATION"
+   },
+   {
+    "entity": "NTUST(SIDE GATE) STATION"
+   },
+   {
+    "entity": "YOUBIKE2.0_NTUST_SIDE_GATE"
+   },
+   {
+    "entity": "NTU TEACHING AND RESEARCH BUILDING (NORTH) STATION"
+   },
+   {
+    "entity": "RESEARCH BUILDING"
+   },
+   {
+    "entity": "ADMINISTRATION BUILDING"
+   },
+   {
+    "entity": "IB"
+   },
+   {
+    "entity": "HUAXIA SHUTTLE BUS STOP"
+   },
+   {
+    "entity": "RB BUILDING"
+   },
+   {
+    "entity": "AD BUILDING"
+   },
+   {
+    "entity": "FIRST ACADEMIC BUILDING"
+   },
+   {
+    "entity": "LANE 155"
+   },
+   {
+    "entity": "AD"
+   },
+   {
+    "entity": "T1"
+   },
+   {
+    "entity": "RB"
+   },
+   {
+    "entity": "KEELUNG ROAD"
+   }
+  ],
+  "facts": [
+   "The nearest campus gate to Library is the Main Gate, about 70 m.",
+   "NTUST(Main Gate) station is about 75 m from Library in a straight line (the nearest). Its nearest campus gate is the Main Gate, about 120 m, the same gate that is nearest to Library. On the campus map it is marked on Keelung Road in front of T1 and RB. No weekday snapshots of NTUST(Main Gate) station were taken between 08:00-09:00, so how many bikes it has then is not known.",
+   "NTUST(Side Gate) station is about 185 m from Library in a straight line (number 2 by distance). Its nearest campus gate is the Main Gate, about 120 m, the same gate that is nearest to Library. On the campus map it is marked at the corner of Keelung Road and Lane 73, beside IB. Landmark near it: Taiwan Power Company Taipei Branch (臺電臺北市區營業處), about 90 m. No weekday snapshots of NTUST(Side Gate) station were taken between 08:00-09:00, so how many bikes it has then is not known.",
+   "NTU Teaching and Research Building(North) station is about 227 m from Library in a straight line (number 3 by distance). Its nearest campus gate is the Main Gate, about 160 m, the same gate that is nearest to Library. On the campus map it is marked on Keelung Road in front of IB, near the Main Gate. Landmark near it: Taiwan Power Company Taipei Branch (臺電臺北市區營業處), about 140 m. No weekday snapshots of NTU Teaching and Research Building(North) station were taken between 08:00-09:00, so how many bikes it has then is not known.",
+   "NTUST(Back Gate) station is about 228 m from Library in a straight line (number 4 by distance). Its nearest campus gate is the Back Gate (Haoyang side), about 40 m. On the campus map it is marked outside the Back Gate on Alley 68. Landmark near it: Military Base (軍營), about 80 m. No weekday snapshots of NTUST(Back Gate) station were taken between 08:00-09:00, so how many bikes it has then is not known.",
+   "The bike patterns come from snapshots of the stations on 6 weekdays (17 Nov to 04 Dec 2026). Only these hours have enough snapshots (at least 3 on 2 days) to say anything: 15:00-18:00, 21:00-00:00. Nothing is known about the other hours."
+  ]
+ },
+ "route": {
+  "places": [
+   "Library"
+  ],
+  "hour": 8.0,
+  "returning": false,
+  "campus_edges": [
+   [
+    "Library",
+    "Main Gate",
+    "nearest gate, about 70 m"
+   ],
+   [
+    "NTUST(Main Gate) station",
+    "Main Gate",
+    "nearest gate, about 120 m"
+   ],
+   [
+    "Library",
+    "NTUST(Main Gate) station",
+    "about 75 m"
+   ],
+   [
+    "NTUST(Side Gate) station",
+    "Main Gate",
+    "nearest gate, about 120 m"
+   ],
+   [
+    "Library",
+    "NTUST(Side Gate) station",
+    "about 185 m"
+   ],
+   [
+    "NTU Teaching and Research Building(North) station",
+    "Main Gate",
+    "nearest gate, about 160 m"
+   ],
+   [
+    "Library",
+    "NTU Teaching and Research Building(North) station",
+    "about 227 m"
+   ],
+   [
+    "NTUST(Back Gate) station",
+    "Back Gate (Haoyang side)",
+    "nearest gate, about 40 m"
+   ],
+   [
+    "Library",
+    "NTUST(Back Gate) station",
+    "about 228 m"
+   ]
+  ]
+ },
+ "walk": null,
+ "place_card": {
+  "name": "Library",
+  "name_zh": "圖書館",
+  "code": "",
+  "map_no": "17",
+  "category": "public",
+  "about": "The Library is near the Main Gate, on the Lane 155 side of the entrance path, between RB and the AD building.",
+  "units": [],
+  "photo": {
+   "file": "D:\\youbike\\campus-youbike-guide\\data\\photos\\library.jpg",
+   "credit": "Photo: team, Nov 2026"
+  },
+  "panorama": {
+   "id": "A03",
+   "name": "Library",
+   "url": "https://livetour.istaging.com/86265848-08c9-4adf-a1e2-3fb985c62184?index=3",
+   "metres": 31
+  }
+ },
+ "tour_start": "A03",
+ "here": null,
+ "ablation": null,
+ "prompt_tokens": 4045,
+ "completion_tokens": 397,
+ "recorded": "2026-12-05T15:44"
+}

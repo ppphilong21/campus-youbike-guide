@@ -1,0 +1,246 @@
+@prefix cy:     <http://example.org/campus-youbike/ontology#> .
+@prefix owl:    <http://www.w3.org/2002/07/owl#> .
+@prefix rdf:    <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs:   <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:    <http://www.w3.org/2001/XMLSchema#> .
+@prefix skos:   <http://www.w3.org/2004/02/skos/core#> .
+@prefix schema: <https://schema.org/> .
+@prefix geo:    <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix prov:   <http://www.w3.org/ns/prov#> .
+
+# Campus YouBike ontology
+# Domain: getting around the Taiwan Tech (NTUST) campus by YouBike: campus places, the
+# organisation units housed in them, YouBike stations, the 360-degree virtual tour, and
+# YouBike service knowledge (rules, fees, payment, on-bike screen messages).
+# Reused vocabularies: schema.org (superclasses and superproperties), W3C Basic Geo
+# (lat/long), SKOS (labels, aliases, loose matches), W3C PROV-O (provenance of extracted
+# entities), RDFS labels. Bike-share fields are aligned with GBFS (General Bikeshare Feed
+# Specification, MobilityData), which has field names but no RDF IRIs, so that mapping is in
+# the comments and in docs/02_ontology.md. Instances link to Wikidata, DBpedia and
+# OpenStreetMap in the KG (scripts/build_kg.py).
+
+<http://example.org/campus-youbike/ontology>
+    a owl:Ontology ;
+    rdfs:label "Campus YouBike ontology"@en ;
+    dcterms:created "2026-12-03"^^xsd:date ;
+    rdfs:comment "Ontology for the Campus YouBike Guide (NTUST, Data Mining and Knowledge Discovery 115-1)."@en ;
+    owl:versionInfo "1.0" .
+
+#################################################################
+# Classes: top level (pairwise disjoint)
+#################################################################
+
+cy:Place a owl:Class ; rdfs:subClassOf schema:Place ;
+    rdfs:label "Place"@en ; rdfs:comment "Anything with a location on or near the campus."@en .
+cy:OrganizationUnit a owl:Class ; rdfs:subClassOf schema:Organization ;
+    rdfs:label "Organization unit"@en ; rdfs:comment "A college, department, office or centre of the university."@en .
+cy:Service a owl:Class ; rdfs:subClassOf schema:Service ;
+    rdfs:label "Service"@en ; rdfs:comment "A service offered to riders or students (YouBike 2.0, the full-station extra-time function, the campus shuttle, ...)."@en .
+cy:Policy a owl:Class ;
+    rdfs:label "Policy"@en ; rdfs:comment "A YouBike rule, fee or payment method."@en .
+cy:ScreenMessage a owl:Class ;
+    rdfs:label "Screen message"@en ; rdfs:comment "A message shown on the screen of a YouBike 2.0 bike when renting, returning or parking."@en .
+cy:Operation a owl:Class ;
+    rdfs:label "Operation"@en ; rdfs:comment "Something a rider does with a bike: rental, return, temporary parking."@en .
+cy:Cause a owl:Class ;
+    rdfs:label "Cause"@en ; rdfs:comment "A reason behind a screen message (low battery, balance too low, ...)."@en .
+cy:ServiceChannel a owl:Class ; rdfs:subClassOf schema:ContactPoint ;
+    rdfs:label "Service channel"@en ; rdfs:comment "A way to reach customer service."@en .
+cy:UserGroup a owl:Class ; rdfs:subClassOf schema:Audience ;
+    rdfs:label "User group"@en ; rdfs:comment "A group of riders a rule applies to (members, one-time users, foreign visitors, ...)."@en .
+
+[] a owl:AllDisjointClasses ;
+   owl:members ( cy:Place cy:OrganizationUnit cy:Service cy:Policy cy:ScreenMessage
+                 cy:Operation cy:Cause cy:ServiceChannel cy:UserGroup ) .
+
+#################################################################
+# Places
+#################################################################
+
+cy:Campus a owl:Class ; rdfs:subClassOf cy:Place ; skos:closeMatch schema:CollegeOrUniversity ;
+    rdfs:label "Campus"@en .
+cy:District a owl:Class ; rdfs:subClassOf cy:Place ; skos:closeMatch schema:AdministrativeArea ;
+    rdfs:label "District"@en .
+cy:Road a owl:Class ; rdfs:subClassOf cy:Place ;
+    rdfs:label "Road"@en .
+cy:Gate a owl:Class ; rdfs:subClassOf cy:Place ;
+    rdfs:label "Campus gate"@en ; rdfs:comment "An entrance of the campus. Riders leave by a gate to reach a station."@en .
+cy:Landmark a owl:Class ; rdfs:subClassOf cy:Place ; skos:closeMatch schema:LandmarksOrHistoricalBuildings ;
+    rdfs:label "Landmark"@en .
+cy:NeighbourPlace a owl:Class ; rdfs:subClassOf cy:Landmark ;
+    rdfs:label "Neighbouring place"@en ; rdfs:comment "A place just outside the campus that riders use to find a station (school, hospital, ...)."@en .
+cy:Room a owl:Class ; rdfs:subClassOf cy:Place ;
+    rdfs:label "Room"@en ; rdfs:comment "A bookable room or area inside a building."@en .
+
+cy:Building a owl:Class ; rdfs:subClassOf cy:Place ;
+    rdfs:label "Building"@en .
+cy:AcademicBuilding a owl:Class ; rdfs:subClassOf cy:Building ; rdfs:label "Academic building"@en .
+cy:AdministrationBuilding a owl:Class ; rdfs:subClassOf cy:Building ; rdfs:label "Administration building"@en .
+cy:ResearchBuilding a owl:Class ; rdfs:subClassOf cy:Building ; rdfs:label "Research building"@en .
+cy:PublicBuilding a owl:Class ; rdfs:subClassOf cy:Building ; rdfs:label "Public building"@en ;
+    rdfs:comment "Library, auditorium, post office."@en .
+cy:Dormitory a owl:Class ; rdfs:subClassOf cy:Building , schema:Residence ; rdfs:label "Dormitory"@en .
+
+cy:Facility a owl:Class ; rdfs:subClassOf cy:Place ;
+    rdfs:label "Facility"@en .
+cy:SportsFacility a owl:Class ; rdfs:subClassOf cy:Facility , schema:SportsActivityLocation ; rdfs:label "Sports facility"@en .
+cy:ParkingFacility a owl:Class ; rdfs:subClassOf cy:Facility , schema:ParkingFacility ; rdfs:label "Parking facility"@en .
+cy:DiningFacility a owl:Class ; rdfs:subClassOf cy:Facility , schema:FoodEstablishment ; rdfs:label "Dining facility"@en .
+cy:SecurityPost a owl:Class ; rdfs:subClassOf cy:Facility ; rdfs:label "Security post"@en .
+cy:ServiceFacility a owl:Class ; rdfs:subClassOf cy:Facility ; rdfs:label "Service facility"@en .
+
+cy:TransportStop a owl:Class ; rdfs:subClassOf cy:Place ;
+    rdfs:label "Transport stop"@en .
+cy:YouBikeStation a owl:Class ; rdfs:subClassOf cy:TransportStop ;
+    rdfs:label "YouBike station"@en ;
+    rdfs:comment "A docked bike-share station. Same concept as a GBFS station (station_information.json); OpenStreetMap tags it amenity=bicycle_rental."@en ;
+    rdfs:seeAlso <https://github.com/MobilityData/gbfs/blob/v2.3/gbfs.md> ;
+    skos:closeMatch <https://wiki.openstreetmap.org/wiki/Tag:amenity%3Dbicycle_rental> ;
+    rdfs:subClassOf [ a owl:Restriction ; owl:onProperty cy:stationNo ;
+                      owl:qualifiedCardinality "1"^^xsd:nonNegativeInteger ; owl:onDataRange xsd:string ] .
+cy:BusStop a owl:Class ; rdfs:subClassOf cy:TransportStop , schema:BusStop ; rdfs:label "Bus stop"@en .
+
+cy:VirtualPoint a owl:Class ; rdfs:subClassOf cy:Place ;
+    rdfs:label "Virtual point"@en ;
+    rdfs:comment "A 360-degree panorama of the iStaging virtual tour, taken at one spot on a campus path. Hotspot links between panoramas form the walkway graph."@en .
+
+[] a owl:AllDisjointClasses ;
+   owl:members ( cy:Building cy:Gate cy:YouBikeStation cy:BusStop cy:VirtualPoint cy:Road cy:District cy:Campus ) .
+
+#################################################################
+# Organization units
+#################################################################
+
+cy:AcademicUnit a owl:Class ; rdfs:subClassOf cy:OrganizationUnit ; rdfs:label "Academic unit"@en .
+cy:College a owl:Class ; rdfs:subClassOf cy:AcademicUnit ; rdfs:label "College"@en .
+cy:Department a owl:Class ; rdfs:subClassOf cy:AcademicUnit ; rdfs:label "Department"@en .
+cy:GraduateInstitute a owl:Class ; rdfs:subClassOf cy:AcademicUnit ; rdfs:label "Graduate institute"@en .
+cy:Program a owl:Class ; rdfs:subClassOf cy:AcademicUnit ; rdfs:label "Degree programme"@en .
+cy:AdministrativeUnit a owl:Class ; rdfs:subClassOf cy:OrganizationUnit ; rdfs:label "Administrative unit"@en .
+cy:Office a owl:Class ; rdfs:subClassOf cy:AdministrativeUnit ; rdfs:label "Office"@en .
+cy:Center a owl:Class ; rdfs:subClassOf cy:AdministrativeUnit ; rdfs:label "Centre"@en .
+cy:Association a owl:Class ; rdfs:subClassOf cy:AdministrativeUnit ; rdfs:label "Association"@en .
+
+#################################################################
+# Policies
+#################################################################
+
+cy:Rule a owl:Class ; rdfs:subClassOf cy:Policy ; rdfs:label "Rule"@en .
+cy:Fee a owl:Class ; rdfs:subClassOf cy:Policy , schema:PriceSpecification ; rdfs:label "Fee"@en .
+cy:PaymentMethod a owl:Class ; rdfs:subClassOf cy:Policy , schema:PaymentMethod ; rdfs:label "Payment method"@en .
+
+#################################################################
+# Provenance of extracted entities
+#################################################################
+
+cy:ExtractedEntity a owl:Class ; rdfs:subClassOf prov:Entity ;
+    rdfs:label "Extracted entity"@en ;
+    rdfs:comment "An entity found in the text by the GraphRAG extraction step (LLM). It is typed with the ontology class of its entity type and linked to the curated instance it names by cy:refersTo (entity resolution)."@en .
+
+#################################################################
+# Object properties
+#################################################################
+
+cy:locatedIn a owl:ObjectProperty , owl:TransitiveProperty ;
+    rdfs:domain cy:Place ; rdfs:range cy:Place ;
+    rdfs:subPropertyOf schema:containedInPlace ;
+    rdfs:label "located in"@en ; rdfs:comment "Building located in campus, campus located in district, room located in building."@en .
+
+cy:housedIn a owl:ObjectProperty ;
+    rdfs:domain cy:OrganizationUnit ; rdfs:range cy:Building ;
+    rdfs:label "housed in"@en ; rdfs:comment "The building an organization unit is in."@en .
+cy:hosts a owl:ObjectProperty ; owl:inverseOf cy:housedIn ;
+    rdfs:domain cy:Building ; rdfs:range cy:OrganizationUnit ;
+    rdfs:label "hosts"@en .
+
+cy:nearestStation a owl:ObjectProperty ;
+    rdfs:domain [ a owl:Class ; owl:unionOf ( cy:Place cy:OrganizationUnit ) ] ;
+    rdfs:range cy:YouBikeStation ;
+    owl:propertyChainAxiom ( cy:housedIn cy:nearestStation ) ;
+    rdfs:label "nearest station"@en ;
+    rdfs:comment "The YouBike station closest to a place (straight-line distance from coordinates). An organization unit inherits the nearest station of its building (property chain)."@en .
+
+cy:nearestGate a owl:ObjectProperty ;
+    rdfs:domain cy:Place ; rdfs:range cy:Gate ;
+    rdfs:label "nearest gate"@en .
+
+cy:landmarkNear a owl:ObjectProperty ;
+    rdfs:domain cy:YouBikeStation ; rdfs:range cy:Place ;
+    rdfs:label "landmark near"@en ; rdfs:comment "The campus place closest to a station, used to recognise it."@en .
+
+cy:partOfSystem a owl:ObjectProperty ;
+    rdfs:domain cy:YouBikeStation ; rdfs:range cy:Service ;
+    rdfs:label "part of system"@en .
+
+cy:linksTo a owl:ObjectProperty , owl:SymmetricProperty ;
+    rdfs:domain cy:VirtualPoint ; rdfs:range cy:VirtualPoint ;
+    rdfs:label "links to"@en ; rdfs:comment "A hotspot link between two panoramas of the tour. Walking works both ways, so the property is symmetric."@en .
+
+cy:shows a owl:ObjectProperty ;
+    rdfs:domain cy:VirtualPoint ; rdfs:range cy:Place ;
+    rdfs:label "shows"@en ; rdfs:comment "A place the panorama stands next to and shows."@en .
+cy:shownIn a owl:ObjectProperty ; owl:inverseOf cy:shows ;
+    rdfs:label "shown in"@en .
+cy:stationAt a owl:ObjectProperty ; rdfs:subPropertyOf cy:shows ;
+    rdfs:domain cy:VirtualPoint ; rdfs:range cy:YouBikeStation ;
+    rdfs:label "station at"@en ; rdfs:comment "The panorama is taken at this station."@en .
+
+cy:shownDuring a owl:ObjectProperty ;
+    rdfs:domain cy:ScreenMessage ; rdfs:range cy:Operation ;
+    rdfs:label "shown during"@en .
+cy:possibleCause a owl:ObjectProperty ;
+    rdfs:domain cy:ScreenMessage ; rdfs:range cy:Cause ;
+    rdfs:label "possible cause"@en .
+cy:contactChannel a owl:ObjectProperty ;
+    rdfs:domain cy:ScreenMessage ; rdfs:range cy:ServiceChannel ;
+    rdfs:label "contact channel"@en .
+
+cy:refersTo a owl:ObjectProperty ;
+    rdfs:domain cy:ExtractedEntity ; rdfs:subPropertyOf skos:exactMatch ;
+    rdfs:label "refers to"@en ;
+    rdfs:comment "Entity resolution link from an extracted entity to the curated instance it names. It plays the role of owl:sameAs but keeps the two nodes apart, so the extraction's errors (wrong types, odd names) stay visible and do not leak into the curated KG."@en .
+
+cy:relatedTo a owl:ObjectProperty , owl:SymmetricProperty ;
+    rdfs:domain cy:ExtractedEntity ; rdfs:range cy:ExtractedEntity ;
+    rdfs:label "related to"@en ; rdfs:comment "A relationship found by the GraphRAG extraction step; its text is kept in GraphRAG's relationships table."@en .
+
+#################################################################
+# Data properties (labels use rdfs:label and skos:altLabel; coordinates use geo:lat / geo:long)
+#################################################################
+
+geo:lat a owl:DatatypeProperty ; rdfs:range xsd:decimal .
+geo:long a owl:DatatypeProperty ; rdfs:range xsd:decimal .
+
+cy:code a owl:DatatypeProperty ; rdfs:domain cy:Place ; rdfs:range xsd:string ;
+    rdfs:label "building code"@en .
+cy:mapNumber a owl:DatatypeProperty ; rdfs:domain cy:Place ; rdfs:range xsd:integer ;
+    rdfs:label "number on the campus map"@en .
+cy:stationNo a owl:DatatypeProperty ; rdfs:domain cy:YouBikeStation ; rdfs:range xsd:string ;
+    rdfs:label "station number"@en ; rdfs:comment "YouBike API field sno; GBFS station_id."@en .
+cy:address a owl:DatatypeProperty ; rdfs:range xsd:string ; rdfs:subPropertyOf schema:address ;
+    rdfs:label "address"@en ; rdfs:comment "YouBike API field aren / ar; GBFS address."@en .
+cy:capacity a owl:DatatypeProperty ; rdfs:domain cy:YouBikeStation ; rdfs:range xsd:nonNegativeInteger ;
+    rdfs:label "capacity"@en ; rdfs:comment "Number of docks. YouBike API field tot; GBFS capacity."@en .
+cy:bikesAvailable a owl:DatatypeProperty ; rdfs:domain cy:YouBikeStation ; rdfs:range xsd:nonNegativeInteger ;
+    rdfs:comment "Live value, read from the API at question time and not stored in the KG. YouBike field sbi; GBFS num_bikes_available."@en .
+cy:docksAvailable a owl:DatatypeProperty ; rdfs:domain cy:YouBikeStation ; rdfs:range xsd:nonNegativeInteger ;
+    rdfs:comment "Live value. YouBike field bemp; GBFS num_docks_available."@en .
+cy:inService a owl:DatatypeProperty ; rdfs:domain cy:YouBikeStation ; rdfs:range xsd:boolean ;
+    rdfs:comment "Live value. YouBike field act (1 = in service); GBFS is_renting / is_returning."@en .
+cy:distanceToNearestStation a owl:DatatypeProperty ; rdfs:domain cy:Place ; rdfs:range xsd:integer ;
+    rdfs:label "distance to nearest station (m)"@en .
+cy:distanceToNearestGate a owl:DatatypeProperty ; rdfs:domain cy:Place ; rdfs:range xsd:integer ;
+    rdfs:label "distance to nearest gate (m)"@en .
+cy:tourUrl a owl:DatatypeProperty ; rdfs:domain cy:VirtualPoint ; rdfs:range xsd:anyURI ;
+    rdfs:subPropertyOf schema:url ; rdfs:label "tour link"@en .
+cy:meaning a owl:DatatypeProperty ; rdfs:domain cy:ScreenMessage ; rdfs:range xsd:string ;
+    rdfs:label "meaning"@en .
+cy:whatToDo a owl:DatatypeProperty ; rdfs:domain cy:ScreenMessage ; rdfs:range xsd:string ;
+    rdfs:label "what to do"@en .
+cy:phone a owl:DatatypeProperty ; rdfs:domain cy:ServiceChannel ; rdfs:range xsd:string ;
+    rdfs:subPropertyOf schema:telephone ; rdfs:label "phone"@en .
+cy:extractedType a owl:DatatypeProperty ; rdfs:domain cy:ExtractedEntity ; rdfs:range xsd:string ;
+    rdfs:label "type given by the extraction"@en .
+cy:degree a owl:DatatypeProperty ; rdfs:domain cy:ExtractedEntity ; rdfs:range xsd:integer ;
+    rdfs:label "degree in the extracted graph"@en .

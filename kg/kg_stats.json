@@ -1,0 +1,714 @@
+{
+ "ontology": {
+  "classes": 45,
+  "object_properties": 16,
+  "datatype_properties": 16,
+  "axioms": 369
+ },
+ "curated": {
+  "triples": 1765,
+  "instances": 204,
+  "by_class": [
+   [
+    "Office",
+    21
+   ],
+   [
+    "Center",
+    18
+   ],
+   [
+    "YouBikeStation",
+    17
+   ],
+   [
+    "Department",
+    14
+   ],
+   [
+    "VirtualPoint",
+    13
+   ],
+   [
+    "Cause",
+    13
+   ],
+   [
+    "ScreenMessage",
+    13
+   ],
+   [
+    "AcademicBuilding",
+    10
+   ],
+   [
+    "GraduateInstitute",
+    10
+   ],
+   [
+    "Dormitory",
+    9
+   ],
+   [
+    "SportsFacility",
+    7
+   ],
+   [
+    "College",
+    7
+   ],
+   [
+    "ParkingFacility",
+    6
+   ],
+   [
+    "NeighbourPlace",
+    6
+   ],
+   [
+    "Room",
+    6
+   ],
+   [
+    "AdministrationBuilding",
+    5
+   ],
+   [
+    "DiningFacility",
+    4
+   ],
+   [
+    "PublicBuilding",
+    3
+   ],
+   [
+    "Gate",
+    3
+   ],
+   [
+    "SecurityPost",
+    3
+   ],
+   [
+    "Operation",
+    3
+   ],
+   [
+    "District",
+    2
+   ],
+   [
+    "ServiceFacility",
+    2
+   ],
+   [
+    "BusStop",
+    2
+   ],
+   [
+    "Program",
+    2
+   ],
+   [
+    "Campus",
+    1
+   ],
+   [
+    "Service",
+    1
+   ],
+   [
+    "ResearchBuilding",
+    1
+   ],
+   [
+    "Association",
+    1
+   ],
+   [
+    "ServiceChannel",
+    1
+   ]
+  ],
+  "inferred_triples": 4495,
+  "inferred_examples": {
+   "linksTo (symmetric), new": 12,
+   "hosts (inverse of housedIn)": 73,
+   "shownIn (inverse of shows)": 34,
+   "nearestStation of units (property chain)": 73,
+   "locatedIn (transitive), new": 67,
+   "shows (from stationAt subproperty), new": 3,
+   "rdf:type from the class hierarchy, new": 322
+  }
+ },
+ "shacl": {
+  "curated_conforms": true,
+  "reversed_edge_conforms": false,
+  "reversed_edge_violations": 1
+ },
+ "extracted": {
+  "entities": 348,
+  "relationships": 453,
+  "typed_with_ontology_class": 348,
+  "matched": 192,
+  "matched_exact": 186,
+  "matched_fuzzy": 6,
+  "ambiguous": 0,
+  "place_station_unit_district_entities": 253,
+  "place_station_unit_district_matched": 189,
+  "matched_by_type": [
+   [
+    "BUILDING",
+    46
+   ],
+   [
+    "FACILITY",
+    45
+   ],
+   [
+    "DEPARTMENT",
+    24
+   ],
+   [
+    "YOUBIKE_STATION",
+    16
+   ],
+   [
+    "OFFICE",
+    14
+   ],
+   [
+    "LANDMARK",
+    10
+   ],
+   [
+    "PARKING",
+    6
+   ],
+   [
+    "GATE",
+    5
+   ],
+   [
+    "YOBIKE_STATION",
+    5
+   ],
+   [
+    "DORMITORY",
+    4
+   ],
+   [
+    "DISTRICT",
+    4
+   ],
+   [
+    "BUS_STOP",
+    3
+   ],
+   [
+    "SERVICE",
+    3
+   ],
+   [
+    "SECURITY_POST",
+    3
+   ],
+   [
+    "PROGRAM",
+    2
+   ],
+   [
+    "ROAD",
+    2
+   ]
+  ],
+  "curated_instances_with_duplicates": 30,
+  "extracted_entities_merged": 40,
+  "duplicates": {
+   "ad": [
+    "ADMINISTRATION BUILDING",
+    "AD BUILDING",
+    "AD"
+   ],
+   "gate_main": [
+    "MAIN GATE",
+    "MAIN_GATE"
+   ],
+   "rb": [
+    "RB BUILDING",
+    "RESEARCH BUILDING",
+    "RB"
+   ],
+   "ib": [
+    "IB BUILDING",
+    "INTERNATIONAL BUILDING",
+    "IB"
+   ],
+   "t4": [
+    "T4 BUILDING",
+    "FOURTH ACADEMIC BUILDING",
+    "T4"
+   ],
+   "e1": [
+    "E1 BUILDING",
+    "ENGINEERING BUILDING 1",
+    "E1"
+   ],
+   "ia": [
+    "IA BUILDING",
+    "IA"
+   ],
+   "parking_entrance": [
+    "UNDERGROUND CAR PARK",
+    "UNDERGROUND PARKING ENTRANCE",
+    "UNDERGROUND PARKING"
+   ],
+   "t3": [
+    "THIRD ACADEMIC BUILDING",
+    "T3 BUILDING",
+    "T3"
+   ],
+   "gate_back_dorm": [
+    "DORMITORY-SIDE BACK GATE",
+    "BACK GATE (DORMITORY SIDE)"
+   ],
+   "t1": [
+    "FIRST ACADEMIC BUILDING",
+    "T1"
+   ],
+   "athletic_field": [
+    "ATHLETIC FIELD",
+    "ATHLETIC_FIELD"
+   ],
+   "e2": [
+    "ENGINEERING BUILDING 2",
+    "E2 BUILDING",
+    "E2"
+   ],
+   "t2": [
+    "T2",
+    "SECOND ACADEMIC BUILDING",
+    "T2 BUILDING"
+   ],
+   "ee": [
+    "EE",
+    "EE BUILDING"
+   ],
+   "gate_back": [
+    "BACK GATE",
+    "BACK GATE (HAOYANG SIDE)"
+   ],
+   "minzu_jhs": [
+    "TAIPEI MUNICIPAL MINZU JUNIOR HIGH SCHOOL",
+    "MINZU JUNIOR HIGH SCHOOL"
+   ],
+   "tr": [
+    "TR BUILDING",
+    "TR"
+   ],
+   "taipower": [
+    "TAIWAN POWER COMPANY TAIBEI BRANCH",
+    "TAIWAN POWER COMPANY TAIPEI BRANCH"
+   ],
+   "dorm2": [
+    "2ND STUDENT DORMITORY",
+    "SECOND STUDENT DORMITORY"
+   ],
+   "station_500101027": [
+    "NTUST BACK GATE",
+    "NTUST(BACK GATE) STATION"
+   ],
+   "station_500101026": [
+    "YOUBIKE2.0_GONGGUAN PARK",
+    "GONGGUAN PARK STATION"
+   ],
+   "station_500101028": [
+    "YOUBIKE2.0_NTU CANCER CENTER",
+    "NTU CANCER CENTER STATION"
+   ],
+   "station_500101024": [
+    "YOUBIKE2.0_NTUST_MAIN_GATE",
+    "NTUST(MAIN GATE) STATION"
+   ],
+   "station_500101025": [
+    "YOUBIKE2.0_NTUST_SIDE_GATE",
+    "NTUST(SIDE GATE) STATION"
+   ],
+   "shuttle_3u": [
+    "SHUTTLE_STOP_TO_NTU_AND_NTNU",
+    "SHUTTLE BUS STOP TO NTU AND NTNU"
+   ],
+   "dorm1": [
+    "1ST STUDENT DORMITORY",
+    "FIRST STUDENT DORMITORY"
+   ],
+   "YouBike_Taipei": [
+    "YOUBIKE",
+    "YOUBIKE_2_0",
+    "YOUBIKE SERVICE"
+   ],
+   "Daan_District": [
+    "DAAN DISTRICT",
+    "DAAN DIST."
+   ],
+   "NTU_Dist": [
+    "NTU CAMPUS",
+    "NTU DIST"
+   ]
+  },
+  "matched_in_other_family": [
+   [
+    "UNIVERSITY ARCHIVES",
+    "FACILITY",
+    "unit_university_archives"
+   ],
+   [
+    "INDIGENOUS STUDENTS RESOURCE CENTER",
+    "FACILITY",
+    "unit_indigenous_students_resource_center"
+   ],
+   [
+    "HEALTH CENTER",
+    "FACILITY",
+    "unit_health_center"
+   ],
+   [
+    "CONTINUING EDUCATION CENTER",
+    "FACILITY",
+    "unit_continuing_education_center"
+   ],
+   [
+    "LANGUAGE CENTER",
+    "FACILITY",
+    "unit_language_center"
+   ],
+   [
+    "CENTER FOR TEACHING AND LEARNING DEVELOPMENT",
+    "FACILITY",
+    "unit_center_for_teaching_and_learning_development"
+   ],
+   [
+    "GRADUATE INSTITUTE OF FINANCE",
+    "FACILITY",
+    "unit_graduate_institute_of_finance"
+   ],
+   [
+    "GRADUATE INSTITUTE OF COLOR AND ILLUMINATION TECHNOLOGY",
+    "FACILITY",
+    "unit_graduate_institute_of_color_and_illumination_technology"
+   ],
+   [
+    "ADVANCED MEMBRANE MATERIALS RESEARCH CENTER",
+    "FACILITY",
+    "unit_advanced_membrane_materials_research_center"
+   ],
+   [
+    "IGS & NTUST AI GAME RESEARCH CENTER",
+    "FACILITY",
+    "unit_igs_ntust_ai_game_research_center"
+   ],
+   [
+    "DIGITAL DEVELOPMENT RESEARCH CENTER",
+    "FACILITY",
+    "unit_digital_development_research_center"
+   ],
+   [
+    "TAIWAN TECH ALUMNI ASSOCIATION",
+    "FACILITY",
+    "unit_taiwan_tech_alumni_association"
+   ],
+   [
+    "BUSINESS INCUBATOR CENTER",
+    "FACILITY",
+    "unit_business_incubator_center"
+   ],
+   [
+    "ENTERPRISE SERVICE CENTER",
+    "FACILITY",
+    "unit_enterprise_service_center"
+   ],
+   [
+    "INTELLECTUAL PROPERTY AND TECHNOLOGY TRANSFER CENTER",
+    "FACILITY",
+    "unit_intellectual_property_and_technology_transfer_center"
+   ],
+   [
+    "TAIWAN TECH GLORIA",
+    "FACILITY",
+    "unit_taiwan_tech_gloria"
+   ],
+   [
+    "WIRELESS COMMUNICATION AND ELECTROMAGNETIC COMPATIBILITY RESEARCH CENTER",
+    "FACILITY",
+    "unit_wireless_communication_and_electromagnetic_compatibility_research_center"
+   ],
+   [
+    "CENTER FOR IOT INNOVATION",
+    "FACILITY",
+    "unit_center_for_iot_innovation"
+   ],
+   [
+    "CENTER FOR GENERAL EDUCATION",
+    "FACILITY",
+    "unit_center_for_general_education"
+   ],
+   [
+    "TAIWAN INFORMATION SECURITY CENTER",
+    "FACILITY",
+    "unit_taiwan_information_security_center_twisc"
+   ],
+   [
+    "CENTER FOR SUSTAINABILITY DEVELOPMENT AND INSTITUTIONAL RESEARCH",
+    "FACILITY",
+    "unit_center_for_sustainability_development_and_institutional_research"
+   ],
+   [
+    "GRADUATE INSTITUTE OF AUTOMATION AND CONTROL",
+    "FACILITY",
+    "unit_graduate_institute_of_automation_and_control"
+   ],
+   [
+    "GRADUATE INSTITUTE OF MANAGEMENT",
+    "FACILITY",
+    "unit_graduate_institute_of_management"
+   ],
+   [
+    "GRADUATE INSTITUTE OF ELECTRO-OPTICAL ENGINEERING",
+    "FACILITY",
+    "unit_graduate_institute_of_electro_optical_engineering"
+   ],
+   [
+    "COLLEGE OF DESIGN",
+    "FACILITY",
+    "unit_college_of_design"
+   ],
+   [
+    "COMPUTER CENTER",
+    "FACILITY",
+    "unit_computer_center"
+   ],
+   [
+    "GRADUATE INSTITUTE OF DIGITAL LEARNING AND EDUCATION",
+    "FACILITY",
+    "unit_graduate_institute_of_digital_learning_and_education"
+   ],
+   [
+    "TEACHER EDUCATION CENTER",
+    "FACILITY",
+    "unit_teacher_education_center"
+   ],
+   [
+    "INDUSTRY-ACADEMY INNOVATION COLLEGE",
+    "FACILITY",
+    "unit_industry_academia_innovation_college"
+   ],
+   [
+    "TAIWAN HIGH SPEED 3D PRINTING RESEARCH CENTER",
+    "FACILITY",
+    "unit_taiwan_high_speed_3d_printing_research_center"
+   ]
+  ],
+  "type_conflicts": [
+   {
+    "title": "UNIVERSITY ARCHIVES",
+    "extracted_type": "FACILITY",
+    "matched": "unit_university_archives",
+    "classes": "Place vs OrganizationUnit"
+   },
+   {
+    "title": "INDIGENOUS STUDENTS RESOURCE CENTER",
+    "extracted_type": "FACILITY",
+    "matched": "unit_indigenous_students_resource_center",
+    "classes": "Place vs OrganizationUnit"
+   },
+   {
+    "title": "HEALTH CENTER",
+    "extracted_type": "FACILITY",
+    "matched": "unit_health_center",
+    "classes": "Place vs OrganizationUnit"
+   },
+   {
+    "title": "CONTINUING EDUCATION CENTER",
+    "extracted_type": "FACILITY",
+    "matched": "unit_continuing_education_center",
+    "classes": "Place vs OrganizationUnit"
+   },
+   {
+    "title": "LANGUAGE CENTER",
+    "extracted_type": "FACILITY",
+    "matched": "unit_language_center",
+    "classes": "Place vs OrganizationUnit"
+   },
+   {
+    "title": "CENTER FOR TEACHING AND LEARNING DEVELOPMENT",
+    "extracted_type": "FACILITY",
+    "matched": "unit_center_for_teaching_and_learning_development",
+    "classes": "Place vs OrganizationUnit"
+   },
+   {
+    "title": "GRADUATE INSTITUTE OF FINANCE",
+    "extracted_type": "FACILITY",
+    "matched": "unit_graduate_institute_of_finance",
+    "classes": "Place vs OrganizationUnit"
+   },
+   {
+    "title": "GRADUATE INSTITUTE OF COLOR AND ILLUMINATION TECHNOLOGY",
+    "extracted_type": "FACILITY",
+    "matched": "unit_graduate_institute_of_color_and_illumination_technology",
+    "classes": "Place vs OrganizationUnit"
+   },
+   {
+    "title": "ADVANCED MEMBRANE MATERIALS RESEARCH CENTER",
+    "extracted_type": "FACILITY",
+    "matched": "unit_advanced_membrane_materials_research_center",
+    "classes": "Place vs OrganizationUnit"
+   },
+   {
+    "title": "IGS & NTUST AI GAME RESEARCH CENTER",
+    "extracted_type": "FACILITY",
+    "matched": "unit_igs_ntust_ai_game_research_center",
+    "classes": "Place vs OrganizationUnit"
+   },
+   {
+    "title": "DIGITAL DEVELOPMENT RESEARCH CENTER",
+    "extracted_type": "FACILITY",
+    "matched": "unit_digital_development_research_center",
+    "classes": "Place vs OrganizationUnit"
+   },
+   {
+    "title": "TAIWAN TECH ALUMNI ASSOCIATION",
+    "extracted_type": "FACILITY",
+    "matched": "unit_taiwan_tech_alumni_association",
+    "classes": "Place vs OrganizationUnit"
+   },
+   {
+    "title": "BUSINESS INCUBATOR CENTER",
+    "extracted_type": "FACILITY",
+    "matched": "unit_business_incubator_center",
+    "classes": "Place vs OrganizationUnit"
+   },
+   {
+    "title": "ENTERPRISE SERVICE CENTER",
+    "extracted_type": "FACILITY",
+    "matched": "unit_enterprise_service_center",
+    "classes": "Place vs OrganizationUnit"
+   },
+   {
+    "title": "INTELLECTUAL PROPERTY AND TECHNOLOGY TRANSFER CENTER",
+    "extracted_type": "FACILITY",
+    "matched": "unit_intellectual_property_and_technology_transfer_center",
+    "classes": "Place vs OrganizationUnit"
+   },
+   {
+    "title": "TAIWAN TECH GLORIA",
+    "extracted_type": "FACILITY",
+    "matched": "unit_taiwan_tech_gloria",
+    "classes": "Place vs OrganizationUnit"
+   },
+   {
+    "title": "WIRELESS COMMUNICATION AND ELECTROMAGNETIC COMPATIBILITY RESEARCH CENTER",
+    "extracted_type": "FACILITY",
+    "matched": "unit_wireless_communication_and_electromagnetic_compatibility_research_center",
+    "classes": "Place vs OrganizationUnit"
+   },
+   {
+    "title": "CENTER FOR IOT INNOVATION",
+    "extracted_type": "FACILITY",
+    "matched": "unit_center_for_iot_innovation",
+    "classes": "Place vs OrganizationUnit"
+   },
+   {
+    "title": "CENTER FOR GENERAL EDUCATION",
+    "extracted_type": "FACILITY",
+    "matched": "unit_center_for_general_education",
+    "classes": "Place vs OrganizationUnit"
+   },
+   {
+    "title": "TAIWAN INFORMATION SECURITY CENTER",
+    "extracted_type": "FACILITY",
+    "matched": "unit_taiwan_information_security_center_twisc",
+    "classes": "Place vs OrganizationUnit"
+   },
+   {
+    "title": "CENTER FOR SUSTAINABILITY DEVELOPMENT AND INSTITUTIONAL RESEARCH",
+    "extracted_type": "FACILITY",
+    "matched": "unit_center_for_sustainability_development_and_institutional_research",
+    "classes": "Place vs OrganizationUnit"
+   },
+   {
+    "title": "GRADUATE INSTITUTE OF AUTOMATION AND CONTROL",
+    "extracted_type": "FACILITY",
+    "matched": "unit_graduate_institute_of_automation_and_control",
+    "classes": "Place vs OrganizationUnit"
+   },
+   {
+    "title": "GRADUATE INSTITUTE OF MANAGEMENT",
+    "extracted_type": "FACILITY",
+    "matched": "unit_graduate_institute_of_management",
+    "classes": "Place vs OrganizationUnit"
+   },
+   {
+    "title": "GRADUATE INSTITUTE OF ELECTRO-OPTICAL ENGINEERING",
+    "extracted_type": "FACILITY",
+    "matched": "unit_graduate_institute_of_electro_optical_engineering",
+    "classes": "Place vs OrganizationUnit"
+   },
+   {
+    "title": "COLLEGE OF DESIGN",
+    "extracted_type": "FACILITY",
+    "matched": "unit_college_of_design",
+    "classes": "Place vs OrganizationUnit"
+   },
+   {
+    "title": "COMPUTER CENTER",
+    "extracted_type": "FACILITY",
+    "matched": "unit_computer_center",
+    "classes": "Place vs OrganizationUnit"
+   },
+   {
+    "title": "GRADUATE INSTITUTE OF DIGITAL LEARNING AND EDUCATION",
+    "extracted_type": "FACILITY",
+    "matched": "unit_graduate_institute_of_digital_learning_and_education",
+    "classes": "Place vs OrganizationUnit"
+   },
+   {
+    "title": "TEACHER EDUCATION CENTER",
+    "extracted_type": "FACILITY",
+    "matched": "unit_teacher_education_center",
+    "classes": "Place vs OrganizationUnit"
+   },
+   {
+    "title": "INDUSTRY-ACADEMY INNOVATION COLLEGE",
+    "extracted_type": "FACILITY",
+    "matched": "unit_industry_academia_innovation_college",
+    "classes": "Place vs OrganizationUnit"
+   },
+   {
+    "title": "TAIWAN HIGH SPEED 3D PRINTING RESEARCH CENTER",
+    "extracted_type": "FACILITY",
+    "matched": "unit_taiwan_high_speed_3d_printing_research_center",
+    "classes": "Place vs OrganizationUnit"
+   },
+   {
+    "title": "MAIN_GATE",
+    "extracted_type": "BUILDING",
+    "matched": "gate_main",
+    "classes": "Building vs Gate"
+   },
+   {
+    "title": "E1",
+    "extracted_type": "ROAD",
+    "matched": "e1",
+    "classes": "Road vs Building"
+   },
+   {
+    "title": "T4",
+    "extracted_type": "ROAD",
+    "matched": "t4",
+    "classes": "Road vs Building"
+   }
+  ],
+  "inferred_triples": 7515,
+  "triples_after_reasoning": 8319
+ }
+}

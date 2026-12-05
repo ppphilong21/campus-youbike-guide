@@ -1,0 +1,9476 @@
+{
+ "nodes": [
+  {
+   "id": "A01",
+   "label": "A01 Main Gate",
+   "zh": "",
+   "group": "360° panorama",
+   "cls": "VirtualPoint",
+   "attrs": {},
+   "station": null,
+   "pagerank": 0.00605
+  },
+  {
+   "id": "A02",
+   "label": "A02 Main Gate station",
+   "zh": "",
+   "group": "360° panorama",
+   "cls": "VirtualPoint",
+   "attrs": {},
+   "station": null,
+   "pagerank": 0.00592
+  },
+  {
+   "id": "A03",
+   "label": "A03 Library",
+   "zh": "",
+   "group": "360° panorama",
+   "cls": "VirtualPoint",
+   "attrs": {},
+   "station": null,
+   "pagerank": 0.00616
+  },
+  {
+   "id": "A04",
+   "label": "A04 AD, west side",
+   "zh": "",
+   "group": "360° panorama",
+   "cls": "VirtualPoint",
+   "attrs": {},
+   "station": null,
+   "pagerank": 0.00403
+  },
+  {
+   "id": "A05",
+   "label": "A05 Central lawn",
+   "zh": "",
+   "group": "360° panorama",
+   "cls": "VirtualPoint",
+   "attrs": {},
+   "station": null,
+   "pagerank": 0.00524
+  },
+  {
+   "id": "A06",
+   "label": "A06 Path to the Back Gate",
+   "zh": "",
+   "group": "360° panorama",
+   "cls": "VirtualPoint",
+   "attrs": {},
+   "station": null,
+   "pagerank": 0.00413
+  },
+  {
+   "id": "A07",
+   "label": "A07 Back Gate (Haoyang side)",
+   "zh": "",
+   "group": "360° panorama",
+   "cls": "VirtualPoint",
+   "attrs": {},
+   "station": null,
+   "pagerank": 0.00514
+  },
+  {
+   "id": "A08",
+   "label": "A08 Back Gate station",
+   "zh": "",
+   "group": "360° panorama",
+   "cls": "VirtualPoint",
+   "attrs": {},
+   "station": null,
+   "pagerank": 0.0062
+  },
+  {
+   "id": "A09",
+   "label": "A09 South of T4",
+   "zh": "",
+   "group": "360° panorama",
+   "cls": "VirtualPoint",
+   "attrs": {},
+   "station": null,
+   "pagerank": 0.00498
+  },
+  {
+   "id": "A10",
+   "label": "A10 West end of T4",
+   "zh": "",
+   "group": "360° panorama",
+   "cls": "VirtualPoint",
+   "attrs": {},
+   "station": null,
+   "pagerank": 0.00614
+  },
+  {
+   "id": "A11",
+   "label": "A11 By the courts",
+   "zh": "",
+   "group": "360° panorama",
+   "cls": "VirtualPoint",
+   "attrs": {},
+   "station": null,
+   "pagerank": 0.00621
+  },
+  {
+   "id": "A12",
+   "label": "A12 Lane 155 entrance",
+   "zh": "",
+   "group": "360° panorama",
+   "cls": "VirtualPoint",
+   "attrs": {},
+   "station": null,
+   "pagerank": 0.00642
+  },
+  {
+   "id": "A13",
+   "label": "A13 Cancer Center station",
+   "zh": "",
+   "group": "360° panorama",
+   "cls": "VirtualPoint",
+   "attrs": {},
+   "station": null,
+   "pagerank": 0.00676
+  },
+  {
+   "id": "Daan_District",
+   "label": "Daan District",
+   "zh": "大安區",
+   "group": "Other place",
+   "cls": "District",
+   "attrs": {},
+   "station": null,
+   "pagerank": 0.00078
+  },
+  {
+   "id": "NTUST",
+   "label": "National Taiwan University of Science and Technology",
+   "zh": "國立臺灣科技大學",
+   "group": "Other place",
+   "cls": "Campus",
+   "attrs": {},
+   "station": null,
+   "pagerank": 0.00078
+  },
+  {
+   "id": "NTU_Dist",
+   "label": "NTU Dist (YouBike service area on the NTU campus)",
+   "zh": "",
+   "group": "Other place",
+   "cls": "District",
+   "attrs": {},
+   "station": null,
+   "pagerank": 0.00078
+  },
+  {
+   "id": "YouBike_Taipei",
+   "label": "YouBike 2.0 (Taipei)",
+   "zh": "YouBike 2.0 微笑單車",
+   "group": "Service",
+   "cls": "Service",
+   "attrs": {},
+   "station": null,
+   "pagerank": 0.00078
+  },
+  {
+   "id": "ad",
+   "label": "Administration Building",
+   "zh": "行政大樓",
+   "group": "Building",
+   "cls": "AdministrationBuilding",
+   "attrs": {
+    "Code": "AD",
+    "Map no.": "1",
+    "To nearest station (m)": "140",
+    "To nearest gate (m)": "72"
+   },
+   "station": "station_500101025",
+   "pagerank": 0.01406
+  },
+  {
+   "id": "athletic_field",
+   "label": "Athletic Field",
+   "zh": "運動場",
+   "group": "Facility",
+   "cls": "SportsFacility",
+   "attrs": {
+    "To nearest station (m)": "94",
+    "To nearest gate (m)": "179"
+   },
+   "station": "station_500101024",
+   "pagerank": 0.00277
+  },
+  {
+   "id": "au",
+   "label": "Auditorium",
+   "zh": "視聽館",
+   "group": "Building",
+   "cls": "PublicBuilding",
+   "attrs": {
+    "Code": "AU",
+    "Map no.": "18",
+    "To nearest station (m)": "68",
+    "To nearest gate (m)": "121"
+   },
+   "station": "station_500101024",
+   "pagerank": 0.00379
+  },
+  {
+   "id": "basketball",
+   "label": "Basketball Court",
+   "zh": "籃球場",
+   "group": "Facility",
+   "cls": "SportsFacility",
+   "attrs": {
+    "To nearest station (m)": "105",
+    "To nearest gate (m)": "148"
+   },
+   "station": "station_500101028",
+   "pagerank": 0.0039
+  },
+  {
+   "id": "caf1",
+   "label": "First Cafeteria of the Student Center",
+   "zh": "活動中心第一餐廳",
+   "group": "Facility",
+   "cls": "DiningFacility",
+   "attrs": {
+    "Map no.": "22",
+    "To nearest station (m)": "130",
+    "To nearest gate (m)": "93"
+   },
+   "station": "station_500101024",
+   "pagerank": 0.00382
+  },
+  {
+   "id": "caf2",
+   "label": "Second Cafeteria of the Student Center",
+   "zh": "活動中心第二餐廳",
+   "group": "Facility",
+   "cls": "DiningFacility",
+   "attrs": {
+    "Map no.": "20",
+    "To nearest station (m)": "138",
+    "To nearest gate (m)": "75"
+   },
+   "station": "station_500101028",
+   "pagerank": 0.00284
+  },
+  {
+   "id": "caf_ia",
+   "label": "IA Cafeteria",
+   "zh": "醫揚餐廳",
+   "group": "Facility",
+   "cls": "DiningFacility",
+   "attrs": {
+    "Map no.": "23",
+    "To nearest station (m)": "45",
+    "To nearest gate (m)": "128"
+   },
+   "station": "station_500101028",
+   "pagerank": 0.00284
+  },
+  {
+   "id": "caf_t2",
+   "label": "T2 Cafeteria",
+   "zh": "第二教學大樓餐廳",
+   "group": "Facility",
+   "cls": "DiningFacility",
+   "attrs": {
+    "Map no.": "24",
+    "To nearest station (m)": "82",
+    "To nearest gate (m)": "99"
+   },
+   "station": "station_500101027",
+   "pagerank": 0.00286
+  },
+  {
+   "id": "car_parking_ln41",
+   "label": "Car Parking (Lane 41 side)",
+   "zh": "汽車停車（基隆路四段41巷）",
+   "group": "Facility",
+   "cls": "ParkingFacility",
+   "attrs": {
+    "To nearest station (m)": "84",
+    "To nearest gate (m)": "157"
+   },
+   "station": "station_500101025",
+   "pagerank": 0.00285
+  },
+  {
+   "id": "cause_abnormal_card_record",
+   "label": "Abnormal card record",
+   "zh": "",
+   "group": "Message detail",
+   "cls": "Cause",
+   "attrs": {},
+   "station": null,
+   "pagerank": 0.00269
+  },
+  {
+   "id": "cause_card_not_registered",
+   "label": "Card not registered",
+   "zh": "",
+   "group": "Message detail",
+   "cls": "Cause",
+   "attrs": {},
+   "station": null,
+   "pagerank": 0.00297
+  },
+  {
+   "id": "cause_card_read_failure",
+   "label": "Card not read",
+   "zh": "",
+   "group": "Message detail",
+   "cls": "Cause",
+   "attrs": {},
+   "station": null,
+   "pagerank": 0.00277
+  },
+  {
+   "id": "cause_communication_fault",
+   "label": "Communication fault",
+   "zh": "",
+   "group": "Message detail",
+   "cls": "Cause",
+   "attrs": {},
+   "station": null,
+   "pagerank": 0.00295
+  },
+  {
+   "id": "cause_different_card",
+   "label": "A different card used to return",
+   "zh": "",
+   "group": "Message detail",
+   "cls": "Cause",
+   "attrs": {},
+   "station": null,
+   "pagerank": 0.0031
+  },
+  {
+   "id": "cause_different_card_or_bike",
+   "label": "A different card or the wrong bike",
+   "zh": "",
+   "group": "Message detail",
+   "cls": "Cause",
+   "attrs": {},
+   "station": null,
+   "pagerank": 0.00275
+  },
+  {
+   "id": "cause_different_phone_or_bike",
+   "label": "A different phone or the wrong bike",
+   "zh": "",
+   "group": "Message detail",
+   "cls": "Cause",
+   "attrs": {},
+   "station": null,
+   "pagerank": 0.00275
+  },
+  {
+   "id": "cause_insufficient_balance",
+   "label": "Balance too low",
+   "zh": "",
+   "group": "Message detail",
+   "cls": "Cause",
+   "attrs": {},
+   "station": null,
+   "pagerank": 0.00484
+  },
+  {
+   "id": "cause_low_battery",
+   "label": "Low battery",
+   "zh": "",
+   "group": "Message detail",
+   "cls": "Cause",
+   "attrs": {},
+   "station": null,
+   "pagerank": 0.00295
+  },
+  {
+   "id": "cause_no_return_record",
+   "label": "No return record for the last rental",
+   "zh": "",
+   "group": "Message detail",
+   "cls": "Cause",
+   "attrs": {},
+   "station": null,
+   "pagerank": 0.00269
+  },
+  {
+   "id": "cause_not_pulled_in_time",
+   "label": "Bike not pulled out within 30 seconds",
+   "zh": "",
+   "group": "Message detail",
+   "cls": "Cause",
+   "attrs": {},
+   "station": null,
+   "pagerank": 0.00297
+  },
+  {
+   "id": "cause_re_rent_same_station",
+   "label": "Renting again at the same station",
+   "zh": "",
+   "group": "Message detail",
+   "cls": "Cause",
+   "attrs": {},
+   "station": null,
+   "pagerank": 0.00297
+  },
+  {
+   "id": "cause_unpaid_previous_fee",
+   "label": "Unpaid earlier fee",
+   "zh": "",
+   "group": "Message detail",
+   "cls": "Cause",
+   "attrs": {},
+   "station": null,
+   "pagerank": 0.00297
+  },
+  {
+   "id": "ceremonial_stand",
+   "label": "Ceremonial Stand",
+   "zh": "司令台",
+   "group": "Facility",
+   "cls": "SportsFacility",
+   "attrs": {
+    "To nearest station (m)": "111",
+    "To nearest gate (m)": "154"
+   },
+   "station": "station_500101024",
+   "pagerank": 0.00383
+  },
+  {
+   "id": "customer_service_taipei",
+   "label": "YouBike customer service (Taipei)",
+   "zh": "",
+   "group": "Message detail",
+   "cls": "ServiceChannel",
+   "attrs": {},
+   "station": null,
+   "pagerank": 0.00852
+  },
+  {
+   "id": "dorm1",
+   "label": "1st Student Dormitory",
+   "zh": "第一學生宿舍",
+   "group": "Building",
+   "cls": "Dormitory",
+   "attrs": {
+    "Map no.": "26",
+    "To nearest station (m)": "175",
+    "To nearest gate (m)": "45"
+   },
+   "station": "station_500101028",
+   "pagerank": 0.00284
+  },
+  {
+   "id": "dorm2",
+   "label": "2nd Student Dormitory",
+   "zh": "第二學生宿舍",
+   "group": "Building",
+   "cls": "Dormitory",
+   "attrs": {
+    "Map no.": "27",
+    "To nearest station (m)": "73",
+    "To nearest gate (m)": "40"
+   },
+   "station": "station_500101027",
+   "pagerank": 0.00403
+  },
+  {
+   "id": "dorm3",
+   "label": "3rd Student Dormitory",
+   "zh": "第三學生宿舍",
+   "group": "Building",
+   "cls": "Dormitory",
+   "attrs": {
+    "Map no.": "28",
+    "To nearest station (m)": "109",
+    "To nearest gate (m)": "74"
+   },
+   "station": "station_500101027",
+   "pagerank": 0.00286
+  },
+  {
+   "id": "dorm_area",
+   "label": "Student dormitory area",
+   "zh": "學生宿舍區",
+   "group": "Building",
+   "cls": "Dormitory",
+   "attrs": {
+    "To nearest station (m)": "125",
+    "To nearest gate (m)": "90"
+   },
+   "station": "station_500101027",
+   "pagerank": 0.00286
+  },
+  {
+   "id": "e1",
+   "label": "Engineering Building 1",
+   "zh": "工程一館",
+   "group": "Building",
+   "cls": "AcademicBuilding",
+   "attrs": {
+    "Code": "E1",
+    "Map no.": "8",
+    "To nearest station (m)": "157",
+    "To nearest gate (m)": "92"
+   },
+   "station": "station_500101024",
+   "pagerank": 0.00629
+  },
+  {
+   "id": "e2",
+   "label": "Engineering Building 2",
+   "zh": "工程二館",
+   "group": "Building",
+   "cls": "AcademicBuilding",
+   "attrs": {
+    "Code": "E2",
+    "Map no.": "9",
+    "To nearest station (m)": "109",
+    "To nearest gate (m)": "132"
+   },
+   "station": "station_500101025",
+   "pagerank": 0.00542
+  },
+  {
+   "id": "ee",
+   "label": "EE Building",
+   "zh": "電資館",
+   "group": "Building",
+   "cls": "AcademicBuilding",
+   "attrs": {
+    "Code": "EE",
+    "Map no.": "11",
+    "To nearest station (m)": "25",
+    "To nearest gate (m)": "55"
+   },
+   "station": "station_500101027",
+   "pagerank": 0.00759
+  },
+  {
+   "id": "ext_0",
+   "label": "AUDITORIUM",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Building",
+   "attrs": {
+    "Extracted as": "BUILDING"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_1",
+   "label": "ADMINISTRATION BUILDING",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Building",
+   "attrs": {
+    "Extracted as": "BUILDING"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_10",
+   "label": "ACCOUNTING OFFICE",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "AdministrativeUnit",
+   "attrs": {
+    "Extracted as": "OFFICE"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_100",
+   "label": "GRADUATE INSTITUTE OF ELECTRO-OPTICAL ENGINEERING",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "FACILITY"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_101",
+   "label": "SECOND ACADEMIC BUILDING",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Building",
+   "attrs": {
+    "Extracted as": "BUILDING"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_102",
+   "label": "T2 CAFETERIA",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "FACILITY"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_103",
+   "label": "TAIPEI MUNICIPAL MINZU JUNIOR HIGH SCHOOL",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Building",
+   "attrs": {
+    "Extracted as": "BUILDING"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_104",
+   "label": "RESEARCH BUILDING",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Building",
+   "attrs": {
+    "Extracted as": "BUILDING"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_105",
+   "label": "T1",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Building",
+   "attrs": {
+    "Extracted as": "BUILDING"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_107",
+   "label": "COLLEGE OF DESIGN",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "FACILITY"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_108",
+   "label": "DEPARTMENT OF ARCHITECTURE",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "AcademicUnit",
+   "attrs": {
+    "Extracted as": "DEPARTMENT"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_109",
+   "label": "DEPARTMENT OF DESIGN",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "AcademicUnit",
+   "attrs": {
+    "Extracted as": "DEPARTMENT"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_11",
+   "label": "PERSONNEL OFFICE",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "AdministrativeUnit",
+   "attrs": {
+    "Extracted as": "OFFICE"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_110",
+   "label": "COMPUTER CENTER",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "FACILITY"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_111",
+   "label": "RB-101 CONFERENCE ROOM",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "FACILITY"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_112",
+   "label": "RB-102 INTERNATIONAL CONFERENCE ROOM",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "FACILITY"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_113",
+   "label": "RB-105 LECTURE HALL",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "FACILITY"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_114",
+   "label": "FOURTH ACADEMIC BUILDING",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Building",
+   "attrs": {
+    "Extracted as": "BUILDING"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_115",
+   "label": "COLLEGE OF LIBERAL ARTS AND SOCIAL SCIENCES",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "AcademicUnit",
+   "attrs": {
+    "Extracted as": "DEPARTMENT"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_116",
+   "label": "DEPARTMENT OF APPLIED FOREIGN LANGUAGES",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "AcademicUnit",
+   "attrs": {
+    "Extracted as": "DEPARTMENT"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_117",
+   "label": "GRADUATE INSTITUTE OF DIGITAL LEARNING AND EDUCATION",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "FACILITY"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_118",
+   "label": "DEPARTMENT OF HUMANITIES AND SOCIAL SCIENCES",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "AcademicUnit",
+   "attrs": {
+    "Extracted as": "DEPARTMENT"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_119",
+   "label": "TEACHER EDUCATION CENTER",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "FACILITY"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_12",
+   "label": "OFFICE OF ACADEMIC AFFAIRS",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "AdministrativeUnit",
+   "attrs": {
+    "Extracted as": "OFFICE"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_120",
+   "label": "DEPARTMENT OF COMPUTER SCIENCE AND INFORMATION ENGINEERING",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "AcademicUnit",
+   "attrs": {
+    "Extracted as": "DEPARTMENT"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_121",
+   "label": "TENNIS COURT",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "LANDMARK"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_122",
+   "label": "RB",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Building",
+   "attrs": {
+    "Extracted as": "BUILDING"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_123",
+   "label": "TR BUILDING",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Building",
+   "attrs": {
+    "Extracted as": "BUILDING"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_124",
+   "label": "COLLEGE OF APPLIED SCIENCES",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "AcademicUnit",
+   "attrs": {
+    "Extracted as": "DEPARTMENT"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_125",
+   "label": "GRADUATE INSTITUTE OF APPLIED SCIENCE AND TECHNOLOGY",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "AcademicUnit",
+   "attrs": {
+    "Extracted as": "DEPARTMENT"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_126",
+   "label": "GRADUATE INSTITUTE OF BIOMEDICAL ENGINEERING",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "AcademicUnit",
+   "attrs": {
+    "Extracted as": "DEPARTMENT"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_127",
+   "label": "GRADUATE INSTITUTE OF PATENT",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "AcademicUnit",
+   "attrs": {
+    "Extracted as": "DEPARTMENT"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_128",
+   "label": "BACHELOR'S PROGRAM OF APPLIED SCIENCE AND TECHNOLOGY",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "AcademicUnit",
+   "attrs": {
+    "Extracted as": "PROGRAM"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_129",
+   "label": "INTER-DISCIPLINARY BACHELOR'S PROGRAM",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "AcademicUnit",
+   "attrs": {
+    "Extracted as": "PROGRAM"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_13",
+   "label": "OFFICE OF GENERAL AFFAIRS",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "AdministrativeUnit",
+   "attrs": {
+    "Extracted as": "OFFICE"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_130",
+   "label": "GRADUATE INSTITUTE OF TECHNOLOGY MANAGEMENT",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "AcademicUnit",
+   "attrs": {
+    "Extracted as": "DEPARTMENT"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_132",
+   "label": "LANE 155 PARKING LOT",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "PARKING"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_133",
+   "label": "NTU VETERINARY HOSPITAL",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Building",
+   "attrs": {
+    "Extracted as": "BUILDING"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_135",
+   "label": "INDUSTRY-ACADEMY INNOVATION COLLEGE",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "FACILITY"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_136",
+   "label": "TAIWAN HIGH SPEED 3D PRINTING RESEARCH CENTER",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "FACILITY"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_14",
+   "label": "UNIVERSITY ARCHIVES",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "FACILITY"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_143",
+   "label": "T2 BUILDING",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Building",
+   "attrs": {
+    "Extracted as": "BUILDING"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_144",
+   "label": "E2 BUILDING",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Building",
+   "attrs": {
+    "Extracted as": "BUILDING"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_145",
+   "label": "TAIWAN TECH INDUSTRY 4.0 IMPLEMENTATION CENTER",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "FACILITY"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_146",
+   "label": "GONG GUAN ELEMENTARY SCHOOL",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "LANDMARK"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_147",
+   "label": "MILITARY BASE",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Building",
+   "attrs": {
+    "Extracted as": "BUILDING"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_148",
+   "label": "TAIWAN POWER COMPANY TAIBEI BRANCH",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Building",
+   "attrs": {
+    "Extracted as": "BUILDING"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_15",
+   "label": "STUDENT ACTIVITY CENTER",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Building",
+   "attrs": {
+    "Extracted as": "BUILDING"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_150",
+   "label": "2ND STUDENT DORMITORY",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Building",
+   "attrs": {
+    "Extracted as": "BUILDING"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_151",
+   "label": "3RD FACULTY DORMITORY",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Building",
+   "attrs": {
+    "Extracted as": "BUILDING"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_152",
+   "label": "GRADUATE STUDENT PARKING LOT",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "PARKING"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_153",
+   "label": "NTUST BACK GATE",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "YOBIKE_STATION"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_154",
+   "label": "YOUBIKE2.0_GONGGUAN PARK",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "YOBIKE_STATION"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_155",
+   "label": "YOUBIKE2.0_NTU CANCER CENTER",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "YOBIKE_STATION"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_157",
+   "label": "YOUBIKE2.0_NTUST_MAIN_GATE",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "YOBIKE_STATION"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_159",
+   "label": "IA",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Building",
+   "attrs": {
+    "Extracted as": "BUILDING"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_16",
+   "label": "OFFICE OF STUDENT AFFAIRS",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "AdministrativeUnit",
+   "attrs": {
+    "Extracted as": "OFFICE"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_160",
+   "label": "TR",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Building",
+   "attrs": {
+    "Extracted as": "BUILDING"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_161",
+   "label": "MINZU JUNIOR HIGH SCHOOL",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "LANDMARK"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_167",
+   "label": "IB",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Building",
+   "attrs": {
+    "Extracted as": "BUILDING"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_168",
+   "label": "YOUBIKE2.0_NTUST_SIDE_GATE",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "YOBIKE_STATION"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_169",
+   "label": "MAIN_GATE",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Building",
+   "attrs": {
+    "Extracted as": "BUILDING"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_17",
+   "label": "INDIGENOUS STUDENTS RESOURCE CENTER",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "FACILITY"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_170",
+   "label": "ATHLETIC_FIELD",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "LANDMARK"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_171",
+   "label": "AD",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "LANDMARK"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_172",
+   "label": "SHUTTLE_STOP_TO_NTU_AND_NTNU",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "BusStop",
+   "attrs": {
+    "Extracted as": "BUS_STOP"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_173",
+   "label": "E1",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "ROAD"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_174",
+   "label": "T4",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "ROAD"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_175",
+   "label": "1ST STUDENT DORMITORY",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Building",
+   "attrs": {
+    "Extracted as": "DORMITORY"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_176",
+   "label": "3RD STUDENT DORMITORY",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Building",
+   "attrs": {
+    "Extracted as": "DORMITORY"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_177",
+   "label": "1ST FACULTY DORMITORY",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Building",
+   "attrs": {
+    "Extracted as": "DORMITORY"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_178",
+   "label": "2ND FACULTY DORMITORY",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Building",
+   "attrs": {
+    "Extracted as": "DORMITORY"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_179",
+   "label": "INTERNATIONAL HOUSE 1",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Building",
+   "attrs": {
+    "Extracted as": "BUILDING"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_18",
+   "label": "GYMNASIUM",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Building",
+   "attrs": {
+    "Extracted as": "BUILDING"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_181",
+   "label": "T3 BUILDING",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Building",
+   "attrs": {
+    "Extracted as": "BUILDING"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_182",
+   "label": "YOUBIKE",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "SERVICE"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_19",
+   "label": "E1 BUILDING",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Building",
+   "attrs": {
+    "Extracted as": "BUILDING"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_2",
+   "label": "MAIN GATE",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "GATE"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_20",
+   "label": "SECOND CAFETERIA",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "FACILITY"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_21",
+   "label": "POST OFFICE",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "FACILITY"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_22",
+   "label": "FIRST CAFETERIA",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "FACILITY"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_23",
+   "label": "VOLLEYBALL COURT",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "LANDMARK"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_24",
+   "label": "PHYSICAL EDUCATION OFFICE",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "AdministrativeUnit",
+   "attrs": {
+    "Extracted as": "OFFICE"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_247",
+   "label": "YOUBIKE_2_0",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "SERVICE"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_25",
+   "label": "HEALTH CENTER",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "FACILITY"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_269",
+   "label": "YOUBIKE SERVICE",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "SERVICE"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_27",
+   "label": "SWIMMING POOL",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "LANDMARK"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_28",
+   "label": "IA BUILDING",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Building",
+   "attrs": {
+    "Extracted as": "BUILDING"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_287",
+   "label": "BACK GATE (HAOYANG SIDE)",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "GATE"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_288",
+   "label": "BACK GATE (DORMITORY SIDE)",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "GATE"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_289",
+   "label": "UNDERGROUND PARKING ENTRANCE",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "PARKING"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_29",
+   "label": "INTERNATIONAL BUILDING",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Building",
+   "attrs": {
+    "Extracted as": "BUILDING"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_290",
+   "label": "E2",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Building",
+   "attrs": {
+    "Extracted as": "BUILDING"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_291",
+   "label": "T3",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Building",
+   "attrs": {
+    "Extracted as": "BUILDING"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_292",
+   "label": "SECOND STUDENT DORMITORY",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Building",
+   "attrs": {
+    "Extracted as": "BUILDING"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_293",
+   "label": "FIRST STUDENT DORMITORY",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Building",
+   "attrs": {
+    "Extracted as": "BUILDING"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_298",
+   "label": "SCOOTER PARKING (KEELUNG ROAD FRONT)",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "PARKING"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_299",
+   "label": "GO STATION",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "FACILITY"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_3",
+   "label": "LIBRARY",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Building",
+   "attrs": {
+    "Extracted as": "BUILDING"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_300",
+   "label": "SHUTTLE BUS STOP TO HUAXIA CAMPUSES",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "BusStop",
+   "attrs": {
+    "Extracted as": "BUS_STOP"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_301",
+   "label": "SECURITY POST (MAIN GATE)",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "SECURITY_POST"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_302",
+   "label": "SHUTTLE BUS STOP TO NTU AND NTNU",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "BusStop",
+   "attrs": {
+    "Extracted as": "BUS_STOP"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_303",
+   "label": "CAR PARKING (LANE 41 SIDE)",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "PARKING"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_304",
+   "label": "UNDERGROUND PARKING",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "FACILITY"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_307",
+   "label": "SECURITY POST (LANE 155 PARKING LOT)",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "SECURITY_POST"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_308",
+   "label": "SECURITY POST (LANE 41 SIDE)",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "SECURITY_POST"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_311",
+   "label": "CEREMONIAL STAND",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "FACILITY"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_312",
+   "label": "BASKETBALL COURT",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "FACILITY"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_313",
+   "label": "NTUST(MAIN GATE) STATION",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "YOUBIKE_STATION"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_314",
+   "label": "DAAN DISTRICT",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "District",
+   "attrs": {
+    "Extracted as": "DISTRICT"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_315",
+   "label": "NTUST(SIDE GATE) STATION",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "YOUBIKE_STATION"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_317",
+   "label": "TAIWAN POWER COMPANY TAIPEI BRANCH",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "LANDMARK"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_318",
+   "label": "GONGGUAN PARK STATION",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "YOUBIKE_STATION"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_32",
+   "label": "UNDERGROUND CAR PARK",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "PARKING"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_321",
+   "label": "NTUST(BACK GATE) STATION",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "YOUBIKE_STATION"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_323",
+   "label": "NTU CANCER CENTER STATION",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "YOUBIKE_STATION"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_324",
+   "label": "NTU CAMPUS",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "District",
+   "attrs": {
+    "Extracted as": "DISTRICT"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_325",
+   "label": "NTU ENVIRONMENT RESEARCH BUILDING STATION",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "YOUBIKE_STATION"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_326",
+   "label": "DAAN DIST.",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "District",
+   "attrs": {
+    "Extracted as": "DISTRICT"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_329",
+   "label": "NTU YONGLIN BIOMEDICAL ENGINEERING HALL STATION",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "YOUBIKE_STATION"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_331",
+   "label": "NTU 1ST MEN'S DORM STATION",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "YOUBIKE_STATION"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_332",
+   "label": "NTU 6TH MEN'S DORM STATION",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "YOUBIKE_STATION"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_333",
+   "label": "NTU VETERINARY HOSPITAL STATION",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "YOUBIKE_STATION"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_335",
+   "label": "KEELUNG RD. & CHANGXING ST. INTERSECTION STATION",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "YOUBIKE_STATION"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_337",
+   "label": "ALY. 19, LN. 113, SEC. 4, ROOSEVELT RD. STATION",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "YOUBIKE_STATION"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_340",
+   "label": "NTU DIST",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "District",
+   "attrs": {
+    "Extracted as": "DISTRICT"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_342",
+   "label": "NTU PARKING LOT (MOTORCYCLE) STATION",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "YOUBIKE_STATION"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_344",
+   "label": "NTU GONGGUAN CAR PARK (NORTHWEST) STATION",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "YOUBIKE_STATION"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_345",
+   "label": "NTU TEACHING AND RESEARCH BUILDING (NORTH) STATION",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "YOUBIKE_STATION"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_347",
+   "label": "NTU BLDG.1 COLLEGE OF MANAGEMENT STATION",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "YOUBIKE_STATION"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_36",
+   "label": "OFFICE OF RESEARCH & DEVELOPMENT",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "AdministrativeUnit",
+   "attrs": {
+    "Extracted as": "OFFICE"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_37",
+   "label": "OFFICE OF INTERNATIONAL AFFAIRS",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "AdministrativeUnit",
+   "attrs": {
+    "Extracted as": "OFFICE"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_38",
+   "label": "OFFICE OF ENVIRONMENTAL AND SAFETY",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "AdministrativeUnit",
+   "attrs": {
+    "Extracted as": "OFFICE"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_39",
+   "label": "UPTP PROJECT OFFICE",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "AdministrativeUnit",
+   "attrs": {
+    "Extracted as": "OFFICE"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_4",
+   "label": "RB BUILDING",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Building",
+   "attrs": {
+    "Extracted as": "BUILDING"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_40",
+   "label": "CONTINUING EDUCATION CENTER",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "FACILITY"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_41",
+   "label": "LANGUAGE CENTER",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "FACILITY"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_42",
+   "label": "CENTER FOR TEACHING AND LEARNING DEVELOPMENT",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "FACILITY"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_43",
+   "label": "GENERAL ACADEMIC AFFAIRS DIVISION",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "AcademicUnit",
+   "attrs": {
+    "Extracted as": "DEPARTMENT"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_44",
+   "label": "STUDENT LEARNING CENTER LEARNING DISCUSSION ROOMS",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "FACILITY"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_45",
+   "label": "GRADUATE INSTITUTE OF FINANCE",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "FACILITY"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_46",
+   "label": "GRADUATE INSTITUTE OF COLOR AND ILLUMINATION TECHNOLOGY",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "FACILITY"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_48",
+   "label": "IB EXHIBITION AREA A AND B",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "FACILITY"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_49",
+   "label": "THIRD ACADEMIC BUILDING",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Building",
+   "attrs": {
+    "Extracted as": "BUILDING"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_5",
+   "label": "IB BUILDING",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Building",
+   "attrs": {
+    "Extracted as": "BUILDING"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_50",
+   "label": "PROPERTY MANAGEMENT DIVISION",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "AcademicUnit",
+   "attrs": {
+    "Extracted as": "DEPARTMENT"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_51",
+   "label": "DOCUMENTATION DIVISION",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "AcademicUnit",
+   "attrs": {
+    "Extracted as": "DEPARTMENT"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_53",
+   "label": "INTERNATIONAL HOUSE 2",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Building",
+   "attrs": {
+    "Extracted as": "BUILDING"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_54",
+   "label": "DORMITORY-SIDE BACK GATE",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "GATE"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_55",
+   "label": "IA CAFETERIA",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "FACILITY"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_56",
+   "label": "NTU CANCER CENTER",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "LANDMARK"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_57",
+   "label": "ADVANCED MEMBRANE MATERIALS RESEARCH CENTER",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "FACILITY"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_58",
+   "label": "IGS & NTUST AI GAME RESEARCH CENTER",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "FACILITY"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_59",
+   "label": "DIGITAL DEVELOPMENT RESEARCH CENTER",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "FACILITY"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_6",
+   "label": "T4 BUILDING",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Building",
+   "attrs": {
+    "Extracted as": "BUILDING"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_60",
+   "label": "TAIWAN TECH ALUMNI ASSOCIATION",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "FACILITY"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_61",
+   "label": "OFFICE OF INDUSTRY-ACADEMY COLLABORATION",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "AdministrativeUnit",
+   "attrs": {
+    "Extracted as": "OFFICE"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_62",
+   "label": "BUSINESS INCUBATOR CENTER",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "FACILITY"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_63",
+   "label": "ENTERPRISE SERVICE CENTER",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "FACILITY"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_64",
+   "label": "INTELLECTUAL PROPERTY AND TECHNOLOGY TRANSFER CENTER",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "FACILITY"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_65",
+   "label": "TAIWAN TECH GLORIA",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "FACILITY"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_66",
+   "label": "WIRELESS COMMUNICATION AND ELECTROMAGNETIC COMPATIBILITY RESEARCH CENTER",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "FACILITY"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_67",
+   "label": "CENTER FOR IOT INNOVATION",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "FACILITY"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_68",
+   "label": "CENTER FOR GENERAL EDUCATION",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "FACILITY"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_69",
+   "label": "TAIWAN INFORMATION SECURITY CENTER",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "FACILITY"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_7",
+   "label": "OFFICE OF THE PRESIDENT",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "AdministrativeUnit",
+   "attrs": {
+    "Extracted as": "OFFICE"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_70",
+   "label": "CENTER FOR SUSTAINABILITY DEVELOPMENT AND INSTITUTIONAL RESEARCH",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "FACILITY"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_71",
+   "label": "FIRST ACADEMIC BUILDING",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Building",
+   "attrs": {
+    "Extracted as": "BUILDING"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_72",
+   "label": "ATHLETIC FIELD",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "LANDMARK"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_73",
+   "label": "COLLEGE OF ENGINEERING",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "AcademicUnit",
+   "attrs": {
+    "Extracted as": "DEPARTMENT"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_74",
+   "label": "GRADUATE INSTITUTE OF AUTOMATION AND CONTROL",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "FACILITY"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_75",
+   "label": "ENGINEERING BUILDING 1",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Building",
+   "attrs": {
+    "Extracted as": "BUILDING"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_76",
+   "label": "DEPARTMENT OF MECHANICAL ENGINEERING",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "AcademicUnit",
+   "attrs": {
+    "Extracted as": "DEPARTMENT"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_77",
+   "label": "DEPARTMENT OF MATERIALS SCIENCE AND ENGINEERING",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "AcademicUnit",
+   "attrs": {
+    "Extracted as": "DEPARTMENT"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_79",
+   "label": "ENGINEERING BUILDING 2",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Building",
+   "attrs": {
+    "Extracted as": "BUILDING"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_8",
+   "label": "OFFICE OF THE EXECUTIVE VICE PRESIDENT",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "AdministrativeUnit",
+   "attrs": {
+    "Extracted as": "OFFICE"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_80",
+   "label": "DEPARTMENT OF CHEMICAL ENGINEERING",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "AcademicUnit",
+   "attrs": {
+    "Extracted as": "DEPARTMENT"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_83",
+   "label": "AD BUILDING",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Building",
+   "attrs": {
+    "Extracted as": "BUILDING"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_86",
+   "label": "MANAGEMENT BUILDING",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Building",
+   "attrs": {
+    "Extracted as": "BUILDING"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_87",
+   "label": "COLLEGE OF MANAGEMENT",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "AcademicUnit",
+   "attrs": {
+    "Extracted as": "DEPARTMENT"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_88",
+   "label": "DEPARTMENT OF INDUSTRIAL MANAGEMENT",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "AcademicUnit",
+   "attrs": {
+    "Extracted as": "DEPARTMENT"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_89",
+   "label": "DEPARTMENT OF BUSINESS ADMINISTRATION",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "AcademicUnit",
+   "attrs": {
+    "Extracted as": "DEPARTMENT"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_9",
+   "label": "SECRETARIAL OFFICE",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "AdministrativeUnit",
+   "attrs": {
+    "Extracted as": "OFFICE"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_90",
+   "label": "DEPARTMENT OF INFORMATION MANAGEMENT",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "AcademicUnit",
+   "attrs": {
+    "Extracted as": "DEPARTMENT"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_91",
+   "label": "GRADUATE INSTITUTE OF MANAGEMENT",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "FACILITY"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_93",
+   "label": "T2",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Building",
+   "attrs": {
+    "Extracted as": "BUILDING"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_94",
+   "label": "EE",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Building",
+   "attrs": {
+    "Extracted as": "BUILDING"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_95",
+   "label": "EE BUILDING",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Building",
+   "attrs": {
+    "Extracted as": "BUILDING"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_96",
+   "label": "HAOYANG EXPERIMENTAL BUILDING",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Building",
+   "attrs": {
+    "Extracted as": "BUILDING"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_97",
+   "label": "BACK GATE",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "Entity",
+   "attrs": {
+    "Extracted as": "GATE"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_98",
+   "label": "DEPARTMENT OF ELECTRONIC ENGINEERING",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "AcademicUnit",
+   "attrs": {
+    "Extracted as": "DEPARTMENT"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "ext_99",
+   "label": "DEPARTMENT OF ELECTRICAL ENGINEERING",
+   "zh": "",
+   "group": "Extracted name (GraphRAG)",
+   "cls": "AcademicUnit",
+   "attrs": {
+    "Extracted as": "DEPARTMENT"
+   },
+   "station": null,
+   "pagerank": 0.0
+  },
+  {
+   "id": "fdorm1",
+   "label": "1st Faculty Dormitory",
+   "zh": "職務一舍",
+   "group": "Building",
+   "cls": "Dormitory",
+   "attrs": {
+    "Map no.": "29",
+    "To nearest station (m)": "89",
+    "To nearest gate (m)": "55"
+   },
+   "station": "station_500101027",
+   "pagerank": 0.00286
+  },
+  {
+   "id": "fdorm2",
+   "label": "2nd Faculty Dormitory",
+   "zh": "職務二舍",
+   "group": "Building",
+   "cls": "Dormitory",
+   "attrs": {
+    "Map no.": "30",
+    "To nearest station (m)": "54",
+    "To nearest gate (m)": "27"
+   },
+   "station": "station_500101027",
+   "pagerank": 0.00286
+  },
+  {
+   "id": "fdorm3",
+   "label": "3rd Faculty Dormitory",
+   "zh": "職務三舍",
+   "group": "Building",
+   "cls": "Dormitory",
+   "attrs": {
+    "Map no.": "31",
+    "To nearest station (m)": "28",
+    "To nearest gate (m)": "35"
+   },
+   "station": "station_500101027",
+   "pagerank": 0.00286
+  },
+  {
+   "id": "gate_back",
+   "label": "Back Gate (Haoyang side)",
+   "zh": "後門",
+   "group": "Gate",
+   "cls": "Gate",
+   "attrs": {
+    "To nearest station (m)": "36"
+   },
+   "station": "station_500101027",
+   "pagerank": 0.02088
+  },
+  {
+   "id": "gate_back_dorm",
+   "label": "Back Gate (dormitory side)",
+   "zh": "後門（宿舍側）",
+   "group": "Gate",
+   "cls": "Gate",
+   "attrs": {
+    "To nearest station (m)": "130"
+   },
+   "station": "station_500101028",
+   "pagerank": 0.02859
+  },
+  {
+   "id": "gate_main",
+   "label": "Main Gate",
+   "zh": "大門",
+   "group": "Gate",
+   "cls": "Gate",
+   "attrs": {
+    "To nearest station (m)": "119"
+   },
+   "station": "station_500101024",
+   "pagerank": 0.01949
+  },
+  {
+   "id": "go_station",
+   "label": "GO Station",
+   "zh": "GoStation 換電站",
+   "group": "Facility",
+   "cls": "ServiceFacility",
+   "attrs": {
+    "To nearest station (m)": "11",
+    "To nearest gate (m)": "46"
+   },
+   "station": "station_500101027",
+   "pagerank": 0.00391
+  },
+  {
+   "id": "gongguan_es",
+   "label": "Gong Guan Elementary School",
+   "zh": "公館國小",
+   "group": "Landmark",
+   "cls": "NeighbourPlace",
+   "attrs": {},
+   "station": null,
+   "pagerank": 0.00078
+  },
+  {
+   "id": "grad_parking",
+   "label": "Graduate Student Parking Lot",
+   "zh": "碩博士停車場",
+   "group": "Facility",
+   "cls": "ParkingFacility",
+   "attrs": {
+    "Map no.": "25",
+    "To nearest station (m)": "60",
+    "To nearest gate (m)": "153"
+   },
+   "station": "station_500101026",
+   "pagerank": 0.00318
+  },
+  {
+   "id": "gym",
+   "label": "Gymnasium",
+   "zh": "體育館",
+   "group": "Building",
+   "cls": "SportsFacility",
+   "attrs": {
+    "Map no.": "3",
+    "To nearest station (m)": "47",
+    "To nearest gate (m)": "95"
+   },
+   "station": "station_500101028",
+   "pagerank": 0.00648
+  },
+  {
+   "id": "haoyang",
+   "label": "Haoyang Experimental Building",
+   "zh": "浩揚實驗大樓",
+   "group": "Building",
+   "cls": "AcademicBuilding",
+   "attrs": {
+    "Map no.": "16",
+    "To nearest station (m)": "18",
+    "To nearest gate (m)": "20"
+   },
+   "station": "station_500101027",
+   "pagerank": 0.00642
+  },
+  {
+   "id": "ia",
+   "label": "IA Building",
+   "zh": "醫揚大樓",
+   "group": "Building",
+   "cls": "AdministrationBuilding",
+   "attrs": {
+    "Code": "IA",
+    "Map no.": "6",
+    "To nearest station (m)": "45",
+    "To nearest gate (m)": "141"
+   },
+   "station": "station_500101028",
+   "pagerank": 0.02462
+  },
+  {
+   "id": "ib",
+   "label": "International Building",
+   "zh": "國際大樓",
+   "group": "Building",
+   "cls": "AdministrationBuilding",
+   "attrs": {
+    "Code": "IB",
+    "Map no.": "4",
+    "To nearest station (m)": "56",
+    "To nearest gate (m)": "76"
+   },
+   "station": "station_500101025",
+   "pagerank": 0.02351
+  },
+  {
+   "id": "ih1",
+   "label": "International House 1",
+   "zh": "國際會館一館",
+   "group": "Building",
+   "cls": "Dormitory",
+   "attrs": {
+    "Map no.": "32",
+    "To nearest station (m)": "142",
+    "To nearest gate (m)": "78"
+   },
+   "station": "station_500101027",
+   "pagerank": 0.00283
+  },
+  {
+   "id": "ih2",
+   "label": "International House 2",
+   "zh": "國際會館二館",
+   "group": "Building",
+   "cls": "Dormitory",
+   "attrs": {
+    "Map no.": "33",
+    "To nearest station (m)": "91",
+    "To nearest gate (m)": "40"
+   },
+   "station": "station_500101028",
+   "pagerank": 0.00284
+  },
+  {
+   "id": "industry40",
+   "label": "Taiwan Tech Industry 4.0 Implementation Center",
+   "zh": "工業4.0中心",
+   "group": "Building",
+   "cls": "ResearchBuilding",
+   "attrs": {
+    "To nearest station (m)": "17",
+    "To nearest gate (m)": "143"
+   },
+   "station": "station_500101026",
+   "pagerank": 0.00318
+  },
+  {
+   "id": "library",
+   "label": "Library",
+   "zh": "圖書館",
+   "group": "Building",
+   "cls": "PublicBuilding",
+   "attrs": {
+    "Map no.": "17",
+    "To nearest station (m)": "75",
+    "To nearest gate (m)": "70"
+   },
+   "station": "station_500101024",
+   "pagerank": 0.00378
+  },
+  {
+   "id": "ma",
+   "label": "Management Building",
+   "zh": "管理大樓",
+   "group": "Building",
+   "cls": "AcademicBuilding",
+   "attrs": {
+    "Code": "MA",
+    "Map no.": "10",
+    "To nearest station (m)": "72",
+    "To nearest gate (m)": "79"
+   },
+   "station": "station_500101027",
+   "pagerank": 0.0101
+  },
+  {
+   "id": "military_base",
+   "label": "Military Base",
+   "zh": "軍營",
+   "group": "Landmark",
+   "cls": "NeighbourPlace",
+   "attrs": {},
+   "station": null,
+   "pagerank": 0.00078
+  },
+  {
+   "id": "minzu_jhs",
+   "label": "Taipei Municipal Minzu Junior High School",
+   "zh": "民族國中",
+   "group": "Landmark",
+   "cls": "NeighbourPlace",
+   "attrs": {},
+   "station": null,
+   "pagerank": 0.00078
+  },
+  {
+   "id": "msg_balance_insufficient_rent",
+   "label": "Balance insufficient",
+   "zh": "餘額不足",
+   "group": "Screen message",
+   "cls": "ScreenMessage",
+   "attrs": {},
+   "station": null,
+   "pagerank": 0.00469
+  },
+  {
+   "id": "msg_balance_insufficient_return",
+   "label": "Balance insufficient (when returning)",
+   "zh": "餘額不足",
+   "group": "Screen message",
+   "cls": "ScreenMessage",
+   "attrs": {},
+   "station": null,
+   "pagerank": 0.00487
+  },
+  {
+   "id": "msg_card_in_use",
+   "label": "IC card in use",
+   "zh": "卡片借車中",
+   "group": "Screen message",
+   "cls": "ScreenMessage",
+   "attrs": {},
+   "station": null,
+   "pagerank": 0.00673
+  },
+  {
+   "id": "msg_card_locked",
+   "label": "IC card locked",
+   "zh": "卡片已鎖定",
+   "group": "Screen message",
+   "cls": "ScreenMessage",
+   "attrs": {},
+   "station": null,
+   "pagerank": 0.00673
+  },
+  {
+   "id": "msg_card_not_registered",
+   "label": "Card not registered",
+   "zh": "卡片未註冊",
+   "group": "Screen message",
+   "cls": "ScreenMessage",
+   "attrs": {},
+   "station": null,
+   "pagerank": 0.00516
+  },
+  {
+   "id": "msg_out_of_service",
+   "label": "Out of service",
+   "zh": "本車暫停服務",
+   "group": "Screen message",
+   "cls": "ScreenMessage",
+   "attrs": {},
+   "station": null,
+   "pagerank": 0.00764
+  },
+  {
+   "id": "msg_previous_charge",
+   "label": "Previous charge NT$x, balance NT$y",
+   "zh": "補扣N元 餘額N元",
+   "group": "Screen message",
+   "cls": "ScreenMessage",
+   "attrs": {},
+   "station": null,
+   "pagerank": 0.00516
+  },
+  {
+   "id": "msg_rental_limit",
+   "label": "Rental limit",
+   "zh": "續借限制中",
+   "group": "Screen message",
+   "cls": "ScreenMessage",
+   "attrs": {},
+   "station": null,
+   "pagerank": 0.00516
+  },
+  {
+   "id": "msg_tap_again",
+   "label": "Tap the IC card again",
+   "zh": "重新靠卡",
+   "group": "Screen message",
+   "cls": "ScreenMessage",
+   "attrs": {},
+   "station": null,
+   "pagerank": 0.00701
+  },
+  {
+   "id": "msg_timeout",
+   "label": "Timeout",
+   "zh": "超時未取車",
+   "group": "Screen message",
+   "cls": "ScreenMessage",
+   "attrs": {},
+   "station": null,
+   "pagerank": 0.00516
+  },
+  {
+   "id": "msg_unlock_card",
+   "label": "Unlock with the original IC card",
+   "zh": "用借車卡片解鎖",
+   "group": "Screen message",
+   "cls": "ScreenMessage",
+   "attrs": {},
+   "station": null,
+   "pagerank": 0.00694
+  },
+  {
+   "id": "msg_unlock_phone",
+   "label": "Unlock with the original phone",
+   "zh": "用借車手機解鎖",
+   "group": "Screen message",
+   "cls": "ScreenMessage",
+   "attrs": {},
+   "station": null,
+   "pagerank": 0.00694
+  },
+  {
+   "id": "msg_wrong_card",
+   "label": "Wrong card payment",
+   "zh": "錯卡扣款",
+   "group": "Screen message",
+   "cls": "ScreenMessage",
+   "attrs": {},
+   "station": null,
+   "pagerank": 0.00545
+  },
+  {
+   "id": "ntu_cancer",
+   "label": "NTU Cancer Center",
+   "zh": "臺大醫院癌症醫療中心",
+   "group": "Landmark",
+   "cls": "NeighbourPlace",
+   "attrs": {},
+   "station": null,
+   "pagerank": 0.00193
+  },
+  {
+   "id": "ntu_vet",
+   "label": "NTU Veterinary Hospital",
+   "zh": "臺大動物醫院",
+   "group": "Landmark",
+   "cls": "NeighbourPlace",
+   "attrs": {},
+   "station": null,
+   "pagerank": 0.00078
+  },
+  {
+   "id": "op_rental",
+   "label": "Rental",
+   "zh": "租車",
+   "group": "Message detail",
+   "cls": "Operation",
+   "attrs": {},
+   "station": null,
+   "pagerank": 0.01949
+  },
+  {
+   "id": "op_return",
+   "label": "Return",
+   "zh": "還車",
+   "group": "Message detail",
+   "cls": "Operation",
+   "attrs": {},
+   "station": null,
+   "pagerank": 0.00715
+  },
+  {
+   "id": "op_temporary_parking",
+   "label": "Temporary parking",
+   "zh": "臨時停車",
+   "group": "Message detail",
+   "cls": "Operation",
+   "attrs": {},
+   "station": null,
+   "pagerank": 0.00471
+  },
+  {
+   "id": "parking_entrance",
+   "label": "Underground Parking Entrance",
+   "zh": "地下停車場入口",
+   "group": "Facility",
+   "cls": "ParkingFacility",
+   "attrs": {
+    "To nearest station (m)": "74",
+    "To nearest gate (m)": "147"
+   },
+   "station": "station_500101025",
+   "pagerank": 0.00285
+  },
+  {
+   "id": "parking_ln155",
+   "label": "Lane 155 Parking Lot",
+   "zh": "停車場（研揚大樓旁）",
+   "group": "Facility",
+   "cls": "ParkingFacility",
+   "attrs": {
+    "To nearest station (m)": "87",
+    "To nearest gate (m)": "162"
+   },
+   "station": "station_500101028",
+   "pagerank": 0.00393
+  },
+  {
+   "id": "pool",
+   "label": "Swimming Pool",
+   "zh": "游泳池",
+   "group": "Facility",
+   "cls": "SportsFacility",
+   "attrs": {
+    "Map no.": "19",
+    "To nearest station (m)": "48",
+    "To nearest gate (m)": "83"
+   },
+   "station": "station_500101028",
+   "pagerank": 0.00462
+  },
+  {
+   "id": "post",
+   "label": "Post Office",
+   "zh": "郵局",
+   "group": "Building",
+   "cls": "PublicBuilding",
+   "attrs": {
+    "Map no.": "21",
+    "To nearest station (m)": "136",
+    "To nearest gate (m)": "84"
+   },
+   "station": "station_500101024",
+   "pagerank": 0.00382
+  },
+  {
+   "id": "rb",
+   "label": "Research Building",
+   "zh": "綜合研究大樓",
+   "group": "Building",
+   "cls": "AcademicBuilding",
+   "attrs": {
+    "Code": "RB",
+    "Map no.": "13",
+    "To nearest station (m)": "46",
+    "To nearest gate (m)": "89"
+   },
+   "station": "station_500101024",
+   "pagerank": 0.00848
+  },
+  {
+   "id": "recycling",
+   "label": "Recycling Field",
+   "zh": "資源回收場",
+   "group": "Facility",
+   "cls": "ServiceFacility",
+   "attrs": {
+    "To nearest station (m)": "61",
+    "To nearest gate (m)": "84"
+   },
+   "station": "station_500101028",
+   "pagerank": 0.00284
+  },
+  {
+   "id": "s",
+   "label": "Student Activity Center",
+   "zh": "學生活動中心",
+   "group": "Building",
+   "cls": "AdministrationBuilding",
+   "attrs": {
+    "Code": "S",
+    "Map no.": "2",
+    "To nearest station (m)": "111",
+    "To nearest gate (m)": "65"
+   },
+   "station": "station_500101028",
+   "pagerank": 0.00536
+  },
+  {
+   "id": "scooter_back",
+   "label": "Scooter Parking (Back Gate)",
+   "zh": "機車停車（後門）",
+   "group": "Facility",
+   "cls": "ParkingFacility",
+   "attrs": {
+    "To nearest station (m)": "27",
+    "To nearest gate (m)": "63"
+   },
+   "station": "station_500101027",
+   "pagerank": 0.00391
+  },
+  {
+   "id": "scooter_front",
+   "label": "Scooter Parking (Keelung Road front)",
+   "zh": "機車停車（基隆路）",
+   "group": "Facility",
+   "cls": "ParkingFacility",
+   "attrs": {
+    "To nearest station (m)": "46",
+    "To nearest gate (m)": "75"
+   },
+   "station": "station_500101024",
+   "pagerank": 0.00374
+  },
+  {
+   "id": "security_ln155",
+   "label": "Security Post (Lane 155 parking lot)",
+   "zh": "警衛室（研揚停車場）",
+   "group": "Facility",
+   "cls": "SecurityPost",
+   "attrs": {
+    "To nearest station (m)": "80",
+    "To nearest gate (m)": "164"
+   },
+   "station": "station_500101028",
+   "pagerank": 0.00393
+  },
+  {
+   "id": "security_ln41",
+   "label": "Security Post (Lane 41 side)",
+   "zh": "警衛室（41巷側）",
+   "group": "Facility",
+   "cls": "SecurityPost",
+   "attrs": {
+    "To nearest station (m)": "84",
+    "To nearest gate (m)": "146"
+   },
+   "station": "station_500101025",
+   "pagerank": 0.00285
+  },
+  {
+   "id": "security_main",
+   "label": "Security Post (Main Gate)",
+   "zh": "警衛室（大門）",
+   "group": "Facility",
+   "cls": "SecurityPost",
+   "attrs": {
+    "To nearest station (m)": "100",
+    "To nearest gate (m)": "20"
+   },
+   "station": "station_500101024",
+   "pagerank": 0.00376
+  },
+  {
+   "id": "shuttle_3u",
+   "label": "Shuttle Bus Stop to NTU and NTNU",
+   "zh": "三校接駁車",
+   "group": "Other place",
+   "cls": "BusStop",
+   "attrs": {
+    "To nearest station (m)": "59",
+    "To nearest gate (m)": "146"
+   },
+   "station": "station_500101025",
+   "pagerank": 0.00285
+  },
+  {
+   "id": "shuttle_huaxia",
+   "label": "Shuttle Bus Stop to Huaxia Campus",
+   "zh": "華夏校區交通接駁車",
+   "group": "Other place",
+   "cls": "BusStop",
+   "attrs": {
+    "To nearest station (m)": "92",
+    "To nearest gate (m)": "35"
+   },
+   "station": "station_500101024",
+   "pagerank": 0.00378
+  },
+  {
+   "id": "station_500101024",
+   "label": "NTUST(Main Gate)",
+   "zh": "臺灣科技大學正門",
+   "group": "YouBike station",
+   "cls": "YouBikeStation",
+   "attrs": {
+    "Station no.": "500101024"
+   },
+   "station": "station_500101024",
+   "pagerank": 0.03443
+  },
+  {
+   "id": "station_500101025",
+   "label": "NTUST(Side Gate)",
+   "zh": "臺灣科技大學側門",
+   "group": "YouBike station",
+   "cls": "YouBikeStation",
+   "attrs": {
+    "Station no.": "500101025"
+   },
+   "station": "station_500101025",
+   "pagerank": 0.03465
+  },
+  {
+   "id": "station_500101026",
+   "label": "Gongguan Park",
+   "zh": "公館公園",
+   "group": "YouBike station",
+   "cls": "YouBikeStation",
+   "attrs": {
+    "Station no.": "500101026"
+   },
+   "station": "station_500101026",
+   "pagerank": 0.00638
+  },
+  {
+   "id": "station_500101027",
+   "label": "NTUST(Back Gate)",
+   "zh": "臺灣科技大學後門",
+   "group": "YouBike station",
+   "cls": "YouBikeStation",
+   "attrs": {
+    "Station no.": "500101027"
+   },
+   "station": "station_500101027",
+   "pagerank": 0.03025
+  },
+  {
+   "id": "station_500101028",
+   "label": "NTU Cancer Center",
+   "zh": "臺大醫學院附設癌醫中心",
+   "group": "YouBike station",
+   "cls": "YouBikeStation",
+   "attrs": {
+    "Station no.": "500101028"
+   },
+   "station": "station_500101028",
+   "pagerank": 0.04416
+  },
+  {
+   "id": "station_500101029",
+   "label": "NTU Environment Research Building",
+   "zh": "臺大環研大樓",
+   "group": "YouBike station",
+   "cls": "YouBikeStation",
+   "attrs": {
+    "Station no.": "500101029"
+   },
+   "station": "station_500101029",
+   "pagerank": 0.0018
+  },
+  {
+   "id": "station_500101030",
+   "label": "NTU Yonglin Biomedical Engineering Hall",
+   "zh": "臺大永齡生醫工程館",
+   "group": "YouBike station",
+   "cls": "YouBikeStation",
+   "attrs": {
+    "Station no.": "500101030"
+   },
+   "station": "station_500101030",
+   "pagerank": 0.00209
+  },
+  {
+   "id": "station_500101032",
+   "label": "NTU 1st Men's Dorm",
+   "zh": "臺大男一舍前",
+   "group": "YouBike station",
+   "cls": "YouBikeStation",
+   "attrs": {
+    "Station no.": "500101032"
+   },
+   "station": "station_500101032",
+   "pagerank": 0.00189
+  },
+  {
+   "id": "station_500101033",
+   "label": "NTU 6th Men's Dorm",
+   "zh": "臺大男六舍前",
+   "group": "YouBike station",
+   "cls": "YouBikeStation",
+   "attrs": {
+    "Station no.": "500101033"
+   },
+   "station": "station_500101033",
+   "pagerank": 0.00189
+  },
+  {
+   "id": "station_500101034",
+   "label": "NTU Veterinary Hospital",
+   "zh": "臺大動物醫院前",
+   "group": "YouBike station",
+   "cls": "YouBikeStation",
+   "attrs": {
+    "Station no.": "500101034"
+   },
+   "station": "station_500101034",
+   "pagerank": 0.01286
+  },
+  {
+   "id": "station_500101193",
+   "label": "Keelung Rd. & Changxing St. Intersection",
+   "zh": "基隆長興路口",
+   "group": "YouBike station",
+   "cls": "YouBikeStation",
+   "attrs": {
+    "Station no.": "500101193"
+   },
+   "station": "station_500101193",
+   "pagerank": 0.00198
+  },
+  {
+   "id": "station_500101219",
+   "label": "Aly. 19， Ln. 113， Sec. 4， Roosevelt Rd.",
+   "zh": "羅斯福路四段113巷19弄口",
+   "group": "YouBike station",
+   "cls": "YouBikeStation",
+   "attrs": {
+    "Station no.": "500101219"
+   },
+   "station": "station_500101219",
+   "pagerank": 0.00217
+  },
+  {
+   "id": "station_500119044",
+   "label": "NTU Courtesy House(Southeast)",
+   "zh": "臺大禮賢樓東南側",
+   "group": "YouBike station",
+   "cls": "YouBikeStation",
+   "attrs": {
+    "Station no.": "500119044"
+   },
+   "station": "station_500119044",
+   "pagerank": 0.00196
+  },
+  {
+   "id": "station_500119051",
+   "label": "NTU Parking lot(Motorcycle)",
+   "zh": "臺大立體機車停車場",
+   "group": "YouBike station",
+   "cls": "YouBikeStation",
+   "attrs": {
+    "Station no.": "500119051"
+   },
+   "station": "station_500119051",
+   "pagerank": 0.00198
+  },
+  {
+   "id": "station_500119062",
+   "label": "NTU Gongguan Car Park (Northwest)",
+   "zh": "臺大公館停車場西北側",
+   "group": "YouBike station",
+   "cls": "YouBikeStation",
+   "attrs": {
+    "Station no.": "500119062"
+   },
+   "station": "station_500119062",
+   "pagerank": 0.00196
+  },
+  {
+   "id": "station_500119081",
+   "label": "NTU Teaching and Research Building(North)",
+   "zh": "臺大教研館北側",
+   "group": "YouBike station",
+   "cls": "YouBikeStation",
+   "attrs": {
+    "Station no.": "500119081"
+   },
+   "station": "station_500119081",
+   "pagerank": 0.00196
+  },
+  {
+   "id": "station_500119092",
+   "label": "NTU Bldg.1 College of Management",
+   "zh": "臺大管理學院一館",
+   "group": "YouBike station",
+   "cls": "YouBikeStation",
+   "attrs": {
+    "Station no.": "500119092"
+   },
+   "station": "station_500119092",
+   "pagerank": 0.00196
+  },
+  {
+   "id": "t1",
+   "label": "First Academic Building",
+   "zh": "第一教學大樓",
+   "group": "Building",
+   "cls": "AcademicBuilding",
+   "attrs": {
+    "Code": "T1",
+    "Map no.": "7",
+    "To nearest station (m)": "53",
+    "To nearest gate (m)": "144"
+   },
+   "station": "station_500101024",
+   "pagerank": 0.00612
+  },
+  {
+   "id": "t2",
+   "label": "Second Academic Building",
+   "zh": "第二教學大樓",
+   "group": "Building",
+   "cls": "AcademicBuilding",
+   "attrs": {
+    "Code": "T2",
+    "Map no.": "12",
+    "To nearest station (m)": "80",
+    "To nearest gate (m)": "109"
+   },
+   "station": "station_500101026",
+   "pagerank": 0.00653
+  },
+  {
+   "id": "t3",
+   "label": "Third Academic Building",
+   "zh": "第三教學大樓",
+   "group": "Building",
+   "cls": "AdministrationBuilding",
+   "attrs": {
+    "Code": "T3",
+    "Map no.": "5",
+    "To nearest station (m)": "122",
+    "To nearest gate (m)": "18"
+   },
+   "station": "station_500101028",
+   "pagerank": 0.00536
+  },
+  {
+   "id": "t4",
+   "label": "Fourth Academic Building",
+   "zh": "第四教學大樓",
+   "group": "Building",
+   "cls": "AcademicBuilding",
+   "attrs": {
+    "Code": "T4",
+    "Map no.": "14",
+    "To nearest station (m)": "91",
+    "To nearest gate (m)": "131"
+   },
+   "station": "station_500101024",
+   "pagerank": 0.01091
+  },
+  {
+   "id": "taipower",
+   "label": "Taiwan Power Company Taipei Branch",
+   "zh": "臺電臺北市區營業處",
+   "group": "Landmark",
+   "cls": "NeighbourPlace",
+   "attrs": {},
+   "station": null,
+   "pagerank": 0.00078
+  },
+  {
+   "id": "tennis",
+   "label": "Tennis Court",
+   "zh": "網球場",
+   "group": "Facility",
+   "cls": "SportsFacility",
+   "attrs": {
+    "To nearest station (m)": "106",
+    "To nearest gate (m)": "133"
+   },
+   "station": "station_500101024",
+   "pagerank": 0.00382
+  },
+  {
+   "id": "tr",
+   "label": "TR Building",
+   "zh": "研揚大樓",
+   "group": "Building",
+   "cls": "AcademicBuilding",
+   "attrs": {
+    "Code": "TR",
+    "Map no.": "15",
+    "To nearest station (m)": "87",
+    "To nearest gate (m)": "191"
+   },
+   "station": "station_500101034",
+   "pagerank": 0.01835
+  },
+  {
+   "id": "unit_accounting_office",
+   "label": "Accounting Office",
+   "zh": "主計室",
+   "group": "Administrative unit",
+   "cls": "Office",
+   "attrs": {},
+   "station": "station_500101025",
+   "pagerank": 0.00296
+  },
+  {
+   "id": "unit_advanced_membrane_materials_research_center",
+   "label": "Advanced Membrane Materials Research Center",
+   "zh": "尖端薄膜材料研究中心",
+   "group": "Administrative unit",
+   "cls": "Center",
+   "attrs": {},
+   "station": "station_500101028",
+   "pagerank": 0.00293
+  },
+  {
+   "id": "unit_bachelor_s_program_of_applied_science_and_technology",
+   "label": "Bachelor's Program of Applied Science and Technology",
+   "zh": "應用科技學士學位學程",
+   "group": "Academic unit",
+   "cls": "Program",
+   "attrs": {},
+   "station": "station_500101034",
+   "pagerank": 0.0032
+  },
+  {
+   "id": "unit_business_incubator_center",
+   "label": "Business Incubator Center",
+   "zh": "創新育成中心",
+   "group": "Administrative unit",
+   "cls": "Center",
+   "attrs": {},
+   "station": "station_500101028",
+   "pagerank": 0.00293
+  },
+  {
+   "id": "unit_center_for_general_education",
+   "label": "Center for General Education",
+   "zh": "通識教育中心",
+   "group": "Administrative unit",
+   "cls": "Center",
+   "attrs": {},
+   "station": "station_500101028",
+   "pagerank": 0.00293
+  },
+  {
+   "id": "unit_center_for_iot_innovation",
+   "label": "Center for IoT Innovation",
+   "zh": "物聯網創新中心",
+   "group": "Administrative unit",
+   "cls": "Center",
+   "attrs": {},
+   "station": "station_500101028",
+   "pagerank": 0.00293
+  },
+  {
+   "id": "unit_center_for_sustainability_development_and_institutional_research",
+   "label": "Center for Sustainability Development and Institutional Research",
+   "zh": "永續發展與校務研究中心",
+   "group": "Administrative unit",
+   "cls": "Center",
+   "attrs": {},
+   "station": "station_500101028",
+   "pagerank": 0.00293
+  },
+  {
+   "id": "unit_center_for_teaching_and_learning_development",
+   "label": "Center for Teaching and Learning Development",
+   "zh": "教學發展中心",
+   "group": "Administrative unit",
+   "cls": "Center",
+   "attrs": {},
+   "station": "station_500101025",
+   "pagerank": 0.00305
+  },
+  {
+   "id": "unit_college_of_applied_sciences",
+   "label": "College of Applied Sciences",
+   "zh": "應用科技學院",
+   "group": "Academic unit",
+   "cls": "College",
+   "attrs": {},
+   "station": "station_500101034",
+   "pagerank": 0.0032
+  },
+  {
+   "id": "unit_college_of_design",
+   "label": "College of Design",
+   "zh": "設計學院",
+   "group": "Academic unit",
+   "cls": "College",
+   "attrs": {},
+   "station": "station_500101024",
+   "pagerank": 0.00279
+  },
+  {
+   "id": "unit_college_of_electrical_engineering_and_computer_science",
+   "label": "College of Electrical Engineering and Computer Science",
+   "zh": "電資學院",
+   "group": "Academic unit",
+   "cls": "College",
+   "attrs": {},
+   "station": "station_500101026",
+   "pagerank": 0.00353
+  },
+  {
+   "id": "unit_college_of_engineering",
+   "label": "College of Engineering",
+   "zh": "工程學院",
+   "group": "Academic unit",
+   "cls": "College",
+   "attrs": {},
+   "station": "station_500101024",
+   "pagerank": 0.0028
+  },
+  {
+   "id": "unit_college_of_liberal_arts_and_social_sciences",
+   "label": "College of Liberal Arts and Social Sciences",
+   "zh": "人文社會學院",
+   "group": "Academic unit",
+   "cls": "College",
+   "attrs": {},
+   "station": "station_500101024",
+   "pagerank": 0.00279
+  },
+  {
+   "id": "unit_college_of_management",
+   "label": "College of Management",
+   "zh": "管理學院",
+   "group": "Academic unit",
+   "cls": "College",
+   "attrs": {},
+   "station": "station_500101027",
+   "pagerank": 0.00289
+  },
+  {
+   "id": "unit_computer_center",
+   "label": "Computer Center",
+   "zh": "電子計算機中心",
+   "group": "Administrative unit",
+   "cls": "Center",
+   "attrs": {},
+   "station": "station_500101024",
+   "pagerank": 0.00279
+  },
+  {
+   "id": "unit_continuing_education_center",
+   "label": "Continuing Education Center",
+   "zh": "推廣教育中心",
+   "group": "Administrative unit",
+   "cls": "Center",
+   "attrs": {},
+   "station": "station_500101025",
+   "pagerank": 0.00305
+  },
+  {
+   "id": "unit_department_of_applied_foreign_languages",
+   "label": "Department of Applied Foreign Languages",
+   "zh": "應用外語系",
+   "group": "Academic unit",
+   "cls": "Department",
+   "attrs": {},
+   "station": "station_500101024",
+   "pagerank": 0.00279
+  },
+  {
+   "id": "unit_department_of_architecture",
+   "label": "Department of Architecture",
+   "zh": "建築系",
+   "group": "Academic unit",
+   "cls": "Department",
+   "attrs": {},
+   "station": "station_500101024",
+   "pagerank": 0.00279
+  },
+  {
+   "id": "unit_department_of_business_administration",
+   "label": "Department of Business Administration",
+   "zh": "企業管理系",
+   "group": "Academic unit",
+   "cls": "Department",
+   "attrs": {},
+   "station": "station_500101027",
+   "pagerank": 0.00289
+  },
+  {
+   "id": "unit_department_of_chemical_engineering",
+   "label": "Department of Chemical Engineering",
+   "zh": "化學工程系",
+   "group": "Academic unit",
+   "cls": "Department",
+   "attrs": {},
+   "station": "station_500101025",
+   "pagerank": 0.00303
+  },
+  {
+   "id": "unit_department_of_civil_and_construction_engineering",
+   "label": "Department of Civil and Construction Engineering",
+   "zh": "營建工程系",
+   "group": "Academic unit",
+   "cls": "Department",
+   "attrs": {},
+   "station": "station_500101025",
+   "pagerank": 0.00303
+  },
+  {
+   "id": "unit_department_of_computer_science_and_information_engineering",
+   "label": "Department of Computer Science and Information Engineering",
+   "zh": "資訊工程系",
+   "group": "Academic unit",
+   "cls": "Department",
+   "attrs": {},
+   "station": "station_500101024",
+   "pagerank": 0.00279
+  },
+  {
+   "id": "unit_department_of_design",
+   "label": "Department of Design",
+   "zh": "設計系",
+   "group": "Academic unit",
+   "cls": "Department",
+   "attrs": {},
+   "station": "station_500101024",
+   "pagerank": 0.00279
+  },
+  {
+   "id": "unit_department_of_electrical_engineering",
+   "label": "Department of Electrical Engineering",
+   "zh": "電機工程系",
+   "group": "Academic unit",
+   "cls": "Department",
+   "attrs": {},
+   "station": "station_500101027",
+   "pagerank": 0.00289
+  },
+  {
+   "id": "unit_department_of_electronic_engineering",
+   "label": "Department of Electronic Engineering",
+   "zh": "電子工程系",
+   "group": "Academic unit",
+   "cls": "Department",
+   "attrs": {},
+   "station": "station_500101027",
+   "pagerank": 0.00289
+  },
+  {
+   "id": "unit_department_of_humanities_and_social_sciences",
+   "label": "Department of Humanities and Social Sciences",
+   "zh": "人文社會學科",
+   "group": "Academic unit",
+   "cls": "Department",
+   "attrs": {},
+   "station": "station_500101024",
+   "pagerank": 0.00279
+  },
+  {
+   "id": "unit_department_of_industrial_management",
+   "label": "Department of Industrial Management",
+   "zh": "工業管理系",
+   "group": "Academic unit",
+   "cls": "Department",
+   "attrs": {},
+   "station": "station_500101027",
+   "pagerank": 0.00289
+  },
+  {
+   "id": "unit_department_of_information_management",
+   "label": "Department of Information Management",
+   "zh": "資訊管理系",
+   "group": "Academic unit",
+   "cls": "Department",
+   "attrs": {},
+   "station": "station_500101027",
+   "pagerank": 0.00289
+  },
+  {
+   "id": "unit_department_of_materials_science_and_engineering",
+   "label": "Department of Materials Science and Engineering",
+   "zh": "材料科學與工程系",
+   "group": "Academic unit",
+   "cls": "Department",
+   "attrs": {},
+   "station": "station_500101024",
+   "pagerank": 0.00283
+  },
+  {
+   "id": "unit_department_of_mechanical_engineering",
+   "label": "Department of Mechanical Engineering",
+   "zh": "機械工程系",
+   "group": "Academic unit",
+   "cls": "Department",
+   "attrs": {},
+   "station": "station_500101024",
+   "pagerank": 0.00283
+  },
+  {
+   "id": "unit_digital_development_research_center",
+   "label": "Digital Development Research Center",
+   "zh": "數位發展研究中心",
+   "group": "Administrative unit",
+   "cls": "Center",
+   "attrs": {},
+   "station": "station_500101028",
+   "pagerank": 0.00293
+  },
+  {
+   "id": "unit_documentation_division",
+   "label": "Documentation Division",
+   "zh": "總務處檔案室",
+   "group": "Administrative unit",
+   "cls": "Office",
+   "attrs": {},
+   "station": "station_500101028",
+   "pagerank": 0.00297
+  },
+  {
+   "id": "unit_enterprise_service_center",
+   "label": "Enterprise Service Center",
+   "zh": "企業服務中心",
+   "group": "Administrative unit",
+   "cls": "Center",
+   "attrs": {},
+   "station": "station_500101028",
+   "pagerank": 0.00293
+  },
+  {
+   "id": "unit_general_academic_affairs_division",
+   "label": "General Academic Affairs Division",
+   "zh": "教務處綜合業務組",
+   "group": "Administrative unit",
+   "cls": "Office",
+   "attrs": {},
+   "station": "station_500101025",
+   "pagerank": 0.00305
+  },
+  {
+   "id": "unit_graduate_institute_of_applied_science_and_technology",
+   "label": "Graduate Institute of Applied Science and Technology",
+   "zh": "應用科技研究所",
+   "group": "Academic unit",
+   "cls": "GraduateInstitute",
+   "attrs": {},
+   "station": "station_500101034",
+   "pagerank": 0.0032
+  },
+  {
+   "id": "unit_graduate_institute_of_automation_and_control",
+   "label": "Graduate Institute of Automation and Control",
+   "zh": "自動化及控制研究所",
+   "group": "Academic unit",
+   "cls": "GraduateInstitute",
+   "attrs": {},
+   "station": "station_500101024",
+   "pagerank": 0.0028
+  },
+  {
+   "id": "unit_graduate_institute_of_biomedical_engineering",
+   "label": "Graduate Institute of Biomedical Engineering",
+   "zh": "醫學工程研究所",
+   "group": "Academic unit",
+   "cls": "GraduateInstitute",
+   "attrs": {},
+   "station": "station_500101034",
+   "pagerank": 0.0032
+  },
+  {
+   "id": "unit_graduate_institute_of_color_and_illumination_technology",
+   "label": "Graduate Institute of Color and Illumination Technology",
+   "zh": "色彩與照明科技研究所",
+   "group": "Academic unit",
+   "cls": "GraduateInstitute",
+   "attrs": {},
+   "station": "station_500101025",
+   "pagerank": 0.00305
+  },
+  {
+   "id": "unit_graduate_institute_of_digital_learning_and_education",
+   "label": "Graduate Institute of Digital Learning and Education",
+   "zh": "數位學習與教育研究所",
+   "group": "Academic unit",
+   "cls": "GraduateInstitute",
+   "attrs": {},
+   "station": "station_500101024",
+   "pagerank": 0.00279
+  },
+  {
+   "id": "unit_graduate_institute_of_electro_optical_engineering",
+   "label": "Graduate Institute of Electro-Optical Engineering",
+   "zh": "光電工程研究所",
+   "group": "Academic unit",
+   "cls": "GraduateInstitute",
+   "attrs": {},
+   "station": "station_500101027",
+   "pagerank": 0.00289
+  },
+  {
+   "id": "unit_graduate_institute_of_finance",
+   "label": "Graduate Institute of Finance",
+   "zh": "財務金融研究所",
+   "group": "Academic unit",
+   "cls": "GraduateInstitute",
+   "attrs": {},
+   "station": "station_500101025",
+   "pagerank": 0.00305
+  },
+  {
+   "id": "unit_graduate_institute_of_management",
+   "label": "Graduate Institute of Management",
+   "zh": "管理研究所",
+   "group": "Academic unit",
+   "cls": "GraduateInstitute",
+   "attrs": {},
+   "station": "station_500101027",
+   "pagerank": 0.00289
+  },
+  {
+   "id": "unit_graduate_institute_of_patent",
+   "label": "Graduate Institute of Patent",
+   "zh": "專利研究所",
+   "group": "Academic unit",
+   "cls": "GraduateInstitute",
+   "attrs": {},
+   "station": "station_500101034",
+   "pagerank": 0.0032
+  },
+  {
+   "id": "unit_graduate_institute_of_technology_management",
+   "label": "Graduate Institute of Technology Management",
+   "zh": "科技管理研究所",
+   "group": "Academic unit",
+   "cls": "GraduateInstitute",
+   "attrs": {},
+   "station": "station_500101034",
+   "pagerank": 0.0032
+  },
+  {
+   "id": "unit_health_center",
+   "label": "Health Center",
+   "zh": "衛生保健組（健康中心）",
+   "group": "Administrative unit",
+   "cls": "Office",
+   "attrs": {},
+   "station": "station_500101028",
+   "pagerank": 0.00293
+  },
+  {
+   "id": "unit_hsinchu_campus_office",
+   "label": "Hsinchu Campus Office",
+   "zh": "新竹分部辦公室",
+   "group": "Administrative unit",
+   "cls": "Office",
+   "attrs": {},
+   "station": "station_500101034",
+   "pagerank": 0.0032
+  },
+  {
+   "id": "unit_ib_conference_rooms_ib101_ib201_ib202_ib301_ib302",
+   "label": "IB Conference Rooms (IB101, IB201, IB202, IB301, IB302)",
+   "zh": "國際大樓會議室",
+   "group": "Other place",
+   "cls": "Room",
+   "attrs": {},
+   "station": null,
+   "pagerank": 0.00078
+  },
+  {
+   "id": "unit_ib_exhibition_area_a_and_b",
+   "label": "IB Exhibition Area A and B",
+   "zh": "IB展覽會場A區/B區",
+   "group": "Other place",
+   "cls": "Room",
+   "attrs": {},
+   "station": null,
+   "pagerank": 0.00078
+  },
+  {
+   "id": "unit_igs_ntust_ai_game_research_center",
+   "label": "IGS & NTUST AI GAME Research Center",
+   "zh": "鈊象臺科AI遊戲研發中心",
+   "group": "Administrative unit",
+   "cls": "Center",
+   "attrs": {},
+   "station": "station_500101028",
+   "pagerank": 0.00293
+  },
+  {
+   "id": "unit_indigenous_students_resource_center",
+   "label": "Indigenous Students Resource Center",
+   "zh": "原住民族學生資源中心",
+   "group": "Administrative unit",
+   "cls": "Center",
+   "attrs": {},
+   "station": "station_500101028",
+   "pagerank": 0.00297
+  },
+  {
+   "id": "unit_industry_academia_innovation_college",
+   "label": "Industry-Academia Innovation College",
+   "zh": "產學創新學院",
+   "group": "Academic unit",
+   "cls": "College",
+   "attrs": {},
+   "station": "station_500101027",
+   "pagerank": 0.0029
+  },
+  {
+   "id": "unit_intellectual_property_and_technology_transfer_center",
+   "label": "Intellectual Property and Technology Transfer Center",
+   "zh": "智財技轉中心",
+   "group": "Administrative unit",
+   "cls": "Center",
+   "attrs": {},
+   "station": "station_500101028",
+   "pagerank": 0.00293
+  },
+  {
+   "id": "unit_inter_disciplinary_bachelor_s_program",
+   "label": "Inter-Disciplinary Bachelor's Program",
+   "zh": "不分系學士班",
+   "group": "Academic unit",
+   "cls": "Program",
+   "attrs": {},
+   "station": "station_500101034",
+   "pagerank": 0.0032
+  },
+  {
+   "id": "unit_language_center",
+   "label": "Language Center",
+   "zh": "語言中心",
+   "group": "Administrative unit",
+   "cls": "Center",
+   "attrs": {},
+   "station": "station_500101025",
+   "pagerank": 0.00305
+  },
+  {
+   "id": "unit_office_of_academic_affairs",
+   "label": "Office of Academic Affairs",
+   "zh": "教務處",
+   "group": "Administrative unit",
+   "cls": "Office",
+   "attrs": {},
+   "station": "station_500101025",
+   "pagerank": 0.00296
+  },
+  {
+   "id": "unit_office_of_environmental_and_safety",
+   "label": "Office of Environmental and Safety",
+   "zh": "環境保護暨安全衛生室",
+   "group": "Administrative unit",
+   "cls": "Office",
+   "attrs": {},
+   "station": "station_500101025",
+   "pagerank": 0.00305
+  },
+  {
+   "id": "unit_office_of_general_affairs",
+   "label": "Office of General Affairs",
+   "zh": "總務處",
+   "group": "Administrative unit",
+   "cls": "Office",
+   "attrs": {},
+   "station": "station_500101025",
+   "pagerank": 0.00296
+  },
+  {
+   "id": "unit_office_of_industry_academia_collaboration",
+   "label": "Office of Industry-Academia Collaboration",
+   "zh": "產學營運處",
+   "group": "Administrative unit",
+   "cls": "Office",
+   "attrs": {},
+   "station": "station_500101028",
+   "pagerank": 0.00293
+  },
+  {
+   "id": "unit_office_of_international_affairs",
+   "label": "Office of International Affairs",
+   "zh": "國際事務處",
+   "group": "Administrative unit",
+   "cls": "Office",
+   "attrs": {},
+   "station": "station_500101025",
+   "pagerank": 0.00305
+  },
+  {
+   "id": "unit_office_of_research_development",
+   "label": "Office of Research & Development",
+   "zh": "研究發展處",
+   "group": "Administrative unit",
+   "cls": "Office",
+   "attrs": {},
+   "station": "station_500101025",
+   "pagerank": 0.00305
+  },
+  {
+   "id": "unit_office_of_student_affairs",
+   "label": "Office of Student Affairs",
+   "zh": "學生事務處",
+   "group": "Administrative unit",
+   "cls": "Office",
+   "attrs": {},
+   "station": "station_500101028",
+   "pagerank": 0.00297
+  },
+  {
+   "id": "unit_office_of_the_executive_vice_president",
+   "label": "Office of the Executive Vice President",
+   "zh": "副校長室",
+   "group": "Administrative unit",
+   "cls": "Office",
+   "attrs": {},
+   "station": "station_500101025",
+   "pagerank": 0.00296
+  },
+  {
+   "id": "unit_office_of_the_president",
+   "label": "Office of the President",
+   "zh": "校長室",
+   "group": "Administrative unit",
+   "cls": "Office",
+   "attrs": {},
+   "station": "station_500101025",
+   "pagerank": 0.00296
+  },
+  {
+   "id": "unit_personnel_office",
+   "label": "Personnel Office",
+   "zh": "人事室",
+   "group": "Administrative unit",
+   "cls": "Office",
+   "attrs": {},
+   "station": "station_500101025",
+   "pagerank": 0.00296
+  },
+  {
+   "id": "unit_physical_education_office",
+   "label": "Physical Education Office",
+   "zh": "體育室",
+   "group": "Administrative unit",
+   "cls": "Office",
+   "attrs": {},
+   "station": "station_500101028",
+   "pagerank": 0.00293
+  },
+  {
+   "id": "unit_property_management_division",
+   "label": "Property Management Division",
+   "zh": "總務處保管組",
+   "group": "Administrative unit",
+   "cls": "Office",
+   "attrs": {},
+   "station": "station_500101028",
+   "pagerank": 0.00297
+  },
+  {
+   "id": "unit_rb_101_conference_room",
+   "label": "RB-101 Conference Room",
+   "zh": "RB101會議室",
+   "group": "Other place",
+   "cls": "Room",
+   "attrs": {},
+   "station": null,
+   "pagerank": 0.00078
+  },
+  {
+   "id": "unit_rb_102_international_conference_room",
+   "label": "RB-102 International Conference Room",
+   "zh": "國際會議廳",
+   "group": "Other place",
+   "cls": "Room",
+   "attrs": {},
+   "station": null,
+   "pagerank": 0.00078
+  },
+  {
+   "id": "unit_rb_105_lecture_hall",
+   "label": "RB-105 Lecture Hall",
+   "zh": "演講廳",
+   "group": "Other place",
+   "cls": "Room",
+   "attrs": {},
+   "station": null,
+   "pagerank": 0.00078
+  },
+  {
+   "id": "unit_secretarial_office",
+   "label": "Secretarial Office",
+   "zh": "秘書室",
+   "group": "Administrative unit",
+   "cls": "Office",
+   "attrs": {},
+   "station": "station_500101025",
+   "pagerank": 0.00296
+  },
+  {
+   "id": "unit_student_learning_center_learning_discussion_rooms",
+   "label": "Student Learning Center Learning Discussion Rooms",
+   "zh": "學生學習中心學習討論室",
+   "group": "Other place",
+   "cls": "Room",
+   "attrs": {},
+   "station": null,
+   "pagerank": 0.00078
+  },
+  {
+   "id": "unit_taiwan_high_speed_3d_printing_research_center",
+   "label": "Taiwan High Speed 3D Printing Research Center",
+   "zh": "臺灣高速3D列印研究中心",
+   "group": "Administrative unit",
+   "cls": "Center",
+   "attrs": {},
+   "station": "station_500101027",
+   "pagerank": 0.0029
+  },
+  {
+   "id": "unit_taiwan_information_security_center_twisc",
+   "label": "Taiwan Information Security Center (TWISC)",
+   "zh": "資通安全研究與教學中心",
+   "group": "Administrative unit",
+   "cls": "Center",
+   "attrs": {},
+   "station": "station_500101028",
+   "pagerank": 0.00293
+  },
+  {
+   "id": "unit_taiwan_tech_alumni_association",
+   "label": "Taiwan Tech Alumni Association",
+   "zh": "國立臺灣科技大學校友總會",
+   "group": "Administrative unit",
+   "cls": "Association",
+   "attrs": {},
+   "station": "station_500101028",
+   "pagerank": 0.00293
+  },
+  {
+   "id": "unit_taiwan_tech_gloria",
+   "label": "Taiwan Tech GLORIA",
+   "zh": "國際產學聯盟推動辦公室",
+   "group": "Administrative unit",
+   "cls": "Office",
+   "attrs": {},
+   "station": "station_500101028",
+   "pagerank": 0.00293
+  },
+  {
+   "id": "unit_teacher_education_center",
+   "label": "Teacher Education Center",
+   "zh": "師資培育中心",
+   "group": "Administrative unit",
+   "cls": "Center",
+   "attrs": {},
+   "station": "station_500101024",
+   "pagerank": 0.00279
+  },
+  {
+   "id": "unit_university_archives",
+   "label": "University Archives",
+   "zh": "校史室",
+   "group": "Administrative unit",
+   "cls": "Office",
+   "attrs": {},
+   "station": "station_500101025",
+   "pagerank": 0.00296
+  },
+  {
+   "id": "unit_uptp_project_office",
+   "label": "UPTP Project Office",
+   "zh": "臺巴科技大學專案辦公室",
+   "group": "Administrative unit",
+   "cls": "Office",
+   "attrs": {},
+   "station": "station_500101025",
+   "pagerank": 0.00305
+  },
+  {
+   "id": "unit_wireless_communication_and_electromagnetic_compatibility_research_center",
+   "label": "Wireless Communication and Electromagnetic Compatibility Research Center",
+   "zh": "無線通訊與電磁相容技術研發中心",
+   "group": "Administrative unit",
+   "cls": "Center",
+   "attrs": {},
+   "station": "station_500101028",
+   "pagerank": 0.00293
+  },
+  {
+   "id": "volleyball",
+   "label": "Volleyball Court",
+   "zh": "排球場",
+   "group": "Facility",
+   "cls": "SportsFacility",
+   "attrs": {
+    "To nearest station (m)": "84",
+    "To nearest gate (m)": "108"
+   },
+   "station": "station_500101028",
+   "pagerank": 0.0039
+  }
+ ],
+ "edges": [
+  {
+   "s": "unit_college_of_electrical_engineering_and_computer_science",
+   "p": "housedIn",
+   "o": "t2",
+   "kind": "data"
+  },
+  {
+   "s": "unit_department_of_civil_and_construction_engineering",
+   "p": "housedIn",
+   "o": "e2",
+   "kind": "data"
+  },
+  {
+   "s": "unit_department_of_chemical_engineering",
+   "p": "housedIn",
+   "o": "e2",
+   "kind": "data"
+  },
+  {
+   "s": "unit_hsinchu_campus_office",
+   "p": "housedIn",
+   "o": "tr",
+   "kind": "data"
+  },
+  {
+   "s": "unit_bachelor_s_program_of_applied_science_and_technology",
+   "p": "housedIn",
+   "o": "tr",
+   "kind": "data"
+  },
+  {
+   "s": "unit_college_of_applied_sciences",
+   "p": "housedIn",
+   "o": "tr",
+   "kind": "data"
+  },
+  {
+   "s": "unit_graduate_institute_of_applied_science_and_technology",
+   "p": "housedIn",
+   "o": "tr",
+   "kind": "data"
+  },
+  {
+   "s": "unit_graduate_institute_of_biomedical_engineering",
+   "p": "housedIn",
+   "o": "tr",
+   "kind": "data"
+  },
+  {
+   "s": "unit_graduate_institute_of_patent",
+   "p": "housedIn",
+   "o": "tr",
+   "kind": "data"
+  },
+  {
+   "s": "unit_graduate_institute_of_technology_management",
+   "p": "housedIn",
+   "o": "tr",
+   "kind": "data"
+  },
+  {
+   "s": "unit_inter_disciplinary_bachelor_s_program",
+   "p": "housedIn",
+   "o": "tr",
+   "kind": "data"
+  },
+  {
+   "s": "unit_accounting_office",
+   "p": "housedIn",
+   "o": "ad",
+   "kind": "data"
+  },
+  {
+   "s": "unit_office_of_academic_affairs",
+   "p": "housedIn",
+   "o": "ad",
+   "kind": "data"
+  },
+  {
+   "s": "unit_office_of_general_affairs",
+   "p": "housedIn",
+   "o": "ad",
+   "kind": "data"
+  },
+  {
+   "s": "unit_office_of_the_executive_vice_president",
+   "p": "housedIn",
+   "o": "ad",
+   "kind": "data"
+  },
+  {
+   "s": "unit_office_of_the_president",
+   "p": "housedIn",
+   "o": "ad",
+   "kind": "data"
+  },
+  {
+   "s": "unit_personnel_office",
+   "p": "housedIn",
+   "o": "ad",
+   "kind": "data"
+  },
+  {
+   "s": "unit_secretarial_office",
+   "p": "housedIn",
+   "o": "ad",
+   "kind": "data"
+  },
+  {
+   "s": "unit_university_archives",
+   "p": "housedIn",
+   "o": "ad",
+   "kind": "data"
+  },
+  {
+   "s": "unit_advanced_membrane_materials_research_center",
+   "p": "housedIn",
+   "o": "ia",
+   "kind": "data"
+  },
+  {
+   "s": "unit_business_incubator_center",
+   "p": "housedIn",
+   "o": "ia",
+   "kind": "data"
+  },
+  {
+   "s": "unit_center_for_general_education",
+   "p": "housedIn",
+   "o": "ia",
+   "kind": "data"
+  },
+  {
+   "s": "unit_center_for_iot_innovation",
+   "p": "housedIn",
+   "o": "ia",
+   "kind": "data"
+  },
+  {
+   "s": "unit_center_for_sustainability_development_and_institutional_research",
+   "p": "housedIn",
+   "o": "ia",
+   "kind": "data"
+  },
+  {
+   "s": "unit_digital_development_research_center",
+   "p": "housedIn",
+   "o": "ia",
+   "kind": "data"
+  },
+  {
+   "s": "unit_enterprise_service_center",
+   "p": "housedIn",
+   "o": "ia",
+   "kind": "data"
+  },
+  {
+   "s": "unit_igs_ntust_ai_game_research_center",
+   "p": "housedIn",
+   "o": "ia",
+   "kind": "data"
+  },
+  {
+   "s": "unit_intellectual_property_and_technology_transfer_center",
+   "p": "housedIn",
+   "o": "ia",
+   "kind": "data"
+  },
+  {
+   "s": "unit_office_of_industry_academia_collaboration",
+   "p": "housedIn",
+   "o": "ia",
+   "kind": "data"
+  },
+  {
+   "s": "unit_taiwan_information_security_center_twisc",
+   "p": "housedIn",
+   "o": "ia",
+   "kind": "data"
+  },
+  {
+   "s": "unit_taiwan_tech_alumni_association",
+   "p": "housedIn",
+   "o": "ia",
+   "kind": "data"
+  },
+  {
+   "s": "unit_taiwan_tech_gloria",
+   "p": "housedIn",
+   "o": "ia",
+   "kind": "data"
+  },
+  {
+   "s": "unit_wireless_communication_and_electromagnetic_compatibility_research_center",
+   "p": "housedIn",
+   "o": "ia",
+   "kind": "data"
+  },
+  {
+   "s": "unit_center_for_teaching_and_learning_development",
+   "p": "housedIn",
+   "o": "ib",
+   "kind": "data"
+  },
+  {
+   "s": "unit_continuing_education_center",
+   "p": "housedIn",
+   "o": "ib",
+   "kind": "data"
+  },
+  {
+   "s": "unit_general_academic_affairs_division",
+   "p": "housedIn",
+   "o": "ib",
+   "kind": "data"
+  },
+  {
+   "s": "unit_graduate_institute_of_color_and_illumination_technology",
+   "p": "housedIn",
+   "o": "ib",
+   "kind": "data"
+  },
+  {
+   "s": "unit_graduate_institute_of_finance",
+   "p": "housedIn",
+   "o": "ib",
+   "kind": "data"
+  },
+  {
+   "s": "unit_language_center",
+   "p": "housedIn",
+   "o": "ib",
+   "kind": "data"
+  },
+  {
+   "s": "unit_office_of_environmental_and_safety",
+   "p": "housedIn",
+   "o": "ib",
+   "kind": "data"
+  },
+  {
+   "s": "unit_office_of_international_affairs",
+   "p": "housedIn",
+   "o": "ib",
+   "kind": "data"
+  },
+  {
+   "s": "unit_office_of_research_development",
+   "p": "housedIn",
+   "o": "ib",
+   "kind": "data"
+  },
+  {
+   "s": "unit_uptp_project_office",
+   "p": "housedIn",
+   "o": "ib",
+   "kind": "data"
+  },
+  {
+   "s": "unit_college_of_design",
+   "p": "housedIn",
+   "o": "rb",
+   "kind": "data"
+  },
+  {
+   "s": "unit_computer_center",
+   "p": "housedIn",
+   "o": "rb",
+   "kind": "data"
+  },
+  {
+   "s": "unit_department_of_architecture",
+   "p": "housedIn",
+   "o": "rb",
+   "kind": "data"
+  },
+  {
+   "s": "unit_department_of_design",
+   "p": "housedIn",
+   "o": "rb",
+   "kind": "data"
+  },
+  {
+   "s": "unit_college_of_engineering",
+   "p": "housedIn",
+   "o": "t1",
+   "kind": "data"
+  },
+  {
+   "s": "unit_graduate_institute_of_automation_and_control",
+   "p": "housedIn",
+   "o": "t1",
+   "kind": "data"
+  },
+  {
+   "s": "unit_college_of_liberal_arts_and_social_sciences",
+   "p": "housedIn",
+   "o": "t4",
+   "kind": "data"
+  },
+  {
+   "s": "unit_department_of_applied_foreign_languages",
+   "p": "housedIn",
+   "o": "t4",
+   "kind": "data"
+  },
+  {
+   "s": "unit_department_of_computer_science_and_information_engineering",
+   "p": "housedIn",
+   "o": "t4",
+   "kind": "data"
+  },
+  {
+   "s": "unit_department_of_humanities_and_social_sciences",
+   "p": "housedIn",
+   "o": "t4",
+   "kind": "data"
+  },
+  {
+   "s": "unit_graduate_institute_of_digital_learning_and_education",
+   "p": "housedIn",
+   "o": "t4",
+   "kind": "data"
+  },
+  {
+   "s": "unit_teacher_education_center",
+   "p": "housedIn",
+   "o": "t4",
+   "kind": "data"
+  },
+  {
+   "s": "unit_college_of_management",
+   "p": "housedIn",
+   "o": "ma",
+   "kind": "data"
+  },
+  {
+   "s": "unit_department_of_business_administration",
+   "p": "housedIn",
+   "o": "ma",
+   "kind": "data"
+  },
+  {
+   "s": "unit_department_of_industrial_management",
+   "p": "housedIn",
+   "o": "ma",
+   "kind": "data"
+  },
+  {
+   "s": "unit_department_of_information_management",
+   "p": "housedIn",
+   "o": "ma",
+   "kind": "data"
+  },
+  {
+   "s": "unit_graduate_institute_of_management",
+   "p": "housedIn",
+   "o": "ma",
+   "kind": "data"
+  },
+  {
+   "s": "unit_department_of_electrical_engineering",
+   "p": "housedIn",
+   "o": "ee",
+   "kind": "data"
+  },
+  {
+   "s": "unit_department_of_electronic_engineering",
+   "p": "housedIn",
+   "o": "ee",
+   "kind": "data"
+  },
+  {
+   "s": "unit_graduate_institute_of_electro_optical_engineering",
+   "p": "housedIn",
+   "o": "ee",
+   "kind": "data"
+  },
+  {
+   "s": "unit_department_of_materials_science_and_engineering",
+   "p": "housedIn",
+   "o": "e1",
+   "kind": "data"
+  },
+  {
+   "s": "unit_department_of_mechanical_engineering",
+   "p": "housedIn",
+   "o": "e1",
+   "kind": "data"
+  },
+  {
+   "s": "unit_documentation_division",
+   "p": "housedIn",
+   "o": "t3",
+   "kind": "data"
+  },
+  {
+   "s": "unit_property_management_division",
+   "p": "housedIn",
+   "o": "t3",
+   "kind": "data"
+  },
+  {
+   "s": "unit_health_center",
+   "p": "housedIn",
+   "o": "gym",
+   "kind": "data"
+  },
+  {
+   "s": "unit_physical_education_office",
+   "p": "housedIn",
+   "o": "gym",
+   "kind": "data"
+  },
+  {
+   "s": "unit_indigenous_students_resource_center",
+   "p": "housedIn",
+   "o": "s",
+   "kind": "data"
+  },
+  {
+   "s": "unit_office_of_student_affairs",
+   "p": "housedIn",
+   "o": "s",
+   "kind": "data"
+  },
+  {
+   "s": "unit_industry_academia_innovation_college",
+   "p": "housedIn",
+   "o": "haoyang",
+   "kind": "data"
+  },
+  {
+   "s": "unit_taiwan_high_speed_3d_printing_research_center",
+   "p": "housedIn",
+   "o": "haoyang",
+   "kind": "data"
+  },
+  {
+   "s": "dorm_area",
+   "p": "nearestStation",
+   "o": "station_500101027",
+   "kind": "data"
+  },
+  {
+   "s": "scooter_back",
+   "p": "nearestStation",
+   "o": "station_500101027",
+   "kind": "data"
+  },
+  {
+   "s": "caf_t2",
+   "p": "nearestStation",
+   "o": "station_500101027",
+   "kind": "data"
+  },
+  {
+   "s": "dorm3",
+   "p": "nearestStation",
+   "o": "station_500101027",
+   "kind": "data"
+  },
+  {
+   "s": "fdorm1",
+   "p": "nearestStation",
+   "o": "station_500101027",
+   "kind": "data"
+  },
+  {
+   "s": "fdorm2",
+   "p": "nearestStation",
+   "o": "station_500101027",
+   "kind": "data"
+  },
+  {
+   "s": "fdorm3",
+   "p": "nearestStation",
+   "o": "station_500101027",
+   "kind": "data"
+  },
+  {
+   "s": "ih1",
+   "p": "nearestStation",
+   "o": "station_500101027",
+   "kind": "data"
+  },
+  {
+   "s": "go_station",
+   "p": "nearestStation",
+   "o": "station_500101027",
+   "kind": "data"
+  },
+  {
+   "s": "unit_college_of_management",
+   "p": "nearestStation",
+   "o": "station_500101027",
+   "kind": "inferred"
+  },
+  {
+   "s": "unit_department_of_business_administration",
+   "p": "nearestStation",
+   "o": "station_500101027",
+   "kind": "inferred"
+  },
+  {
+   "s": "unit_department_of_electrical_engineering",
+   "p": "nearestStation",
+   "o": "station_500101027",
+   "kind": "inferred"
+  },
+  {
+   "s": "unit_department_of_electronic_engineering",
+   "p": "nearestStation",
+   "o": "station_500101027",
+   "kind": "inferred"
+  },
+  {
+   "s": "unit_department_of_industrial_management",
+   "p": "nearestStation",
+   "o": "station_500101027",
+   "kind": "inferred"
+  },
+  {
+   "s": "unit_department_of_information_management",
+   "p": "nearestStation",
+   "o": "station_500101027",
+   "kind": "inferred"
+  },
+  {
+   "s": "unit_graduate_institute_of_electro_optical_engineering",
+   "p": "nearestStation",
+   "o": "station_500101027",
+   "kind": "inferred"
+  },
+  {
+   "s": "unit_graduate_institute_of_management",
+   "p": "nearestStation",
+   "o": "station_500101027",
+   "kind": "inferred"
+  },
+  {
+   "s": "unit_industry_academia_innovation_college",
+   "p": "nearestStation",
+   "o": "station_500101027",
+   "kind": "inferred"
+  },
+  {
+   "s": "unit_taiwan_high_speed_3d_printing_research_center",
+   "p": "nearestStation",
+   "o": "station_500101027",
+   "kind": "inferred"
+  },
+  {
+   "s": "dorm2",
+   "p": "nearestStation",
+   "o": "station_500101027",
+   "kind": "data"
+  },
+  {
+   "s": "haoyang",
+   "p": "nearestStation",
+   "o": "station_500101027",
+   "kind": "data"
+  },
+  {
+   "s": "ee",
+   "p": "nearestStation",
+   "o": "station_500101027",
+   "kind": "data"
+  },
+  {
+   "s": "ma",
+   "p": "nearestStation",
+   "o": "station_500101027",
+   "kind": "data"
+  },
+  {
+   "s": "gate_back",
+   "p": "nearestStation",
+   "o": "station_500101027",
+   "kind": "data"
+  },
+  {
+   "s": "recycling",
+   "p": "nearestStation",
+   "o": "station_500101028",
+   "kind": "data"
+  },
+  {
+   "s": "caf2",
+   "p": "nearestStation",
+   "o": "station_500101028",
+   "kind": "data"
+  },
+  {
+   "s": "ih2",
+   "p": "nearestStation",
+   "o": "station_500101028",
+   "kind": "data"
+  },
+  {
+   "s": "basketball",
+   "p": "nearestStation",
+   "o": "station_500101028",
+   "kind": "data"
+  },
+  {
+   "s": "caf_ia",
+   "p": "nearestStation",
+   "o": "station_500101028",
+   "kind": "data"
+  },
+  {
+   "s": "parking_ln155",
+   "p": "nearestStation",
+   "o": "station_500101028",
+   "kind": "data"
+  },
+  {
+   "s": "pool",
+   "p": "nearestStation",
+   "o": "station_500101028",
+   "kind": "data"
+  },
+  {
+   "s": "security_ln155",
+   "p": "nearestStation",
+   "o": "station_500101028",
+   "kind": "data"
+  },
+  {
+   "s": "unit_advanced_membrane_materials_research_center",
+   "p": "nearestStation",
+   "o": "station_500101028",
+   "kind": "inferred"
+  },
+  {
+   "s": "unit_business_incubator_center",
+   "p": "nearestStation",
+   "o": "station_500101028",
+   "kind": "inferred"
+  },
+  {
+   "s": "unit_center_for_general_education",
+   "p": "nearestStation",
+   "o": "station_500101028",
+   "kind": "inferred"
+  },
+  {
+   "s": "unit_center_for_iot_innovation",
+   "p": "nearestStation",
+   "o": "station_500101028",
+   "kind": "inferred"
+  },
+  {
+   "s": "unit_center_for_sustainability_development_and_institutional_research",
+   "p": "nearestStation",
+   "o": "station_500101028",
+   "kind": "inferred"
+  },
+  {
+   "s": "unit_digital_development_research_center",
+   "p": "nearestStation",
+   "o": "station_500101028",
+   "kind": "inferred"
+  },
+  {
+   "s": "unit_documentation_division",
+   "p": "nearestStation",
+   "o": "station_500101028",
+   "kind": "inferred"
+  },
+  {
+   "s": "unit_enterprise_service_center",
+   "p": "nearestStation",
+   "o": "station_500101028",
+   "kind": "inferred"
+  },
+  {
+   "s": "unit_health_center",
+   "p": "nearestStation",
+   "o": "station_500101028",
+   "kind": "inferred"
+  },
+  {
+   "s": "unit_igs_ntust_ai_game_research_center",
+   "p": "nearestStation",
+   "o": "station_500101028",
+   "kind": "inferred"
+  },
+  {
+   "s": "unit_indigenous_students_resource_center",
+   "p": "nearestStation",
+   "o": "station_500101028",
+   "kind": "inferred"
+  },
+  {
+   "s": "unit_intellectual_property_and_technology_transfer_center",
+   "p": "nearestStation",
+   "o": "station_500101028",
+   "kind": "inferred"
+  },
+  {
+   "s": "unit_office_of_industry_academia_collaboration",
+   "p": "nearestStation",
+   "o": "station_500101028",
+   "kind": "inferred"
+  },
+  {
+   "s": "unit_office_of_student_affairs",
+   "p": "nearestStation",
+   "o": "station_500101028",
+   "kind": "inferred"
+  },
+  {
+   "s": "unit_physical_education_office",
+   "p": "nearestStation",
+   "o": "station_500101028",
+   "kind": "inferred"
+  },
+  {
+   "s": "unit_property_management_division",
+   "p": "nearestStation",
+   "o": "station_500101028",
+   "kind": "inferred"
+  },
+  {
+   "s": "unit_taiwan_information_security_center_twisc",
+   "p": "nearestStation",
+   "o": "station_500101028",
+   "kind": "inferred"
+  },
+  {
+   "s": "unit_taiwan_tech_alumni_association",
+   "p": "nearestStation",
+   "o": "station_500101028",
+   "kind": "inferred"
+  },
+  {
+   "s": "unit_taiwan_tech_gloria",
+   "p": "nearestStation",
+   "o": "station_500101028",
+   "kind": "inferred"
+  },
+  {
+   "s": "unit_wireless_communication_and_electromagnetic_compatibility_research_center",
+   "p": "nearestStation",
+   "o": "station_500101028",
+   "kind": "inferred"
+  },
+  {
+   "s": "volleyball",
+   "p": "nearestStation",
+   "o": "station_500101028",
+   "kind": "data"
+  },
+  {
+   "s": "dorm1",
+   "p": "nearestStation",
+   "o": "station_500101028",
+   "kind": "data"
+  },
+  {
+   "s": "s",
+   "p": "nearestStation",
+   "o": "station_500101028",
+   "kind": "data"
+  },
+  {
+   "s": "gym",
+   "p": "nearestStation",
+   "o": "station_500101028",
+   "kind": "data"
+  },
+  {
+   "s": "t3",
+   "p": "nearestStation",
+   "o": "station_500101028",
+   "kind": "data"
+  },
+  {
+   "s": "ia",
+   "p": "nearestStation",
+   "o": "station_500101028",
+   "kind": "data"
+  },
+  {
+   "s": "gate_back_dorm",
+   "p": "nearestStation",
+   "o": "station_500101028",
+   "kind": "data"
+  },
+  {
+   "s": "unit_college_of_electrical_engineering_and_computer_science",
+   "p": "nearestStation",
+   "o": "station_500101026",
+   "kind": "inferred"
+  },
+  {
+   "s": "grad_parking",
+   "p": "nearestStation",
+   "o": "station_500101026",
+   "kind": "data"
+  },
+  {
+   "s": "industry40",
+   "p": "nearestStation",
+   "o": "station_500101026",
+   "kind": "data"
+  },
+  {
+   "s": "t2",
+   "p": "nearestStation",
+   "o": "station_500101026",
+   "kind": "data"
+  },
+  {
+   "s": "unit_department_of_civil_and_construction_engineering",
+   "p": "nearestStation",
+   "o": "station_500101025",
+   "kind": "inferred"
+  },
+  {
+   "s": "car_parking_ln41",
+   "p": "nearestStation",
+   "o": "station_500101025",
+   "kind": "data"
+  },
+  {
+   "s": "security_ln41",
+   "p": "nearestStation",
+   "o": "station_500101025",
+   "kind": "data"
+  },
+  {
+   "s": "unit_accounting_office",
+   "p": "nearestStation",
+   "o": "station_500101025",
+   "kind": "inferred"
+  },
+  {
+   "s": "unit_center_for_teaching_and_learning_development",
+   "p": "nearestStation",
+   "o": "station_500101025",
+   "kind": "inferred"
+  },
+  {
+   "s": "unit_continuing_education_center",
+   "p": "nearestStation",
+   "o": "station_500101025",
+   "kind": "inferred"
+  },
+  {
+   "s": "unit_department_of_chemical_engineering",
+   "p": "nearestStation",
+   "o": "station_500101025",
+   "kind": "inferred"
+  },
+  {
+   "s": "unit_general_academic_affairs_division",
+   "p": "nearestStation",
+   "o": "station_500101025",
+   "kind": "inferred"
+  },
+  {
+   "s": "unit_graduate_institute_of_color_and_illumination_technology",
+   "p": "nearestStation",
+   "o": "station_500101025",
+   "kind": "inferred"
+  },
+  {
+   "s": "unit_graduate_institute_of_finance",
+   "p": "nearestStation",
+   "o": "station_500101025",
+   "kind": "inferred"
+  },
+  {
+   "s": "unit_language_center",
+   "p": "nearestStation",
+   "o": "station_500101025",
+   "kind": "inferred"
+  },
+  {
+   "s": "unit_office_of_academic_affairs",
+   "p": "nearestStation",
+   "o": "station_500101025",
+   "kind": "inferred"
+  },
+  {
+   "s": "unit_office_of_environmental_and_safety",
+   "p": "nearestStation",
+   "o": "station_500101025",
+   "kind": "inferred"
+  },
+  {
+   "s": "unit_office_of_general_affairs",
+   "p": "nearestStation",
+   "o": "station_500101025",
+   "kind": "inferred"
+  },
+  {
+   "s": "unit_office_of_international_affairs",
+   "p": "nearestStation",
+   "o": "station_500101025",
+   "kind": "inferred"
+  },
+  {
+   "s": "unit_office_of_research_development",
+   "p": "nearestStation",
+   "o": "station_500101025",
+   "kind": "inferred"
+  },
+  {
+   "s": "unit_office_of_the_executive_vice_president",
+   "p": "nearestStation",
+   "o": "station_500101025",
+   "kind": "inferred"
+  },
+  {
+   "s": "unit_office_of_the_president",
+   "p": "nearestStation",
+   "o": "station_500101025",
+   "kind": "inferred"
+  },
+  {
+   "s": "unit_personnel_office",
+   "p": "nearestStation",
+   "o": "station_500101025",
+   "kind": "inferred"
+  },
+  {
+   "s": "unit_secretarial_office",
+   "p": "nearestStation",
+   "o": "station_500101025",
+   "kind": "inferred"
+  },
+  {
+   "s": "unit_university_archives",
+   "p": "nearestStation",
+   "o": "station_500101025",
+   "kind": "inferred"
+  },
+  {
+   "s": "unit_uptp_project_office",
+   "p": "nearestStation",
+   "o": "station_500101025",
+   "kind": "inferred"
+  },
+  {
+   "s": "shuttle_3u",
+   "p": "nearestStation",
+   "o": "station_500101025",
+   "kind": "data"
+  },
+  {
+   "s": "parking_entrance",
+   "p": "nearestStation",
+   "o": "station_500101025",
+   "kind": "data"
+  },
+  {
+   "s": "e2",
+   "p": "nearestStation",
+   "o": "station_500101025",
+   "kind": "data"
+  },
+  {
+   "s": "ad",
+   "p": "nearestStation",
+   "o": "station_500101025",
+   "kind": "data"
+  },
+  {
+   "s": "ib",
+   "p": "nearestStation",
+   "o": "station_500101025",
+   "kind": "data"
+  },
+  {
+   "s": "unit_hsinchu_campus_office",
+   "p": "nearestStation",
+   "o": "station_500101034",
+   "kind": "inferred"
+  },
+  {
+   "s": "unit_bachelor_s_program_of_applied_science_and_technology",
+   "p": "nearestStation",
+   "o": "station_500101034",
+   "kind": "inferred"
+  },
+  {
+   "s": "unit_college_of_applied_sciences",
+   "p": "nearestStation",
+   "o": "station_500101034",
+   "kind": "inferred"
+  },
+  {
+   "s": "unit_graduate_institute_of_applied_science_and_technology",
+   "p": "nearestStation",
+   "o": "station_500101034",
+   "kind": "inferred"
+  },
+  {
+   "s": "unit_graduate_institute_of_biomedical_engineering",
+   "p": "nearestStation",
+   "o": "station_500101034",
+   "kind": "inferred"
+  },
+  {
+   "s": "unit_graduate_institute_of_patent",
+   "p": "nearestStation",
+   "o": "station_500101034",
+   "kind": "inferred"
+  },
+  {
+   "s": "unit_graduate_institute_of_technology_management",
+   "p": "nearestStation",
+   "o": "station_500101034",
+   "kind": "inferred"
+  },
+  {
+   "s": "unit_inter_disciplinary_bachelor_s_program",
+   "p": "nearestStation",
+   "o": "station_500101034",
+   "kind": "inferred"
+  },
+  {
+   "s": "tr",
+   "p": "nearestStation",
+   "o": "station_500101034",
+   "kind": "data"
+  },
+  {
+   "s": "au",
+   "p": "nearestStation",
+   "o": "station_500101024",
+   "kind": "data"
+  },
+  {
+   "s": "caf1",
+   "p": "nearestStation",
+   "o": "station_500101024",
+   "kind": "data"
+  },
+  {
+   "s": "ceremonial_stand",
+   "p": "nearestStation",
+   "o": "station_500101024",
+   "kind": "data"
+  },
+  {
+   "s": "library",
+   "p": "nearestStation",
+   "o": "station_500101024",
+   "kind": "data"
+  },
+  {
+   "s": "post",
+   "p": "nearestStation",
+   "o": "station_500101024",
+   "kind": "data"
+  },
+  {
+   "s": "scooter_front",
+   "p": "nearestStation",
+   "o": "station_500101024",
+   "kind": "data"
+  },
+  {
+   "s": "security_main",
+   "p": "nearestStation",
+   "o": "station_500101024",
+   "kind": "data"
+  },
+  {
+   "s": "shuttle_huaxia",
+   "p": "nearestStation",
+   "o": "station_500101024",
+   "kind": "data"
+  },
+  {
+   "s": "tennis",
+   "p": "nearestStation",
+   "o": "station_500101024",
+   "kind": "data"
+  },
+  {
+   "s": "unit_college_of_design",
+   "p": "nearestStation",
+   "o": "station_500101024",
+   "kind": "inferred"
+  },
+  {
+   "s": "unit_college_of_engineering",
+   "p": "nearestStation",
+   "o": "station_500101024",
+   "kind": "inferred"
+  },
+  {
+   "s": "unit_college_of_liberal_arts_and_social_sciences",
+   "p": "nearestStation",
+   "o": "station_500101024",
+   "kind": "inferred"
+  },
+  {
+   "s": "unit_computer_center",
+   "p": "nearestStation",
+   "o": "station_500101024",
+   "kind": "inferred"
+  },
+  {
+   "s": "unit_department_of_applied_foreign_languages",
+   "p": "nearestStation",
+   "o": "station_500101024",
+   "kind": "inferred"
+  },
+  {
+   "s": "unit_department_of_architecture",
+   "p": "nearestStation",
+   "o": "station_500101024",
+   "kind": "inferred"
+  },
+  {
+   "s": "unit_department_of_computer_science_and_information_engineering",
+   "p": "nearestStation",
+   "o": "station_500101024",
+   "kind": "inferred"
+  },
+  {
+   "s": "unit_department_of_design",
+   "p": "nearestStation",
+   "o": "station_500101024",
+   "kind": "inferred"
+  },
+  {
+   "s": "unit_department_of_humanities_and_social_sciences",
+   "p": "nearestStation",
+   "o": "station_500101024",
+   "kind": "inferred"
+  },
+  {
+   "s": "unit_department_of_materials_science_and_engineering",
+   "p": "nearestStation",
+   "o": "station_500101024",
+   "kind": "inferred"
+  },
+  {
+   "s": "unit_department_of_mechanical_engineering",
+   "p": "nearestStation",
+   "o": "station_500101024",
+   "kind": "inferred"
+  },
+  {
+   "s": "unit_graduate_institute_of_automation_and_control",
+   "p": "nearestStation",
+   "o": "station_500101024",
+   "kind": "inferred"
+  },
+  {
+   "s": "unit_graduate_institute_of_digital_learning_and_education",
+   "p": "nearestStation",
+   "o": "station_500101024",
+   "kind": "inferred"
+  },
+  {
+   "s": "unit_teacher_education_center",
+   "p": "nearestStation",
+   "o": "station_500101024",
+   "kind": "inferred"
+  },
+  {
+   "s": "athletic_field",
+   "p": "nearestStation",
+   "o": "station_500101024",
+   "kind": "data"
+  },
+  {
+   "s": "t1",
+   "p": "nearestStation",
+   "o": "station_500101024",
+   "kind": "data"
+  },
+  {
+   "s": "e1",
+   "p": "nearestStation",
+   "o": "station_500101024",
+   "kind": "data"
+  },
+  {
+   "s": "t4",
+   "p": "nearestStation",
+   "o": "station_500101024",
+   "kind": "data"
+  },
+  {
+   "s": "rb",
+   "p": "nearestStation",
+   "o": "station_500101024",
+   "kind": "data"
+  },
+  {
+   "s": "gate_main",
+   "p": "nearestStation",
+   "o": "station_500101024",
+   "kind": "data"
+  },
+  {
+   "s": "dorm_area",
+   "p": "nearestGate",
+   "o": "gate_back",
+   "kind": "data"
+  },
+  {
+   "s": "scooter_back",
+   "p": "nearestGate",
+   "o": "gate_back",
+   "kind": "data"
+  },
+  {
+   "s": "caf_t2",
+   "p": "nearestGate",
+   "o": "gate_back",
+   "kind": "data"
+  },
+  {
+   "s": "dorm3",
+   "p": "nearestGate",
+   "o": "gate_back",
+   "kind": "data"
+  },
+  {
+   "s": "fdorm1",
+   "p": "nearestGate",
+   "o": "gate_back",
+   "kind": "data"
+  },
+  {
+   "s": "fdorm2",
+   "p": "nearestGate",
+   "o": "gate_back",
+   "kind": "data"
+  },
+  {
+   "s": "fdorm3",
+   "p": "nearestGate",
+   "o": "gate_back",
+   "kind": "data"
+  },
+  {
+   "s": "grad_parking",
+   "p": "nearestGate",
+   "o": "gate_back",
+   "kind": "data"
+  },
+  {
+   "s": "industry40",
+   "p": "nearestGate",
+   "o": "gate_back",
+   "kind": "data"
+  },
+  {
+   "s": "go_station",
+   "p": "nearestGate",
+   "o": "gate_back",
+   "kind": "data"
+  },
+  {
+   "s": "dorm2",
+   "p": "nearestGate",
+   "o": "gate_back",
+   "kind": "data"
+  },
+  {
+   "s": "haoyang",
+   "p": "nearestGate",
+   "o": "gate_back",
+   "kind": "data"
+  },
+  {
+   "s": "ee",
+   "p": "nearestGate",
+   "o": "gate_back",
+   "kind": "data"
+  },
+  {
+   "s": "ma",
+   "p": "nearestGate",
+   "o": "gate_back",
+   "kind": "data"
+  },
+  {
+   "s": "t2",
+   "p": "nearestGate",
+   "o": "gate_back",
+   "kind": "data"
+  },
+  {
+   "s": "recycling",
+   "p": "nearestGate",
+   "o": "gate_back_dorm",
+   "kind": "data"
+  },
+  {
+   "s": "caf2",
+   "p": "nearestGate",
+   "o": "gate_back_dorm",
+   "kind": "data"
+  },
+  {
+   "s": "ih1",
+   "p": "nearestGate",
+   "o": "gate_back_dorm",
+   "kind": "data"
+  },
+  {
+   "s": "ih2",
+   "p": "nearestGate",
+   "o": "gate_back_dorm",
+   "kind": "data"
+  },
+  {
+   "s": "basketball",
+   "p": "nearestGate",
+   "o": "gate_back_dorm",
+   "kind": "data"
+  },
+  {
+   "s": "caf1",
+   "p": "nearestGate",
+   "o": "gate_back_dorm",
+   "kind": "data"
+  },
+  {
+   "s": "caf_ia",
+   "p": "nearestGate",
+   "o": "gate_back_dorm",
+   "kind": "data"
+  },
+  {
+   "s": "ceremonial_stand",
+   "p": "nearestGate",
+   "o": "gate_back_dorm",
+   "kind": "data"
+  },
+  {
+   "s": "parking_ln155",
+   "p": "nearestGate",
+   "o": "gate_back_dorm",
+   "kind": "data"
+  },
+  {
+   "s": "pool",
+   "p": "nearestGate",
+   "o": "gate_back_dorm",
+   "kind": "data"
+  },
+  {
+   "s": "post",
+   "p": "nearestGate",
+   "o": "gate_back_dorm",
+   "kind": "data"
+  },
+  {
+   "s": "security_ln155",
+   "p": "nearestGate",
+   "o": "gate_back_dorm",
+   "kind": "data"
+  },
+  {
+   "s": "tennis",
+   "p": "nearestGate",
+   "o": "gate_back_dorm",
+   "kind": "data"
+  },
+  {
+   "s": "volleyball",
+   "p": "nearestGate",
+   "o": "gate_back_dorm",
+   "kind": "data"
+  },
+  {
+   "s": "athletic_field",
+   "p": "nearestGate",
+   "o": "gate_back_dorm",
+   "kind": "data"
+  },
+  {
+   "s": "dorm1",
+   "p": "nearestGate",
+   "o": "gate_back_dorm",
+   "kind": "data"
+  },
+  {
+   "s": "s",
+   "p": "nearestGate",
+   "o": "gate_back_dorm",
+   "kind": "data"
+  },
+  {
+   "s": "gym",
+   "p": "nearestGate",
+   "o": "gate_back_dorm",
+   "kind": "data"
+  },
+  {
+   "s": "t3",
+   "p": "nearestGate",
+   "o": "gate_back_dorm",
+   "kind": "data"
+  },
+  {
+   "s": "e1",
+   "p": "nearestGate",
+   "o": "gate_back_dorm",
+   "kind": "data"
+  },
+  {
+   "s": "tr",
+   "p": "nearestGate",
+   "o": "gate_back_dorm",
+   "kind": "data"
+  },
+  {
+   "s": "ia",
+   "p": "nearestGate",
+   "o": "gate_back_dorm",
+   "kind": "data"
+  },
+  {
+   "s": "car_parking_ln41",
+   "p": "nearestGate",
+   "o": "gate_main",
+   "kind": "data"
+  },
+  {
+   "s": "security_ln41",
+   "p": "nearestGate",
+   "o": "gate_main",
+   "kind": "data"
+  },
+  {
+   "s": "au",
+   "p": "nearestGate",
+   "o": "gate_main",
+   "kind": "data"
+  },
+  {
+   "s": "library",
+   "p": "nearestGate",
+   "o": "gate_main",
+   "kind": "data"
+  },
+  {
+   "s": "scooter_front",
+   "p": "nearestGate",
+   "o": "gate_main",
+   "kind": "data"
+  },
+  {
+   "s": "security_main",
+   "p": "nearestGate",
+   "o": "gate_main",
+   "kind": "data"
+  },
+  {
+   "s": "shuttle_huaxia",
+   "p": "nearestGate",
+   "o": "gate_main",
+   "kind": "data"
+  },
+  {
+   "s": "shuttle_3u",
+   "p": "nearestGate",
+   "o": "gate_main",
+   "kind": "data"
+  },
+  {
+   "s": "parking_entrance",
+   "p": "nearestGate",
+   "o": "gate_main",
+   "kind": "data"
+  },
+  {
+   "s": "t1",
+   "p": "nearestGate",
+   "o": "gate_main",
+   "kind": "data"
+  },
+  {
+   "s": "e2",
+   "p": "nearestGate",
+   "o": "gate_main",
+   "kind": "data"
+  },
+  {
+   "s": "t4",
+   "p": "nearestGate",
+   "o": "gate_main",
+   "kind": "data"
+  },
+  {
+   "s": "ad",
+   "p": "nearestGate",
+   "o": "gate_main",
+   "kind": "data"
+  },
+  {
+   "s": "rb",
+   "p": "nearestGate",
+   "o": "gate_main",
+   "kind": "data"
+  },
+  {
+   "s": "ib",
+   "p": "nearestGate",
+   "o": "gate_main",
+   "kind": "data"
+  },
+  {
+   "s": "station_500119044",
+   "p": "landmarkNear",
+   "o": "ib",
+   "kind": "data"
+  },
+  {
+   "s": "station_500119062",
+   "p": "landmarkNear",
+   "o": "ib",
+   "kind": "data"
+  },
+  {
+   "s": "station_500119081",
+   "p": "landmarkNear",
+   "o": "ib",
+   "kind": "data"
+  },
+  {
+   "s": "station_500119092",
+   "p": "landmarkNear",
+   "o": "ib",
+   "kind": "data"
+  },
+  {
+   "s": "station_500101025",
+   "p": "landmarkNear",
+   "o": "ib",
+   "kind": "data"
+  },
+  {
+   "s": "station_500101029",
+   "p": "landmarkNear",
+   "o": "gate_back_dorm",
+   "kind": "data"
+  },
+  {
+   "s": "station_500101030",
+   "p": "landmarkNear",
+   "o": "pool",
+   "kind": "data"
+  },
+  {
+   "s": "station_500101032",
+   "p": "landmarkNear",
+   "o": "ia",
+   "kind": "data"
+  },
+  {
+   "s": "station_500101033",
+   "p": "landmarkNear",
+   "o": "ia",
+   "kind": "data"
+  },
+  {
+   "s": "station_500101193",
+   "p": "landmarkNear",
+   "o": "tr",
+   "kind": "data"
+  },
+  {
+   "s": "station_500119051",
+   "p": "landmarkNear",
+   "o": "tr",
+   "kind": "data"
+  },
+  {
+   "s": "station_500101034",
+   "p": "landmarkNear",
+   "o": "tr",
+   "kind": "data"
+  },
+  {
+   "s": "station_500101219",
+   "p": "landmarkNear",
+   "o": "t2",
+   "kind": "data"
+  },
+  {
+   "s": "station_500101026",
+   "p": "landmarkNear",
+   "o": "t2",
+   "kind": "data"
+  },
+  {
+   "s": "station_500101027",
+   "p": "landmarkNear",
+   "o": "haoyang",
+   "kind": "data"
+  },
+  {
+   "s": "station_500101024",
+   "p": "landmarkNear",
+   "o": "rb",
+   "kind": "data"
+  },
+  {
+   "s": "station_500101028",
+   "p": "landmarkNear",
+   "o": "caf_ia",
+   "kind": "data"
+  },
+  {
+   "s": "dorm_area",
+   "p": "locatedIn",
+   "o": "Daan_District",
+   "kind": "inferred"
+  },
+  {
+   "s": "recycling",
+   "p": "locatedIn",
+   "o": "Daan_District",
+   "kind": "inferred"
+  },
+  {
+   "s": "unit_ib_conference_rooms_ib101_ib201_ib202_ib301_ib302",
+   "p": "locatedIn",
+   "o": "Daan_District",
+   "kind": "inferred"
+  },
+  {
+   "s": "scooter_back",
+   "p": "locatedIn",
+   "o": "Daan_District",
+   "kind": "inferred"
+  },
+  {
+   "s": "caf2",
+   "p": "locatedIn",
+   "o": "Daan_District",
+   "kind": "inferred"
+  },
+  {
+   "s": "caf_t2",
+   "p": "locatedIn",
+   "o": "Daan_District",
+   "kind": "inferred"
+  },
+  {
+   "s": "car_parking_ln41",
+   "p": "locatedIn",
+   "o": "Daan_District",
+   "kind": "inferred"
+  },
+  {
+   "s": "dorm3",
+   "p": "locatedIn",
+   "o": "Daan_District",
+   "kind": "inferred"
+  },
+  {
+   "s": "fdorm1",
+   "p": "locatedIn",
+   "o": "Daan_District",
+   "kind": "inferred"
+  },
+  {
+   "s": "fdorm2",
+   "p": "locatedIn",
+   "o": "Daan_District",
+   "kind": "inferred"
+  },
+  {
+   "s": "fdorm3",
+   "p": "locatedIn",
+   "o": "Daan_District",
+   "kind": "inferred"
+  },
+  {
+   "s": "grad_parking",
+   "p": "locatedIn",
+   "o": "Daan_District",
+   "kind": "inferred"
+  },
+  {
+   "s": "ih1",
+   "p": "locatedIn",
+   "o": "Daan_District",
+   "kind": "inferred"
+  },
+  {
+   "s": "ih2",
+   "p": "locatedIn",
+   "o": "Daan_District",
+   "kind": "inferred"
+  },
+  {
+   "s": "industry40",
+   "p": "locatedIn",
+   "o": "Daan_District",
+   "kind": "inferred"
+  },
+  {
+   "s": "security_ln41",
+   "p": "locatedIn",
+   "o": "Daan_District",
+   "kind": "inferred"
+  },
+  {
+   "s": "station_500101029",
+   "p": "locatedIn",
+   "o": "Daan_District",
+   "kind": "data"
+  },
+  {
+   "s": "station_500101030",
+   "p": "locatedIn",
+   "o": "Daan_District",
+   "kind": "data"
+  },
+  {
+   "s": "station_500101032",
+   "p": "locatedIn",
+   "o": "Daan_District",
+   "kind": "data"
+  },
+  {
+   "s": "station_500101033",
+   "p": "locatedIn",
+   "o": "Daan_District",
+   "kind": "data"
+  },
+  {
+   "s": "station_500101193",
+   "p": "locatedIn",
+   "o": "Daan_District",
+   "kind": "data"
+  },
+  {
+   "s": "station_500101219",
+   "p": "locatedIn",
+   "o": "Daan_District",
+   "kind": "data"
+  },
+  {
+   "s": "unit_ib_exhibition_area_a_and_b",
+   "p": "locatedIn",
+   "o": "Daan_District",
+   "kind": "inferred"
+  },
+  {
+   "s": "unit_rb_101_conference_room",
+   "p": "locatedIn",
+   "o": "Daan_District",
+   "kind": "inferred"
+  },
+  {
+   "s": "unit_rb_102_international_conference_room",
+   "p": "locatedIn",
+   "o": "Daan_District",
+   "kind": "inferred"
+  },
+  {
+   "s": "unit_rb_105_lecture_hall",
+   "p": "locatedIn",
+   "o": "Daan_District",
+   "kind": "inferred"
+  },
+  {
+   "s": "unit_student_learning_center_learning_discussion_rooms",
+   "p": "locatedIn",
+   "o": "Daan_District",
+   "kind": "inferred"
+  },
+  {
+   "s": "au",
+   "p": "locatedIn",
+   "o": "Daan_District",
+   "kind": "inferred"
+  },
+  {
+   "s": "basketball",
+   "p": "locatedIn",
+   "o": "Daan_District",
+   "kind": "inferred"
+  },
+  {
+   "s": "caf1",
+   "p": "locatedIn",
+   "o": "Daan_District",
+   "kind": "inferred"
+  },
+  {
+   "s": "caf_ia",
+   "p": "locatedIn",
+   "o": "Daan_District",
+   "kind": "inferred"
+  },
+  {
+   "s": "ceremonial_stand",
+   "p": "locatedIn",
+   "o": "Daan_District",
+   "kind": "inferred"
+  },
+  {
+   "s": "go_station",
+   "p": "locatedIn",
+   "o": "Daan_District",
+   "kind": "inferred"
+  },
+  {
+   "s": "library",
+   "p": "locatedIn",
+   "o": "Daan_District",
+   "kind": "inferred"
+  },
+  {
+   "s": "parking_ln155",
+   "p": "locatedIn",
+   "o": "Daan_District",
+   "kind": "inferred"
+  },
+  {
+   "s": "pool",
+   "p": "locatedIn",
+   "o": "Daan_District",
+   "kind": "inferred"
+  },
+  {
+   "s": "post",
+   "p": "locatedIn",
+   "o": "Daan_District",
+   "kind": "inferred"
+  },
+  {
+   "s": "scooter_front",
+   "p": "locatedIn",
+   "o": "Daan_District",
+   "kind": "inferred"
+  },
+  {
+   "s": "security_ln155",
+   "p": "locatedIn",
+   "o": "Daan_District",
+   "kind": "inferred"
+  },
+  {
+   "s": "security_main",
+   "p": "locatedIn",
+   "o": "Daan_District",
+   "kind": "inferred"
+  },
+  {
+   "s": "shuttle_huaxia",
+   "p": "locatedIn",
+   "o": "Daan_District",
+   "kind": "inferred"
+  },
+  {
+   "s": "tennis",
+   "p": "locatedIn",
+   "o": "Daan_District",
+   "kind": "inferred"
+  },
+  {
+   "s": "volleyball",
+   "p": "locatedIn",
+   "o": "Daan_District",
+   "kind": "inferred"
+  },
+  {
+   "s": "athletic_field",
+   "p": "locatedIn",
+   "o": "Daan_District",
+   "kind": "inferred"
+  },
+  {
+   "s": "dorm1",
+   "p": "locatedIn",
+   "o": "Daan_District",
+   "kind": "inferred"
+  },
+  {
+   "s": "s",
+   "p": "locatedIn",
+   "o": "Daan_District",
+   "kind": "inferred"
+  },
+  {
+   "s": "shuttle_3u",
+   "p": "locatedIn",
+   "o": "Daan_District",
+   "kind": "inferred"
+  },
+  {
+   "s": "dorm2",
+   "p": "locatedIn",
+   "o": "Daan_District",
+   "kind": "inferred"
+  },
+  {
+   "s": "gym",
+   "p": "locatedIn",
+   "o": "Daan_District",
+   "kind": "inferred"
+  },
+  {
+   "s": "haoyang",
+   "p": "locatedIn",
+   "o": "Daan_District",
+   "kind": "inferred"
+  },
+  {
+   "s": "parking_entrance",
+   "p": "locatedIn",
+   "o": "Daan_District",
+   "kind": "inferred"
+  },
+  {
+   "s": "t1",
+   "p": "locatedIn",
+   "o": "Daan_District",
+   "kind": "inferred"
+  },
+  {
+   "s": "e2",
+   "p": "locatedIn",
+   "o": "Daan_District",
+   "kind": "inferred"
+  },
+  {
+   "s": "ee",
+   "p": "locatedIn",
+   "o": "Daan_District",
+   "kind": "inferred"
+  },
+  {
+   "s": "ma",
+   "p": "locatedIn",
+   "o": "Daan_District",
+   "kind": "inferred"
+  },
+  {
+   "s": "station_500101026",
+   "p": "locatedIn",
+   "o": "Daan_District",
+   "kind": "data"
+  },
+  {
+   "s": "t3",
+   "p": "locatedIn",
+   "o": "Daan_District",
+   "kind": "inferred"
+  },
+  {
+   "s": "e1",
+   "p": "locatedIn",
+   "o": "Daan_District",
+   "kind": "inferred"
+  },
+  {
+   "s": "t2",
+   "p": "locatedIn",
+   "o": "Daan_District",
+   "kind": "inferred"
+  },
+  {
+   "s": "station_500101034",
+   "p": "locatedIn",
+   "o": "Daan_District",
+   "kind": "data"
+  },
+  {
+   "s": "t4",
+   "p": "locatedIn",
+   "o": "Daan_District",
+   "kind": "inferred"
+  },
+  {
+   "s": "ad",
+   "p": "locatedIn",
+   "o": "Daan_District",
+   "kind": "inferred"
+  },
+  {
+   "s": "tr",
+   "p": "locatedIn",
+   "o": "Daan_District",
+   "kind": "inferred"
+  },
+  {
+   "s": "rb",
+   "p": "locatedIn",
+   "o": "Daan_District",
+   "kind": "inferred"
+  },
+  {
+   "s": "gate_back",
+   "p": "locatedIn",
+   "o": "Daan_District",
+   "kind": "inferred"
+  },
+  {
+   "s": "gate_main",
+   "p": "locatedIn",
+   "o": "Daan_District",
+   "kind": "inferred"
+  },
+  {
+   "s": "ia",
+   "p": "locatedIn",
+   "o": "Daan_District",
+   "kind": "inferred"
+  },
+  {
+   "s": "gate_back_dorm",
+   "p": "locatedIn",
+   "o": "Daan_District",
+   "kind": "inferred"
+  },
+  {
+   "s": "ib",
+   "p": "locatedIn",
+   "o": "Daan_District",
+   "kind": "inferred"
+  },
+  {
+   "s": "station_500101027",
+   "p": "locatedIn",
+   "o": "Daan_District",
+   "kind": "data"
+  },
+  {
+   "s": "station_500101025",
+   "p": "locatedIn",
+   "o": "Daan_District",
+   "kind": "data"
+  },
+  {
+   "s": "station_500101024",
+   "p": "locatedIn",
+   "o": "Daan_District",
+   "kind": "data"
+  },
+  {
+   "s": "station_500101028",
+   "p": "locatedIn",
+   "o": "Daan_District",
+   "kind": "data"
+  },
+  {
+   "s": "NTUST",
+   "p": "locatedIn",
+   "o": "Daan_District",
+   "kind": "data"
+  },
+  {
+   "s": "dorm_area",
+   "p": "locatedIn",
+   "o": "NTUST",
+   "kind": "data"
+  },
+  {
+   "s": "recycling",
+   "p": "locatedIn",
+   "o": "NTUST",
+   "kind": "data"
+  },
+  {
+   "s": "unit_ib_conference_rooms_ib101_ib201_ib202_ib301_ib302",
+   "p": "locatedIn",
+   "o": "NTUST",
+   "kind": "inferred"
+  },
+  {
+   "s": "scooter_back",
+   "p": "locatedIn",
+   "o": "NTUST",
+   "kind": "data"
+  },
+  {
+   "s": "caf2",
+   "p": "locatedIn",
+   "o": "NTUST",
+   "kind": "data"
+  },
+  {
+   "s": "caf_t2",
+   "p": "locatedIn",
+   "o": "NTUST",
+   "kind": "data"
+  },
+  {
+   "s": "car_parking_ln41",
+   "p": "locatedIn",
+   "o": "NTUST",
+   "kind": "data"
+  },
+  {
+   "s": "dorm3",
+   "p": "locatedIn",
+   "o": "NTUST",
+   "kind": "data"
+  },
+  {
+   "s": "fdorm1",
+   "p": "locatedIn",
+   "o": "NTUST",
+   "kind": "data"
+  },
+  {
+   "s": "fdorm2",
+   "p": "locatedIn",
+   "o": "NTUST",
+   "kind": "data"
+  },
+  {
+   "s": "fdorm3",
+   "p": "locatedIn",
+   "o": "NTUST",
+   "kind": "data"
+  },
+  {
+   "s": "grad_parking",
+   "p": "locatedIn",
+   "o": "NTUST",
+   "kind": "data"
+  },
+  {
+   "s": "ih1",
+   "p": "locatedIn",
+   "o": "NTUST",
+   "kind": "data"
+  },
+  {
+   "s": "ih2",
+   "p": "locatedIn",
+   "o": "NTUST",
+   "kind": "data"
+  },
+  {
+   "s": "industry40",
+   "p": "locatedIn",
+   "o": "NTUST",
+   "kind": "data"
+  },
+  {
+   "s": "security_ln41",
+   "p": "locatedIn",
+   "o": "NTUST",
+   "kind": "data"
+  },
+  {
+   "s": "unit_ib_exhibition_area_a_and_b",
+   "p": "locatedIn",
+   "o": "NTUST",
+   "kind": "inferred"
+  },
+  {
+   "s": "unit_rb_101_conference_room",
+   "p": "locatedIn",
+   "o": "NTUST",
+   "kind": "inferred"
+  },
+  {
+   "s": "unit_rb_102_international_conference_room",
+   "p": "locatedIn",
+   "o": "NTUST",
+   "kind": "inferred"
+  },
+  {
+   "s": "unit_rb_105_lecture_hall",
+   "p": "locatedIn",
+   "o": "NTUST",
+   "kind": "inferred"
+  },
+  {
+   "s": "unit_student_learning_center_learning_discussion_rooms",
+   "p": "locatedIn",
+   "o": "NTUST",
+   "kind": "inferred"
+  },
+  {
+   "s": "au",
+   "p": "locatedIn",
+   "o": "NTUST",
+   "kind": "data"
+  },
+  {
+   "s": "basketball",
+   "p": "locatedIn",
+   "o": "NTUST",
+   "kind": "data"
+  },
+  {
+   "s": "caf1",
+   "p": "locatedIn",
+   "o": "NTUST",
+   "kind": "data"
+  },
+  {
+   "s": "caf_ia",
+   "p": "locatedIn",
+   "o": "NTUST",
+   "kind": "data"
+  },
+  {
+   "s": "ceremonial_stand",
+   "p": "locatedIn",
+   "o": "NTUST",
+   "kind": "data"
+  },
+  {
+   "s": "go_station",
+   "p": "locatedIn",
+   "o": "NTUST",
+   "kind": "data"
+  },
+  {
+   "s": "library",
+   "p": "locatedIn",
+   "o": "NTUST",
+   "kind": "data"
+  },
+  {
+   "s": "parking_ln155",
+   "p": "locatedIn",
+   "o": "NTUST",
+   "kind": "data"
+  },
+  {
+   "s": "pool",
+   "p": "locatedIn",
+   "o": "NTUST",
+   "kind": "data"
+  },
+  {
+   "s": "post",
+   "p": "locatedIn",
+   "o": "NTUST",
+   "kind": "data"
+  },
+  {
+   "s": "scooter_front",
+   "p": "locatedIn",
+   "o": "NTUST",
+   "kind": "data"
+  },
+  {
+   "s": "security_ln155",
+   "p": "locatedIn",
+   "o": "NTUST",
+   "kind": "data"
+  },
+  {
+   "s": "security_main",
+   "p": "locatedIn",
+   "o": "NTUST",
+   "kind": "data"
+  },
+  {
+   "s": "shuttle_huaxia",
+   "p": "locatedIn",
+   "o": "NTUST",
+   "kind": "data"
+  },
+  {
+   "s": "tennis",
+   "p": "locatedIn",
+   "o": "NTUST",
+   "kind": "data"
+  },
+  {
+   "s": "volleyball",
+   "p": "locatedIn",
+   "o": "NTUST",
+   "kind": "data"
+  },
+  {
+   "s": "athletic_field",
+   "p": "locatedIn",
+   "o": "NTUST",
+   "kind": "data"
+  },
+  {
+   "s": "dorm1",
+   "p": "locatedIn",
+   "o": "NTUST",
+   "kind": "data"
+  },
+  {
+   "s": "s",
+   "p": "locatedIn",
+   "o": "NTUST",
+   "kind": "data"
+  },
+  {
+   "s": "shuttle_3u",
+   "p": "locatedIn",
+   "o": "NTUST",
+   "kind": "data"
+  },
+  {
+   "s": "dorm2",
+   "p": "locatedIn",
+   "o": "NTUST",
+   "kind": "data"
+  },
+  {
+   "s": "gym",
+   "p": "locatedIn",
+   "o": "NTUST",
+   "kind": "data"
+  },
+  {
+   "s": "haoyang",
+   "p": "locatedIn",
+   "o": "NTUST",
+   "kind": "data"
+  },
+  {
+   "s": "parking_entrance",
+   "p": "locatedIn",
+   "o": "NTUST",
+   "kind": "data"
+  },
+  {
+   "s": "t1",
+   "p": "locatedIn",
+   "o": "NTUST",
+   "kind": "data"
+  },
+  {
+   "s": "e2",
+   "p": "locatedIn",
+   "o": "NTUST",
+   "kind": "data"
+  },
+  {
+   "s": "ee",
+   "p": "locatedIn",
+   "o": "NTUST",
+   "kind": "data"
+  },
+  {
+   "s": "ma",
+   "p": "locatedIn",
+   "o": "NTUST",
+   "kind": "data"
+  },
+  {
+   "s": "t3",
+   "p": "locatedIn",
+   "o": "NTUST",
+   "kind": "data"
+  },
+  {
+   "s": "e1",
+   "p": "locatedIn",
+   "o": "NTUST",
+   "kind": "data"
+  },
+  {
+   "s": "t2",
+   "p": "locatedIn",
+   "o": "NTUST",
+   "kind": "data"
+  },
+  {
+   "s": "t4",
+   "p": "locatedIn",
+   "o": "NTUST",
+   "kind": "data"
+  },
+  {
+   "s": "ad",
+   "p": "locatedIn",
+   "o": "NTUST",
+   "kind": "data"
+  },
+  {
+   "s": "tr",
+   "p": "locatedIn",
+   "o": "NTUST",
+   "kind": "data"
+  },
+  {
+   "s": "rb",
+   "p": "locatedIn",
+   "o": "NTUST",
+   "kind": "data"
+  },
+  {
+   "s": "gate_back",
+   "p": "locatedIn",
+   "o": "NTUST",
+   "kind": "data"
+  },
+  {
+   "s": "gate_main",
+   "p": "locatedIn",
+   "o": "NTUST",
+   "kind": "data"
+  },
+  {
+   "s": "ia",
+   "p": "locatedIn",
+   "o": "NTUST",
+   "kind": "data"
+  },
+  {
+   "s": "gate_back_dorm",
+   "p": "locatedIn",
+   "o": "NTUST",
+   "kind": "data"
+  },
+  {
+   "s": "ib",
+   "p": "locatedIn",
+   "o": "NTUST",
+   "kind": "data"
+  },
+  {
+   "s": "station_500119044",
+   "p": "locatedIn",
+   "o": "NTU_Dist",
+   "kind": "data"
+  },
+  {
+   "s": "station_500119051",
+   "p": "locatedIn",
+   "o": "NTU_Dist",
+   "kind": "data"
+  },
+  {
+   "s": "station_500119062",
+   "p": "locatedIn",
+   "o": "NTU_Dist",
+   "kind": "data"
+  },
+  {
+   "s": "station_500119081",
+   "p": "locatedIn",
+   "o": "NTU_Dist",
+   "kind": "data"
+  },
+  {
+   "s": "station_500119092",
+   "p": "locatedIn",
+   "o": "NTU_Dist",
+   "kind": "data"
+  },
+  {
+   "s": "unit_ib_conference_rooms_ib101_ib201_ib202_ib301_ib302",
+   "p": "locatedIn",
+   "o": "ib",
+   "kind": "data"
+  },
+  {
+   "s": "unit_ib_exhibition_area_a_and_b",
+   "p": "locatedIn",
+   "o": "ib",
+   "kind": "data"
+  },
+  {
+   "s": "unit_student_learning_center_learning_discussion_rooms",
+   "p": "locatedIn",
+   "o": "ib",
+   "kind": "data"
+  },
+  {
+   "s": "unit_rb_101_conference_room",
+   "p": "locatedIn",
+   "o": "rb",
+   "kind": "data"
+  },
+  {
+   "s": "unit_rb_102_international_conference_room",
+   "p": "locatedIn",
+   "o": "rb",
+   "kind": "data"
+  },
+  {
+   "s": "unit_rb_105_lecture_hall",
+   "p": "locatedIn",
+   "o": "rb",
+   "kind": "data"
+  },
+  {
+   "s": "A04",
+   "p": "linksTo",
+   "o": "A03",
+   "kind": "data"
+  },
+  {
+   "s": "A09",
+   "p": "linksTo",
+   "o": "A03",
+   "kind": "data"
+  },
+  {
+   "s": "A01",
+   "p": "linksTo",
+   "o": "A03",
+   "kind": "data"
+  },
+  {
+   "s": "A04",
+   "p": "linksTo",
+   "o": "A05",
+   "kind": "data"
+  },
+  {
+   "s": "A06",
+   "p": "linksTo",
+   "o": "A05",
+   "kind": "data"
+  },
+  {
+   "s": "A06",
+   "p": "linksTo",
+   "o": "A07",
+   "kind": "data"
+  },
+  {
+   "s": "A08",
+   "p": "linksTo",
+   "o": "A07",
+   "kind": "data"
+  },
+  {
+   "s": "A09",
+   "p": "linksTo",
+   "o": "A10",
+   "kind": "data"
+  },
+  {
+   "s": "A11",
+   "p": "linksTo",
+   "o": "A10",
+   "kind": "data"
+  },
+  {
+   "s": "A01",
+   "p": "linksTo",
+   "o": "A02",
+   "kind": "data"
+  },
+  {
+   "s": "A12",
+   "p": "linksTo",
+   "o": "A11",
+   "kind": "data"
+  },
+  {
+   "s": "A13",
+   "p": "linksTo",
+   "o": "A12",
+   "kind": "data"
+  },
+  {
+   "s": "A04",
+   "p": "shows",
+   "o": "ad",
+   "kind": "data"
+  },
+  {
+   "s": "A06",
+   "p": "shows",
+   "o": "dorm2",
+   "kind": "data"
+  },
+  {
+   "s": "A05",
+   "p": "shows",
+   "o": "e1",
+   "kind": "data"
+  },
+  {
+   "s": "A05",
+   "p": "shows",
+   "o": "ma",
+   "kind": "data"
+  },
+  {
+   "s": "A07",
+   "p": "shows",
+   "o": "gate_back",
+   "kind": "data"
+  },
+  {
+   "s": "A07",
+   "p": "shows",
+   "o": "haoyang",
+   "kind": "data"
+  },
+  {
+   "s": "A09",
+   "p": "shows",
+   "o": "au",
+   "kind": "data"
+  },
+  {
+   "s": "A09",
+   "p": "shows",
+   "o": "t4",
+   "kind": "data"
+  },
+  {
+   "s": "A01",
+   "p": "shows",
+   "o": "gate_main",
+   "kind": "data"
+  },
+  {
+   "s": "A01",
+   "p": "shows",
+   "o": "ib",
+   "kind": "data"
+  },
+  {
+   "s": "A01",
+   "p": "shows",
+   "o": "security_main",
+   "kind": "data"
+  },
+  {
+   "s": "A02",
+   "p": "shows",
+   "o": "rb",
+   "kind": "data"
+  },
+  {
+   "s": "A02",
+   "p": "shows",
+   "o": "scooter_front",
+   "kind": "data"
+  },
+  {
+   "s": "A02",
+   "p": "shows",
+   "o": "station_500101024",
+   "kind": "inferred"
+  },
+  {
+   "s": "A02",
+   "p": "shows",
+   "o": "t1",
+   "kind": "data"
+  },
+  {
+   "s": "A03",
+   "p": "shows",
+   "o": "library",
+   "kind": "data"
+  },
+  {
+   "s": "A03",
+   "p": "shows",
+   "o": "shuttle_huaxia",
+   "kind": "data"
+  },
+  {
+   "s": "A08",
+   "p": "shows",
+   "o": "ee",
+   "kind": "data"
+  },
+  {
+   "s": "A08",
+   "p": "shows",
+   "o": "go_station",
+   "kind": "data"
+  },
+  {
+   "s": "A08",
+   "p": "shows",
+   "o": "scooter_back",
+   "kind": "data"
+  },
+  {
+   "s": "A08",
+   "p": "shows",
+   "o": "station_500101027",
+   "kind": "inferred"
+  },
+  {
+   "s": "A10",
+   "p": "shows",
+   "o": "caf1",
+   "kind": "data"
+  },
+  {
+   "s": "A10",
+   "p": "shows",
+   "o": "post",
+   "kind": "data"
+  },
+  {
+   "s": "A10",
+   "p": "shows",
+   "o": "tennis",
+   "kind": "data"
+  },
+  {
+   "s": "A11",
+   "p": "shows",
+   "o": "basketball",
+   "kind": "data"
+  },
+  {
+   "s": "A11",
+   "p": "shows",
+   "o": "ceremonial_stand",
+   "kind": "data"
+  },
+  {
+   "s": "A11",
+   "p": "shows",
+   "o": "volleyball",
+   "kind": "data"
+  },
+  {
+   "s": "A12",
+   "p": "shows",
+   "o": "parking_ln155",
+   "kind": "data"
+  },
+  {
+   "s": "A12",
+   "p": "shows",
+   "o": "security_ln155",
+   "kind": "data"
+  },
+  {
+   "s": "A12",
+   "p": "shows",
+   "o": "tr",
+   "kind": "data"
+  },
+  {
+   "s": "A13",
+   "p": "shows",
+   "o": "gym",
+   "kind": "data"
+  },
+  {
+   "s": "A13",
+   "p": "shows",
+   "o": "ia",
+   "kind": "data"
+  },
+  {
+   "s": "A13",
+   "p": "shows",
+   "o": "ntu_cancer",
+   "kind": "data"
+  },
+  {
+   "s": "A13",
+   "p": "shows",
+   "o": "station_500101028",
+   "kind": "inferred"
+  },
+  {
+   "s": "A02",
+   "p": "stationAt",
+   "o": "station_500101024",
+   "kind": "data"
+  },
+  {
+   "s": "A08",
+   "p": "stationAt",
+   "o": "station_500101027",
+   "kind": "data"
+  },
+  {
+   "s": "A13",
+   "p": "stationAt",
+   "o": "station_500101028",
+   "kind": "data"
+  },
+  {
+   "s": "station_500119044",
+   "p": "partOfSystem",
+   "o": "YouBike_Taipei",
+   "kind": "data"
+  },
+  {
+   "s": "station_500101029",
+   "p": "partOfSystem",
+   "o": "YouBike_Taipei",
+   "kind": "data"
+  },
+  {
+   "s": "station_500101030",
+   "p": "partOfSystem",
+   "o": "YouBike_Taipei",
+   "kind": "data"
+  },
+  {
+   "s": "station_500101032",
+   "p": "partOfSystem",
+   "o": "YouBike_Taipei",
+   "kind": "data"
+  },
+  {
+   "s": "station_500101033",
+   "p": "partOfSystem",
+   "o": "YouBike_Taipei",
+   "kind": "data"
+  },
+  {
+   "s": "station_500101193",
+   "p": "partOfSystem",
+   "o": "YouBike_Taipei",
+   "kind": "data"
+  },
+  {
+   "s": "station_500101219",
+   "p": "partOfSystem",
+   "o": "YouBike_Taipei",
+   "kind": "data"
+  },
+  {
+   "s": "station_500119051",
+   "p": "partOfSystem",
+   "o": "YouBike_Taipei",
+   "kind": "data"
+  },
+  {
+   "s": "station_500119062",
+   "p": "partOfSystem",
+   "o": "YouBike_Taipei",
+   "kind": "data"
+  },
+  {
+   "s": "station_500119081",
+   "p": "partOfSystem",
+   "o": "YouBike_Taipei",
+   "kind": "data"
+  },
+  {
+   "s": "station_500119092",
+   "p": "partOfSystem",
+   "o": "YouBike_Taipei",
+   "kind": "data"
+  },
+  {
+   "s": "station_500101026",
+   "p": "partOfSystem",
+   "o": "YouBike_Taipei",
+   "kind": "data"
+  },
+  {
+   "s": "station_500101034",
+   "p": "partOfSystem",
+   "o": "YouBike_Taipei",
+   "kind": "data"
+  },
+  {
+   "s": "station_500101027",
+   "p": "partOfSystem",
+   "o": "YouBike_Taipei",
+   "kind": "data"
+  },
+  {
+   "s": "station_500101025",
+   "p": "partOfSystem",
+   "o": "YouBike_Taipei",
+   "kind": "data"
+  },
+  {
+   "s": "station_500101024",
+   "p": "partOfSystem",
+   "o": "YouBike_Taipei",
+   "kind": "data"
+  },
+  {
+   "s": "station_500101028",
+   "p": "partOfSystem",
+   "o": "YouBike_Taipei",
+   "kind": "data"
+  },
+  {
+   "s": "msg_balance_insufficient_rent",
+   "p": "shownDuring",
+   "o": "op_rental",
+   "kind": "data"
+  },
+  {
+   "s": "msg_card_in_use",
+   "p": "shownDuring",
+   "o": "op_rental",
+   "kind": "data"
+  },
+  {
+   "s": "msg_card_locked",
+   "p": "shownDuring",
+   "o": "op_rental",
+   "kind": "data"
+  },
+  {
+   "s": "msg_card_not_registered",
+   "p": "shownDuring",
+   "o": "op_rental",
+   "kind": "data"
+  },
+  {
+   "s": "msg_out_of_service",
+   "p": "shownDuring",
+   "o": "op_rental",
+   "kind": "data"
+  },
+  {
+   "s": "msg_previous_charge",
+   "p": "shownDuring",
+   "o": "op_rental",
+   "kind": "data"
+  },
+  {
+   "s": "msg_rental_limit",
+   "p": "shownDuring",
+   "o": "op_rental",
+   "kind": "data"
+  },
+  {
+   "s": "msg_tap_again",
+   "p": "shownDuring",
+   "o": "op_rental",
+   "kind": "data"
+  },
+  {
+   "s": "msg_timeout",
+   "p": "shownDuring",
+   "o": "op_rental",
+   "kind": "data"
+  },
+  {
+   "s": "msg_balance_insufficient_return",
+   "p": "shownDuring",
+   "o": "op_return",
+   "kind": "data"
+  },
+  {
+   "s": "msg_tap_again",
+   "p": "shownDuring",
+   "o": "op_return",
+   "kind": "data"
+  },
+  {
+   "s": "msg_wrong_card",
+   "p": "shownDuring",
+   "o": "op_return",
+   "kind": "data"
+  },
+  {
+   "s": "msg_unlock_card",
+   "p": "shownDuring",
+   "o": "op_temporary_parking",
+   "kind": "data"
+  },
+  {
+   "s": "msg_unlock_phone",
+   "p": "shownDuring",
+   "o": "op_temporary_parking",
+   "kind": "data"
+  },
+  {
+   "s": "msg_balance_insufficient_rent",
+   "p": "possibleCause",
+   "o": "cause_insufficient_balance",
+   "kind": "data"
+  },
+  {
+   "s": "msg_balance_insufficient_return",
+   "p": "possibleCause",
+   "o": "cause_insufficient_balance",
+   "kind": "data"
+  },
+  {
+   "s": "msg_card_in_use",
+   "p": "possibleCause",
+   "o": "cause_no_return_record",
+   "kind": "data"
+  },
+  {
+   "s": "msg_card_locked",
+   "p": "possibleCause",
+   "o": "cause_abnormal_card_record",
+   "kind": "data"
+  },
+  {
+   "s": "msg_card_not_registered",
+   "p": "possibleCause",
+   "o": "cause_card_not_registered",
+   "kind": "data"
+  },
+  {
+   "s": "msg_out_of_service",
+   "p": "possibleCause",
+   "o": "cause_communication_fault",
+   "kind": "data"
+  },
+  {
+   "s": "msg_out_of_service",
+   "p": "possibleCause",
+   "o": "cause_low_battery",
+   "kind": "data"
+  },
+  {
+   "s": "msg_previous_charge",
+   "p": "possibleCause",
+   "o": "cause_unpaid_previous_fee",
+   "kind": "data"
+  },
+  {
+   "s": "msg_rental_limit",
+   "p": "possibleCause",
+   "o": "cause_re_rent_same_station",
+   "kind": "data"
+  },
+  {
+   "s": "msg_tap_again",
+   "p": "possibleCause",
+   "o": "cause_card_read_failure",
+   "kind": "data"
+  },
+  {
+   "s": "msg_timeout",
+   "p": "possibleCause",
+   "o": "cause_not_pulled_in_time",
+   "kind": "data"
+  },
+  {
+   "s": "msg_unlock_card",
+   "p": "possibleCause",
+   "o": "cause_different_card_or_bike",
+   "kind": "data"
+  },
+  {
+   "s": "msg_unlock_phone",
+   "p": "possibleCause",
+   "o": "cause_different_phone_or_bike",
+   "kind": "data"
+  },
+  {
+   "s": "msg_wrong_card",
+   "p": "possibleCause",
+   "o": "cause_different_card",
+   "kind": "data"
+  },
+  {
+   "s": "msg_card_in_use",
+   "p": "contactChannel",
+   "o": "customer_service_taipei",
+   "kind": "data"
+  },
+  {
+   "s": "msg_card_locked",
+   "p": "contactChannel",
+   "o": "customer_service_taipei",
+   "kind": "data"
+  },
+  {
+   "s": "msg_unlock_card",
+   "p": "contactChannel",
+   "o": "customer_service_taipei",
+   "kind": "data"
+  },
+  {
+   "s": "msg_unlock_phone",
+   "p": "contactChannel",
+   "o": "customer_service_taipei",
+   "kind": "data"
+  },
+  {
+   "s": "ext_100",
+   "p": "refersTo",
+   "o": "unit_graduate_institute_of_electro_optical_engineering",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_115",
+   "p": "refersTo",
+   "o": "unit_college_of_liberal_arts_and_social_sciences",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_116",
+   "p": "refersTo",
+   "o": "unit_department_of_applied_foreign_languages",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_117",
+   "p": "refersTo",
+   "o": "unit_graduate_institute_of_digital_learning_and_education",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_118",
+   "p": "refersTo",
+   "o": "unit_department_of_humanities_and_social_sciences",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_119",
+   "p": "refersTo",
+   "o": "unit_teacher_education_center",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_120",
+   "p": "refersTo",
+   "o": "unit_department_of_computer_science_and_information_engineering",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_173",
+   "p": "refersTo",
+   "o": "e1",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_75",
+   "p": "refersTo",
+   "o": "e1",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_19",
+   "p": "refersTo",
+   "o": "e1",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_269",
+   "p": "refersTo",
+   "o": "YouBike_Taipei",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_247",
+   "p": "refersTo",
+   "o": "YouBike_Taipei",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_182",
+   "p": "refersTo",
+   "o": "YouBike_Taipei",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_291",
+   "p": "refersTo",
+   "o": "t3",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_181",
+   "p": "refersTo",
+   "o": "t3",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_49",
+   "p": "refersTo",
+   "o": "t3",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_318",
+   "p": "refersTo",
+   "o": "station_500101026",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_154",
+   "p": "refersTo",
+   "o": "station_500101026",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_323",
+   "p": "refersTo",
+   "o": "station_500101028",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_155",
+   "p": "refersTo",
+   "o": "station_500101028",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_329",
+   "p": "refersTo",
+   "o": "station_500101030",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_331",
+   "p": "refersTo",
+   "o": "station_500101032",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_332",
+   "p": "refersTo",
+   "o": "station_500101033",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_36",
+   "p": "refersTo",
+   "o": "unit_office_of_research_development",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_37",
+   "p": "refersTo",
+   "o": "unit_office_of_international_affairs",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_38",
+   "p": "refersTo",
+   "o": "unit_office_of_environmental_and_safety",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_39",
+   "p": "refersTo",
+   "o": "unit_uptp_project_office",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_40",
+   "p": "refersTo",
+   "o": "unit_continuing_education_center",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_41",
+   "p": "refersTo",
+   "o": "unit_language_center",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_42",
+   "p": "refersTo",
+   "o": "unit_center_for_teaching_and_learning_development",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_43",
+   "p": "refersTo",
+   "o": "unit_general_academic_affairs_division",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_44",
+   "p": "refersTo",
+   "o": "unit_student_learning_center_learning_discussion_rooms",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_45",
+   "p": "refersTo",
+   "o": "unit_graduate_institute_of_finance",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_46",
+   "p": "refersTo",
+   "o": "unit_graduate_institute_of_color_and_illumination_technology",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_48",
+   "p": "refersTo",
+   "o": "unit_ib_exhibition_area_a_and_b",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_76",
+   "p": "refersTo",
+   "o": "unit_department_of_mechanical_engineering",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_77",
+   "p": "refersTo",
+   "o": "unit_department_of_materials_science_and_engineering",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_87",
+   "p": "refersTo",
+   "o": "unit_college_of_management",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_88",
+   "p": "refersTo",
+   "o": "unit_department_of_industrial_management",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_89",
+   "p": "refersTo",
+   "o": "unit_department_of_business_administration",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_90",
+   "p": "refersTo",
+   "o": "unit_department_of_information_management",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_91",
+   "p": "refersTo",
+   "o": "unit_graduate_institute_of_management",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_98",
+   "p": "refersTo",
+   "o": "unit_department_of_electronic_engineering",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_99",
+   "p": "refersTo",
+   "o": "unit_department_of_electrical_engineering",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_10",
+   "p": "refersTo",
+   "o": "unit_accounting_office",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_102",
+   "p": "refersTo",
+   "o": "caf_t2",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_107",
+   "p": "refersTo",
+   "o": "unit_college_of_design",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_108",
+   "p": "refersTo",
+   "o": "unit_department_of_architecture",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_109",
+   "p": "refersTo",
+   "o": "unit_department_of_design",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_11",
+   "p": "refersTo",
+   "o": "unit_personnel_office",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_110",
+   "p": "refersTo",
+   "o": "unit_computer_center",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_111",
+   "p": "refersTo",
+   "o": "unit_rb_101_conference_room",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_112",
+   "p": "refersTo",
+   "o": "unit_rb_102_international_conference_room",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_113",
+   "p": "refersTo",
+   "o": "unit_rb_105_lecture_hall",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_12",
+   "p": "refersTo",
+   "o": "unit_office_of_academic_affairs",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_124",
+   "p": "refersTo",
+   "o": "unit_college_of_applied_sciences",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_125",
+   "p": "refersTo",
+   "o": "unit_graduate_institute_of_applied_science_and_technology",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_126",
+   "p": "refersTo",
+   "o": "unit_graduate_institute_of_biomedical_engineering",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_127",
+   "p": "refersTo",
+   "o": "unit_graduate_institute_of_patent",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_128",
+   "p": "refersTo",
+   "o": "unit_bachelor_s_program_of_applied_science_and_technology",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_129",
+   "p": "refersTo",
+   "o": "unit_inter_disciplinary_bachelor_s_program",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_13",
+   "p": "refersTo",
+   "o": "unit_office_of_general_affairs",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_130",
+   "p": "refersTo",
+   "o": "unit_graduate_institute_of_technology_management",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_135",
+   "p": "refersTo",
+   "o": "unit_industry_academia_innovation_college",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_136",
+   "p": "refersTo",
+   "o": "unit_taiwan_high_speed_3d_printing_research_center",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_14",
+   "p": "refersTo",
+   "o": "unit_university_archives",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_144",
+   "p": "refersTo",
+   "o": "e2",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_290",
+   "p": "refersTo",
+   "o": "e2",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_79",
+   "p": "refersTo",
+   "o": "e2",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_145",
+   "p": "refersTo",
+   "o": "industry40",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_159",
+   "p": "refersTo",
+   "o": "ia",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_28",
+   "p": "refersTo",
+   "o": "ia",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_16",
+   "p": "refersTo",
+   "o": "unit_office_of_student_affairs",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_161",
+   "p": "refersTo",
+   "o": "minzu_jhs",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_103",
+   "p": "refersTo",
+   "o": "minzu_jhs",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_17",
+   "p": "refersTo",
+   "o": "unit_indigenous_students_resource_center",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_170",
+   "p": "refersTo",
+   "o": "athletic_field",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_72",
+   "p": "refersTo",
+   "o": "athletic_field",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_171",
+   "p": "refersTo",
+   "o": "ad",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_83",
+   "p": "refersTo",
+   "o": "ad",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_1",
+   "p": "refersTo",
+   "o": "ad",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_172",
+   "p": "refersTo",
+   "o": "shuttle_3u",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_302",
+   "p": "refersTo",
+   "o": "shuttle_3u",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_174",
+   "p": "refersTo",
+   "o": "t4",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_6",
+   "p": "refersTo",
+   "o": "t4",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_114",
+   "p": "refersTo",
+   "o": "t4",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_176",
+   "p": "refersTo",
+   "o": "dorm3",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_20",
+   "p": "refersTo",
+   "o": "caf2",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_21",
+   "p": "refersTo",
+   "o": "post",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_22",
+   "p": "refersTo",
+   "o": "caf1",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_24",
+   "p": "refersTo",
+   "o": "unit_physical_education_office",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_25",
+   "p": "refersTo",
+   "o": "unit_health_center",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_292",
+   "p": "refersTo",
+   "o": "dorm2",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_150",
+   "p": "refersTo",
+   "o": "dorm2",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_293",
+   "p": "refersTo",
+   "o": "dorm1",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_175",
+   "p": "refersTo",
+   "o": "dorm1",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_298",
+   "p": "refersTo",
+   "o": "scooter_front",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_301",
+   "p": "refersTo",
+   "o": "security_main",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_303",
+   "p": "refersTo",
+   "o": "car_parking_ln41",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_304",
+   "p": "refersTo",
+   "o": "parking_entrance",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_32",
+   "p": "refersTo",
+   "o": "parking_entrance",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_289",
+   "p": "refersTo",
+   "o": "parking_entrance",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_307",
+   "p": "refersTo",
+   "o": "security_ln155",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_308",
+   "p": "refersTo",
+   "o": "security_ln41",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_311",
+   "p": "refersTo",
+   "o": "ceremonial_stand",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_317",
+   "p": "refersTo",
+   "o": "taipower",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_148",
+   "p": "refersTo",
+   "o": "taipower",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_324",
+   "p": "refersTo",
+   "o": "NTU_Dist",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_340",
+   "p": "refersTo",
+   "o": "NTU_Dist",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_326",
+   "p": "refersTo",
+   "o": "Daan_District",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_314",
+   "p": "refersTo",
+   "o": "Daan_District",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_337",
+   "p": "refersTo",
+   "o": "station_500101219",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_50",
+   "p": "refersTo",
+   "o": "unit_property_management_division",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_51",
+   "p": "refersTo",
+   "o": "unit_documentation_division",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_54",
+   "p": "refersTo",
+   "o": "gate_back_dorm",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_288",
+   "p": "refersTo",
+   "o": "gate_back_dorm",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_57",
+   "p": "refersTo",
+   "o": "unit_advanced_membrane_materials_research_center",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_58",
+   "p": "refersTo",
+   "o": "unit_igs_ntust_ai_game_research_center",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_59",
+   "p": "refersTo",
+   "o": "unit_digital_development_research_center",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_60",
+   "p": "refersTo",
+   "o": "unit_taiwan_tech_alumni_association",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_61",
+   "p": "refersTo",
+   "o": "unit_office_of_industry_academia_collaboration",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_62",
+   "p": "refersTo",
+   "o": "unit_business_incubator_center",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_63",
+   "p": "refersTo",
+   "o": "unit_enterprise_service_center",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_64",
+   "p": "refersTo",
+   "o": "unit_intellectual_property_and_technology_transfer_center",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_65",
+   "p": "refersTo",
+   "o": "unit_taiwan_tech_gloria",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_66",
+   "p": "refersTo",
+   "o": "unit_wireless_communication_and_electromagnetic_compatibility_research_center",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_67",
+   "p": "refersTo",
+   "o": "unit_center_for_iot_innovation",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_68",
+   "p": "refersTo",
+   "o": "unit_center_for_general_education",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_69",
+   "p": "refersTo",
+   "o": "unit_taiwan_information_security_center_twisc",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_7",
+   "p": "refersTo",
+   "o": "unit_office_of_the_president",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_70",
+   "p": "refersTo",
+   "o": "unit_center_for_sustainability_development_and_institutional_research",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_73",
+   "p": "refersTo",
+   "o": "unit_college_of_engineering",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_74",
+   "p": "refersTo",
+   "o": "unit_graduate_institute_of_automation_and_control",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_8",
+   "p": "refersTo",
+   "o": "unit_office_of_the_executive_vice_president",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_80",
+   "p": "refersTo",
+   "o": "unit_department_of_chemical_engineering",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_9",
+   "p": "refersTo",
+   "o": "unit_secretarial_office",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_143",
+   "p": "refersTo",
+   "o": "t2",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_101",
+   "p": "refersTo",
+   "o": "t2",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_93",
+   "p": "refersTo",
+   "o": "t2",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_146",
+   "p": "refersTo",
+   "o": "gongguan_es",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_167",
+   "p": "refersTo",
+   "o": "ib",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_5",
+   "p": "refersTo",
+   "o": "ib",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_29",
+   "p": "refersTo",
+   "o": "ib",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_169",
+   "p": "refersTo",
+   "o": "gate_main",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_2",
+   "p": "refersTo",
+   "o": "gate_main",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_177",
+   "p": "refersTo",
+   "o": "fdorm1",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_23",
+   "p": "refersTo",
+   "o": "volleyball",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_299",
+   "p": "refersTo",
+   "o": "go_station",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_300",
+   "p": "refersTo",
+   "o": "shuttle_huaxia",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_55",
+   "p": "refersTo",
+   "o": "caf_ia",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_94",
+   "p": "refersTo",
+   "o": "ee",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_95",
+   "p": "refersTo",
+   "o": "ee",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_0",
+   "p": "refersTo",
+   "o": "au",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_122",
+   "p": "refersTo",
+   "o": "rb",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_4",
+   "p": "refersTo",
+   "o": "rb",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_104",
+   "p": "refersTo",
+   "o": "rb",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_152",
+   "p": "refersTo",
+   "o": "grad_parking",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_160",
+   "p": "refersTo",
+   "o": "tr",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_123",
+   "p": "refersTo",
+   "o": "tr",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_168",
+   "p": "refersTo",
+   "o": "station_500101025",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_315",
+   "p": "refersTo",
+   "o": "station_500101025",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_178",
+   "p": "refersTo",
+   "o": "fdorm2",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_179",
+   "p": "refersTo",
+   "o": "ih1",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_56",
+   "p": "refersTo",
+   "o": "ntu_cancer",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_121",
+   "p": "refersTo",
+   "o": "tennis",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_147",
+   "p": "refersTo",
+   "o": "military_base",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_287",
+   "p": "refersTo",
+   "o": "gate_back",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_97",
+   "p": "refersTo",
+   "o": "gate_back",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_312",
+   "p": "refersTo",
+   "o": "basketball",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_344",
+   "p": "refersTo",
+   "o": "station_500119062",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_347",
+   "p": "refersTo",
+   "o": "station_500119092",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_105",
+   "p": "refersTo",
+   "o": "t1",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_71",
+   "p": "refersTo",
+   "o": "t1",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_132",
+   "p": "refersTo",
+   "o": "parking_ln155",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_151",
+   "p": "refersTo",
+   "o": "fdorm3",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_153",
+   "p": "refersTo",
+   "o": "station_500101027",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_321",
+   "p": "refersTo",
+   "o": "station_500101027",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_86",
+   "p": "refersTo",
+   "o": "ma",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_133",
+   "p": "refersTo",
+   "o": "ntu_vet",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_27",
+   "p": "refersTo",
+   "o": "pool",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_325",
+   "p": "refersTo",
+   "o": "station_500101029",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_335",
+   "p": "refersTo",
+   "o": "station_500101193",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_342",
+   "p": "refersTo",
+   "o": "station_500119051",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_53",
+   "p": "refersTo",
+   "o": "ih2",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_313",
+   "p": "refersTo",
+   "o": "station_500101024",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_157",
+   "p": "refersTo",
+   "o": "station_500101024",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_333",
+   "p": "refersTo",
+   "o": "station_500101034",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_345",
+   "p": "refersTo",
+   "o": "station_500119081",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_15",
+   "p": "refersTo",
+   "o": "s",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_18",
+   "p": "refersTo",
+   "o": "gym",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_3",
+   "p": "refersTo",
+   "o": "library",
+   "kind": "resolution"
+  },
+  {
+   "s": "ext_96",
+   "p": "refersTo",
+   "o": "haoyang",
+   "kind": "resolution"
+  }
+ ],
+ "stations": {
+  "station_500101024": "NTUST(Main Gate)",
+  "station_500101025": "NTUST(Side Gate)",
+  "station_500101026": "Gongguan Park",
+  "station_500101027": "NTUST(Back Gate)",
+  "station_500101028": "NTU Cancer Center",
+  "station_500101029": "NTU Environment Research Building",
+  "station_500101030": "NTU Yonglin Biomedical Engineering Hall",
+  "station_500101032": "NTU 1st Men's Dorm",
+  "station_500101033": "NTU 6th Men's Dorm",
+  "station_500101034": "NTU Veterinary Hospital",
+  "station_500101193": "Keelung Rd. & Changxing St. Intersection",
+  "station_500101219": "Aly. 19， Ln. 113， Sec. 4， Roosevelt Rd.",
+  "station_500119044": "NTU Courtesy House(Southeast)",
+  "station_500119051": "NTU Parking lot(Motorcycle)",
+  "station_500119062": "NTU Gongguan Car Park (Northwest)",
+  "station_500119081": "NTU Teaching and Research Building(North)",
+  "station_500119092": "NTU Bldg.1 College of Management"
+ },
+ "schema": {
+  "classes": [
+   {
+    "id": "AcademicBuilding",
+    "parent": "Building",
+    "root": "Place",
+    "ext": null,
+    "n": 10,
+    "comment": ""
+   },
+   {
+    "id": "AcademicUnit",
+    "parent": "OrganizationUnit",
+    "root": "OrganizationUnit",
+    "ext": null,
+    "n": 33,
+    "comment": ""
+   },
+   {
+    "id": "AdministrationBuilding",
+    "parent": "Building",
+    "root": "Place",
+    "ext": null,
+    "n": 5,
+    "comment": ""
+   },
+   {
+    "id": "AdministrativeUnit",
+    "parent": "OrganizationUnit",
+    "root": "OrganizationUnit",
+    "ext": null,
+    "n": 40,
+    "comment": ""
+   },
+   {
+    "id": "Association",
+    "parent": "AdministrativeUnit",
+    "root": "OrganizationUnit",
+    "ext": null,
+    "n": 1,
+    "comment": ""
+   },
+   {
+    "id": "Building",
+    "parent": "Place",
+    "root": "Place",
+    "ext": null,
+    "n": 29,
+    "comment": ""
+   },
+   {
+    "id": "BusStop",
+    "parent": "TransportStop",
+    "root": "Place",
+    "ext": "schema:BusStop",
+    "n": 2,
+    "comment": ""
+   },
+   {
+    "id": "Campus",
+    "parent": "Place",
+    "root": "Place",
+    "ext": null,
+    "n": 1,
+    "comment": ""
+   },
+   {
+    "id": "Cause",
+    "parent": null,
+    "root": "Cause",
+    "ext": null,
+    "n": 13,
+    "comment": "A reason behind a screen message (low battery, balance too low, ...)."
+   },
+   {
+    "id": "Center",
+    "parent": "AdministrativeUnit",
+    "root": "OrganizationUnit",
+    "ext": null,
+    "n": 18,
+    "comment": ""
+   },
+   {
+    "id": "College",
+    "parent": "AcademicUnit",
+    "root": "OrganizationUnit",
+    "ext": null,
+    "n": 7,
+    "comment": ""
+   },
+   {
+    "id": "Department",
+    "parent": "AcademicUnit",
+    "root": "OrganizationUnit",
+    "ext": null,
+    "n": 14,
+    "comment": ""
+   },
+   {
+    "id": "DiningFacility",
+    "parent": "Facility",
+    "root": "Place",
+    "ext": "schema:FoodEstablishment",
+    "n": 4,
+    "comment": ""
+   },
+   {
+    "id": "District",
+    "parent": "Place",
+    "root": "Place",
+    "ext": null,
+    "n": 2,
+    "comment": ""
+   },
+   {
+    "id": "Dormitory",
+    "parent": "Building",
+    "root": "Place",
+    "ext": "schema:Residence",
+    "n": 9,
+    "comment": ""
+   },
+   {
+    "id": "ExtractedEntity",
+    "parent": null,
+    "root": "ExtractedEntity",
+    "ext": "prov:Entity",
+    "n": 0,
+    "comment": "An entity found in the text by the GraphRAG extraction step (LLM). It is typed with the ontology class of its entity type and linked to the curated instance it names by cy:refersTo (entity resolution)."
+   },
+   {
+    "id": "Facility",
+    "parent": "Place",
+    "root": "Place",
+    "ext": null,
+    "n": 22,
+    "comment": ""
+   },
+   {
+    "id": "Fee",
+    "parent": "Policy",
+    "root": "Policy",
+    "ext": "schema:PriceSpecification",
+    "n": 0,
+    "comment": ""
+   },
+   {
+    "id": "Gate",
+    "parent": "Place",
+    "root": "Place",
+    "ext": null,
+    "n": 3,
+    "comment": "An entrance of the campus. Riders leave by a gate to reach a station."
+   },
+   {
+    "id": "GraduateInstitute",
+    "parent": "AcademicUnit",
+    "root": "OrganizationUnit",
+    "ext": null,
+    "n": 10,
+    "comment": ""
+   },
+   {
+    "id": "Landmark",
+    "parent": "Place",
+    "root": "Place",
+    "ext": null,
+    "n": 6,
+    "comment": ""
+   },
+   {
+    "id": "NeighbourPlace",
+    "parent": "Landmark",
+    "root": "Place",
+    "ext": null,
+    "n": 6,
+    "comment": "A place just outside the campus that riders use to find a station (school, hospital, ...)."
+   },
+   {
+    "id": "Office",
+    "parent": "AdministrativeUnit",
+    "root": "OrganizationUnit",
+    "ext": null,
+    "n": 21,
+    "comment": ""
+   },
+   {
+    "id": "Operation",
+    "parent": null,
+    "root": "Operation",
+    "ext": null,
+    "n": 3,
+    "comment": "Something a rider does with a bike: rental, return, temporary parking."
+   },
+   {
+    "id": "OrganizationUnit",
+    "parent": null,
+    "root": "OrganizationUnit",
+    "ext": "schema:Organization",
+    "n": 73,
+    "comment": "A college, department, office or centre of the university."
+   },
+   {
+    "id": "ParkingFacility",
+    "parent": "Facility",
+    "root": "Place",
+    "ext": "schema:ParkingFacility",
+    "n": 6,
+    "comment": ""
+   },
+   {
+    "id": "PaymentMethod",
+    "parent": "Policy",
+    "root": "Policy",
+    "ext": "schema:PaymentMethod",
+    "n": 0,
+    "comment": ""
+   },
+   {
+    "id": "Place",
+    "parent": null,
+    "root": "Place",
+    "ext": "schema:Place",
+    "n": 100,
+    "comment": "Anything with a location on or near the campus."
+   },
+   {
+    "id": "Policy",
+    "parent": null,
+    "root": "Policy",
+    "ext": null,
+    "n": 0,
+    "comment": "A YouBike rule, fee or payment method."
+   },
+   {
+    "id": "Program",
+    "parent": "AcademicUnit",
+    "root": "OrganizationUnit",
+    "ext": null,
+    "n": 2,
+    "comment": ""
+   },
+   {
+    "id": "PublicBuilding",
+    "parent": "Building",
+    "root": "Place",
+    "ext": null,
+    "n": 3,
+    "comment": "Library, auditorium, post office."
+   },
+   {
+    "id": "ResearchBuilding",
+    "parent": "Building",
+    "root": "Place",
+    "ext": null,
+    "n": 1,
+    "comment": ""
+   },
+   {
+    "id": "Road",
+    "parent": "Place",
+    "root": "Place",
+    "ext": null,
+    "n": 0,
+    "comment": ""
+   },
+   {
+    "id": "Room",
+    "parent": "Place",
+    "root": "Place",
+    "ext": null,
+    "n": 6,
+    "comment": "A bookable room or area inside a building."
+   },
+   {
+    "id": "Rule",
+    "parent": "Policy",
+    "root": "Policy",
+    "ext": null,
+    "n": 0,
+    "comment": ""
+   },
+   {
+    "id": "ScreenMessage",
+    "parent": null,
+    "root": "ScreenMessage",
+    "ext": null,
+    "n": 13,
+    "comment": "A message shown on the screen of a YouBike 2.0 bike when renting, returning or parking."
+   },
+   {
+    "id": "SecurityPost",
+    "parent": "Facility",
+    "root": "Place",
+    "ext": null,
+    "n": 3,
+    "comment": ""
+   },
+   {
+    "id": "Service",
+    "parent": null,
+    "root": "Service",
+    "ext": "schema:Service",
+    "n": 1,
+    "comment": "A service offered to riders or students (YouBike 2.0, the full-station extra-time function, the campus shuttle, ...)."
+   },
+   {
+    "id": "ServiceChannel",
+    "parent": null,
+    "root": "ServiceChannel",
+    "ext": "schema:ContactPoint",
+    "n": 1,
+    "comment": "A way to reach customer service."
+   },
+   {
+    "id": "ServiceFacility",
+    "parent": "Facility",
+    "root": "Place",
+    "ext": null,
+    "n": 2,
+    "comment": ""
+   },
+   {
+    "id": "SportsFacility",
+    "parent": "Facility",
+    "root": "Place",
+    "ext": "schema:SportsActivityLocation",
+    "n": 7,
+    "comment": ""
+   },
+   {
+    "id": "TransportStop",
+    "parent": "Place",
+    "root": "Place",
+    "ext": null,
+    "n": 19,
+    "comment": ""
+   },
+   {
+    "id": "UserGroup",
+    "parent": null,
+    "root": "UserGroup",
+    "ext": "schema:Audience",
+    "n": 0,
+    "comment": "A group of riders a rule applies to (members, one-time users, foreign visitors, ...)."
+   },
+   {
+    "id": "VirtualPoint",
+    "parent": "Place",
+    "root": "Place",
+    "ext": null,
+    "n": 13,
+    "comment": "A 360-degree panorama of the iStaging virtual tour, taken at one spot on a campus path. Hotspot links between panoramas form the walkway graph."
+   },
+   {
+    "id": "YouBikeStation",
+    "parent": "TransportStop",
+    "root": "Place",
+    "ext": null,
+    "n": 17,
+    "comment": "A docked bike-share station. Same concept as a GBFS station (station_information.json); OpenStreetMap tags it amenity=bicycle_rental."
+   }
+  ],
+  "properties": [
+   {
+    "id": "contactChannel",
+    "domain": [
+     "ScreenMessage"
+    ],
+    "range": "ServiceChannel",
+    "marks": [],
+    "n": 4
+   },
+   {
+    "id": "housedIn",
+    "domain": [
+     "OrganizationUnit"
+    ],
+    "range": "Building",
+    "marks": [
+     "inverse: hosts"
+    ],
+    "n": 73
+   },
+   {
+    "id": "landmarkNear",
+    "domain": [
+     "YouBikeStation"
+    ],
+    "range": "Place",
+    "marks": [],
+    "n": 17
+   },
+   {
+    "id": "linksTo",
+    "domain": [
+     "VirtualPoint"
+    ],
+    "range": "VirtualPoint",
+    "marks": [
+     "symmetric"
+    ],
+    "n": 24
+   },
+   {
+    "id": "locatedIn",
+    "domain": [
+     "Place"
+    ],
+    "range": "Place",
+    "marks": [
+     "transitive"
+    ],
+    "n": 146
+   },
+   {
+    "id": "nearestGate",
+    "domain": [
+     "Place"
+    ],
+    "range": "Gate",
+    "marks": [],
+    "n": 52
+   },
+   {
+    "id": "nearestStation",
+    "domain": [
+     "Place",
+     "OrganizationUnit"
+    ],
+    "range": "YouBikeStation",
+    "marks": [
+     "property chain"
+    ],
+    "n": 128
+   },
+   {
+    "id": "partOfSystem",
+    "domain": [
+     "YouBikeStation"
+    ],
+    "range": "Service",
+    "marks": [],
+    "n": 17
+   },
+   {
+    "id": "possibleCause",
+    "domain": [
+     "ScreenMessage"
+    ],
+    "range": "Cause",
+    "marks": [],
+    "n": 14
+   },
+   {
+    "id": "refersTo",
+    "domain": [
+     "ExtractedEntity"
+    ],
+    "range": null,
+    "marks": [],
+    "n": 192
+   },
+   {
+    "id": "relatedTo",
+    "domain": [
+     "ExtractedEntity"
+    ],
+    "range": "ExtractedEntity",
+    "marks": [
+     "symmetric"
+    ],
+    "n": 828
+   },
+   {
+    "id": "shownDuring",
+    "domain": [
+     "ScreenMessage"
+    ],
+    "range": "Operation",
+    "marks": [],
+    "n": 14
+   },
+   {
+    "id": "shows",
+    "domain": [
+     "VirtualPoint"
+    ],
+    "range": "Place",
+    "marks": [
+     "inverse: shownIn"
+    ],
+    "n": 34
+   },
+   {
+    "id": "stationAt",
+    "domain": [
+     "VirtualPoint"
+    ],
+    "range": "YouBikeStation",
+    "marks": [
+     "subproperty of shows"
+    ],
+    "n": 3
+   }
+  ],
+  "datatype": [
+   {
+    "id": "address",
+    "domain": "",
+    "range": "xsd:string",
+    "reuses": "schema:address",
+    "n": 17
+   },
+   {
+    "id": "bikesAvailable",
+    "domain": "YouBikeStation",
+    "range": "xsd:nonNegativeInteger",
+    "reuses": "",
+    "n": 0
+   },
+   {
+    "id": "capacity",
+    "domain": "YouBikeStation",
+    "range": "xsd:nonNegativeInteger",
+    "reuses": "",
+    "n": 0
+   },
+   {
+    "id": "code",
+    "domain": "Place",
+    "range": "xsd:string",
+    "reuses": "",
+    "n": 15
+   },
+   {
+    "id": "degree",
+    "domain": "ExtractedEntity",
+    "range": "xsd:integer",
+    "reuses": "",
+    "n": 348
+   },
+   {
+    "id": "distanceToNearestGate",
+    "domain": "Place",
+    "range": "xsd:integer",
+    "reuses": "",
+    "n": 52
+   },
+   {
+    "id": "distanceToNearestStation",
+    "domain": "Place",
+    "range": "xsd:integer",
+    "reuses": "",
+    "n": 55
+   },
+   {
+    "id": "docksAvailable",
+    "domain": "YouBikeStation",
+    "range": "xsd:nonNegativeInteger",
+    "reuses": "",
+    "n": 0
+   },
+   {
+    "id": "extractedType",
+    "domain": "ExtractedEntity",
+    "range": "xsd:string",
+    "reuses": "",
+    "n": 348
+   },
+   {
+    "id": "inService",
+    "domain": "YouBikeStation",
+    "range": "xsd:boolean",
+    "reuses": "",
+    "n": 0
+   },
+   {
+    "id": "mapNumber",
+    "domain": "Place",
+    "range": "xsd:integer",
+    "reuses": "",
+    "n": 33
+   },
+   {
+    "id": "meaning",
+    "domain": "ScreenMessage",
+    "range": "xsd:string",
+    "reuses": "",
+    "n": 13
+   },
+   {
+    "id": "phone",
+    "domain": "ServiceChannel",
+    "range": "xsd:string",
+    "reuses": "schema:telephone",
+    "n": 2
+   },
+   {
+    "id": "stationNo",
+    "domain": "YouBikeStation",
+    "range": "xsd:string",
+    "reuses": "",
+    "n": 17
+   },
+   {
+    "id": "tourUrl",
+    "domain": "VirtualPoint",
+    "range": "xsd:anyURI",
+    "reuses": "schema:url",
+    "n": 13
+   },
+   {
+    "id": "whatToDo",
+    "domain": "ScreenMessage",
+    "range": "xsd:string",
+    "reuses": "",
+    "n": 11
+   }
+  ]
+ },
+ "counts": {
+  "nodes": 396,
+  "edges": 706,
+  "inferred_edges": 143,
+  "resolution_edges": 192
+ }
+}

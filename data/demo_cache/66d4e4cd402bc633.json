@@ -1,0 +1,728 @@
+{
+ "question": "I live in the 2nd Student Dormitory. Which YouBike station should I use, which gate do I leave by, and how do I recognise the station?",
+ "mode": "hybrid2",
+ "place": "2nd Student Dormitory",
+ "place_coords": [
+  25.012327,
+  121.542108
+ ],
+ "stations": [
+  {
+   "sno": "500101027",
+   "name": "NTUST(Back Gate)",
+   "name_zh": "臺灣科技大學後門",
+   "distance_m": 73,
+   "bikes": 4,
+   "free_docks": 95,
+   "active": true,
+   "updated": "2026-12-05 15:37:02",
+   "tour_url": "https://livetour.istaging.com/86265848-08c9-4adf-a1e2-3fb985c62184?index=6",
+   "lat": 25.01182,
+   "lng": 121.54165,
+   "tour_from": {
+    "id": "A06",
+    "name": "Path to the Back Gate"
+   },
+   "tour_path": [
+    "A06",
+    "A07",
+    "A08"
+   ]
+  },
+  {
+   "sno": "500101026",
+   "name": "Gongguan Park",
+   "name_zh": "公館公園",
+   "distance_m": 184,
+   "bikes": 2,
+   "free_docks": 49,
+   "active": true,
+   "updated": "2026-12-05 15:37:02",
+   "tour_url": "",
+   "lat": 25.01137,
+   "lng": 121.54062
+  },
+  {
+   "sno": "500101025",
+   "name": "NTUST(Side Gate)",
+   "name_zh": "臺灣科技大學側門",
+   "distance_m": 249,
+   "bikes": 9,
+   "free_docks": 88,
+   "active": true,
+   "updated": "2026-12-05 15:37:02",
+   "tour_url": "",
+   "lat": 25.01295,
+   "lng": 121.53973
+  },
+  {
+   "sno": "500101024",
+   "name": "NTUST(Main Gate)",
+   "name_zh": "臺灣科技大學正門",
+   "distance_m": 252,
+   "bikes": 8,
+   "free_docks": 41,
+   "active": true,
+   "updated": "2026-12-05 15:37:02",
+   "tour_url": "https://livetour.istaging.com/86265848-08c9-4adf-a1e2-3fb985c62184?index=6",
+   "lat": 25.01451,
+   "lng": 121.54142,
+   "tour_from": {
+    "id": "A06",
+    "name": "Path to the Back Gate"
+   },
+   "tour_path": [
+    "A06",
+    "A05",
+    "A04",
+    "A03",
+    "A01",
+    "A02"
+   ]
+  }
+ ],
+ "live_error": null,
+ "notes": [],
+ "answer": "**Station:** NTUST(Back Gate) station, about 73 m from the 2nd Student Dormitory.  \n**Why:** It is the nearest campus gate (Back Gate, Haoyang side) to the dormitory, about 40 m away. On the campus map, it is marked outside the Back Gate on Alley 68. Landmarks near it include the Haoyang Experimental Building (about 20 m) and the EE Building (about 20 m), both of which are close to the dormitory area. In our snapshots, it was not short of bikes or free docks during sampled hours (15:00–18:00), making it reliable for use.  \n**Backup:** Gongguan Park station, about 184 m away. Use this if you are going to the EE or T2 buildings or near Minzu Junior High School, but avoid it between 16:00 and 18:00 when it is often short of bikes (fewer than 3).  \n\n[Data: Facts (F1), (F2), (F3); Sources (158), (171), (191), (395), (394), (132), (45)]",
+ "sources": [
+  [
+   "facts",
+   "F1",
+   "The nearest campus gate to 2nd Student Dormitory is the Back Gate (Haoyang side), about 40 m."
+  ],
+  [
+   "facts",
+   "F2",
+   "NTUST(Back Gate) station is about 73 m from 2nd Student Dormitory in a straight line (the nearest). Its nearest campus gate is the Back Gate (Haoyang side), about 40 m, the same gate that is nearest to 2nd Student Dormitory. On the campus map it is marked outside the Back Gate on Alley 68. Landmark near it: Military Base (軍營), about 80 m. In the weekday snapshots it was not short of bikes or free docks in any sampled hour."
+  ],
+  [
+   "facts",
+   "F3",
+   "Gongguan Park station is about 184 m from 2nd Student Dormitory in a straight line (number 2 by distance). Its nearest campus gate is the Back Gate (Haoyang side), about 150 m, the same gate that is nearest to 2nd Student Dormitory. On the campus map it is marked on Lane 41, opposite the EE and T2 buildings. Landmark near it: Taipei Municipal Minzu Junior High School (民族國中), about 30 m. In the weekday snapshots it was often short (fewer than 3) of bikes at 16:00-18:00."
+  ],
+  [
+   "facts",
+   "F4",
+   "NTUST(Side Gate) station is about 249 m from 2nd Student Dormitory in a straight line (number 3 by distance). Its nearest campus gate is the Main Gate, about 120 m. On the campus map it is marked at the corner of Keelung Road and Lane 73, beside IB. Landmark near it: Taiwan Power Company Taipei Branch (臺電臺北市區營業處), about 90 m. In the weekday snapshots it was often short (fewer than 3) of bikes at 17:00-18:00, 21:00-23:00."
+  ],
+  [
+   "facts",
+   "F5",
+   "NTUST(Main Gate) station is about 252 m from 2nd Student Dormitory in a straight line (number 4 by distance). Its nearest campus gate is the Main Gate, about 120 m. On the campus map it is marked on Keelung Road in front of T1 and RB. In the weekday snapshots it was often short (fewer than 3) of bikes at 21:00-00:00."
+  ],
+  [
+   "facts",
+   "F6",
+   "The bike patterns come from snapshots of the stations on 6 weekdays (17 Nov to 04 Dec 2026). Only these hours have enough snapshots (at least 3 on 2 days) to say anything: 15:00-18:00, 21:00-00:00. Nothing is known about the other hours."
+  ],
+  [
+   "relationships",
+   "2ND STUDENT DORMITORY -> BACK GATE",
+   "The 2nd Student Dormitory is located nearby the Back Gate on Alley 68"
+  ],
+  [
+   "relationships",
+   "BACK GATE -> EE BUILDING",
+   "EE Building is located next to the Back Gate along Alley 68"
+  ],
+  [
+   "relationships",
+   "EE BUILDING -> NTUST(BACK GATE) STATION",
+   "EE Building is located about 20 meters from the NTUST(Back Gate) station on campus"
+  ],
+  [
+   "relationships",
+   "2ND STUDENT DORMITORY -> NTUST BACK GATE",
+   "2nd Student Dormitory is located near the NTUST Back Gate YouBike station"
+  ],
+  [
+   "relationships",
+   "NTUST BACK GATE -> LANE_41",
+   "Lane 41 is the road segment where the NTUST Back Gate YouBike station is located"
+  ],
+  [
+   "relationships",
+   "LANE_41 -> YOUBIKE2.0_GONGGUAN PARK",
+   "Lane 41 is the road segment where the YouBike2.0_Gongguan Park station is located"
+  ],
+  [
+   "relationships",
+   "SECOND STUDENT DORMITORY -> BACK GATE (HAOYANG SIDE)",
+   "The Back Gate (Haoyang side) is located between the 2nd Student Dormitory and the Haoyang Experimental Building on Alley 68"
+  ],
+  [
+   "relationships",
+   "BACK GATE (HAOYANG SIDE) -> NTUST(BACK GATE) STATION",
+   "The Back Gate (Haoyang side) is located about 40 meters from the NTUST(Back Gate) station"
+  ],
+  [
+   "relationships",
+   "BACK GATE (HAOYANG SIDE) -> HAOYANG EXPERIMENTAL BUILDING",
+   "The Back Gate (Haoyang side) is located between the 2nd Student Dormitory and the Haoyang Experimental Building on Alley 68"
+  ],
+  [
+   "relationships",
+   "HAOYANG EXPERIMENTAL BUILDING -> NTUST BACK GATE",
+   "Haoyang Experimental Building is located near the NTUST Back Gate YouBike station"
+  ],
+  [
+   "relationships",
+   "BACK GATE -> HAOYANG EXPERIMENTAL BUILDING",
+   "The Haoyang Experimental Building is located next to the Back Gate on Alley 68"
+  ],
+  [
+   "relationships",
+   "HAOYANG EXPERIMENTAL BUILDING -> NTUST(BACK GATE) STATION",
+   "Haoyang Experimental Building is located about 20 meters from the NTUST(Back Gate) station on campus"
+  ],
+  [
+   "relationships",
+   "BACK GATE -> NTUST BACK GATE",
+   "Back Gate is the location of the NTUST Back Gate YouBike station"
+  ],
+  [
+   "relationships",
+   "MAIN GATE -> YOUBIKE2.0_NTUST_MAIN_GATE",
+   "Main Gate is the location of the YouBike2.0_NTUST_MAIN_GATE station"
+  ],
+  [
+   "relationships",
+   "YOUBIKE2.0_NTUST_MAIN_GATE -> KEELUNG RD_SEC_4",
+   "Keelung Rd Sec 4 is the road segment where the YouBike2.0_NTUST_MAIN_GATE station is located"
+  ],
+  [
+   "relationships",
+   "KEELUNG RD_SEC_4 -> YOUBIKE2.0_GONGGUAN PARK",
+   "Keelung Rd Sec 4 is the road segment where the YouBike2.0_Gongguan Park station is located"
+  ],
+  [
+   "relationships",
+   "MAIN GATE -> NTUST(SIDE GATE) STATION",
+   "The Main Gate is located about 120 meters from NTUST(Side Gate) station"
+  ],
+  [
+   "relationships",
+   "YOUBIKE2.0_NTUST_MAIN_GATE -> YOUBIKE2.0_NTUST_SIDE_GATE",
+   "YouBike2.0_NTUST_MAIN_GATE and YouBike2.0_NTUST_SIDE_GATE are both located on Keelung Road and adjacent to IB"
+  ],
+  [
+   "relationships",
+   "MAIN_GATE -> IB",
+   "IB is located near the Main Gate on Keelung Road Section 4"
+  ],
+  [
+   "relationships",
+   "IB -> YOUBIKE2.0_NTUST_SIDE_GATE",
+   "YouBike2.0_NTUST_SIDE_GATE is located beside IB on Keelung Road and Lane 73"
+  ],
+  [
+   "relationships",
+   "BACK GATE -> INTERNATIONAL HOUSE 2",
+   "International House 2 is near the dormitory-side Back Gate"
+  ],
+  [
+   "relationships",
+   "MAIN GATE -> FIRST ACADEMIC BUILDING",
+   "The First Academic Building is located near the Main Gate on the Lane 155 side of Keelung Road"
+  ],
+  [
+   "relationships",
+   "MAIN GATE -> LANE 155",
+   "The Main Gate is located on Lane 155 at Taiwan Tech campus"
+  ],
+  [
+   "relationships",
+   "MAIN GATE -> RESEARCH BUILDING",
+   "The Research Building is located on the Lane 155 side of the Main Gate"
+  ],
+  [
+   "sources",
+   "dormitories",
+   "Source: Official Taiwan Tech campus layout map (國立臺灣科技大學校園平面配置圖, Layout of Taiwan Tech), read by the project team on 2026-11-15.\n\nStudent and faculty dormitories at Taiwan Tech\n\n1st Student Dormitory (第一學生宿舍)\nType: dormitory, number 26 on the campus map.\nLocation: The 1st Student Dormitory is on the Alley 68 side of campus, between the dormitory-side Back Gate and International House 1, which is attached to it.\n\n2nd Student Dormitory (第二學生宿舍)\nType: dormitory, number 27 on the campus map.\nLocation: The 2nd Student Dormitory is on the Alley 68 side of campus, between the 3rd Student Dormitory and the Back Gate near the Haoyang Experimental Building.\n\n3rd Student Dormitory (第三學生宿舍)\nType: dormitory, number 28 on the campus map.\nLocation: The 3rd Student Dormitory is on the Alley 68 side of campus, between International House 1 and the 2nd Student Dormitory.\n\n1st Faculty Dormitory (職務一舍)\nType: dormitory, number 29 on the campus map.\nLocation: The 1st Faculty Dormitory is outside the campus wall, across Alley 68 from the student dormitories.\n\n2nd Faculty Dormitory (職務二舍)\nType: dormitory, number 30 on the campus map.\nLocation: The 2nd Faculty Dormitory is outside the campus wall across Alley 68, between the 1st and 3rd Faculty Dormitories.\n\n3rd Faculty Dormitory (職務三舍)\nType: dormitory, number 31 on the campus map.\nLocation: The 3rd Faculty Dormitory is outside the campus wall across Alley 68, opposite the Back Gate near the Haoyang Experimental Building.\n\nInternational House 1 (國際"
+  ],
+  [
+   "sources",
+   "dormitories",
+   "30 on the campus map.\nLocation: The 2nd Faculty Dormitory is outside the campus wall across Alley 68, between the 1st and 3rd Faculty Dormitories.\n\n3rd Faculty Dormitory (職務三舍)\nType: dormitory, number 31 on the campus map.\nLocation: The 3rd Faculty Dormitory is outside the campus wall across Alley 68, opposite the Back Gate near the Haoyang Experimental Building.\n\nInternational House 1 (國際會館一館)\nType: dormitory, number 32 on the campus map.\nLocation: International House 1 is attached to the 1st Student Dormitory on the Alley 68 side of campus, next to the 3rd Student Dormitory.\n\nInternational House 2 (國際會館二館)\nType: dormitory, number 33 on the campus map.\nLocation: International House 2 is near the dormitory-side Back Gate, between the Swimming Pool and the T3 building.\n\nStudent dormitory area (學生宿舍區)\nType: dormitory.\nLocation: The student dormitories (the 1st, 2nd and 3rd Student Dormitories and International House 1) form a row along the Alley 68 side of campus, between the two back gates.\n"
+  ],
+  [
+   "sources",
+   "station_500101027",
+   "Source: YouBike 2.0 Taipei real-time API (data.gov.tw dataset 137993), station list retrieved 2026-11-18. Distances are straight-line distances computed by the project team from campus map coordinates.\n\nNTUST(Back Gate) station (臺灣科技大學後門) is a YouBike 2.0 station, station number 500101027.\nNTUST(Back Gate) station is in Daan Dist. (大安區), at Aly. 68， Ln. 41， Sec. 4， Keelung Rd. (基隆路四段41巷68弄臺科帆船大樓旁).\nCampus places nearest to NTUST(Back Gate) station: Haoyang Experimental Building (浩揚實驗大樓), about 20 m; EE Building (電資館), about 20 m; 3rd Faculty Dormitory (職務三舍), about 30 m.\nThe campus gate nearest to NTUST(Back Gate) station is the Back Gate (Haoyang side), about 40 m.\nA landmark outside campus near NTUST(Back Gate) station: Military Base (軍營), about 80 m.\nOn the official campus map, NTUST(Back Gate) station is marked outside the Back Gate on Alley 68.\nTypical weekday pattern (from 34 snapshots on 4 weekdays, 2026-11-17 to 2026-11-20): NTUST(Back Gate) station usually has at least 3 bikes and 3 free docks.\n"
+  ],
+  [
+   "sources",
+   "station_500101026",
+   "Source: YouBike 2.0 Taipei real-time API (data.gov.tw dataset 137993), station list retrieved 2026-11-18. Distances are straight-line distances computed by the project team from campus map coordinates.\n\nGongguan Park station (公館公園) is a YouBike 2.0 station, station number 500101026.\nGongguan Park station is in Daan Dist. (大安區), at Ln. 113， Sec. 4， Roosevelt Rd. & Ln. 41， Sec. 4， Keelung Rd. Intersection (羅斯福路四段113巷基隆路四段41巷口).\nCampus places nearest to Gongguan Park station: Second Academic Building (第二教學大樓), about 80 m; EE Building (電資館), about 100 m; T2 Cafeteria (第二教學大樓餐廳), about 110 m.\nThe campus gate nearest to Gongguan Park station is the Back Gate (Haoyang side), about 150 m.\nA landmark outside campus near Gongguan Park station: Taipei Municipal Minzu Junior High School (民族國中), about 30 m.\nOn the official campus map, Gongguan Park station is marked on Lane 41, opposite the EE and T2 buildings.\nTypical weekday pattern (from 34 snapshots on 4 weekdays, 2026-11-17 to 2026-11-20): Gongguan Park station usually has fewer than 3 bikes at 16:00-18:00.\n"
+  ],
+  [
+   "sources",
+   "station_500101025",
+   "Source: YouBike 2.0 Taipei real-time API (data.gov.tw dataset 137993), station list retrieved 2026-11-18. Distances are straight-line distances computed by the project team from campus map coordinates.\n\nNTUST(Side Gate) station (臺灣科技大學側門) is a YouBike 2.0 station, station number 500101025.\nNTUST(Side Gate) station is in Daan Dist. (大安區), at Ln. 73， Sec. 4， Keelung Rd. Intersection (基隆路四段73巷與基隆路口).\nCampus places nearest to NTUST(Side Gate) station: International Building (國際大樓), about 60 m; Engineering Building 2 (工程二館), about 110 m; Administration Building (行政大樓), about 140 m.\nThe campus gate nearest to NTUST(Side Gate) station is the Main Gate, about 120 m.\nA landmark outside campus near NTUST(Side Gate) station: Taiwan Power Company Taipei Branch (臺電臺北市區營業處), about 90 m.\nOn the official campus map, NTUST(Side Gate) station is marked at the corner of Keelung Road and Lane 73, beside IB.\nTypical weekday pattern (from 34 snapshots on 4 weekdays, 2026-11-17 to 2026-11-20): NTUST(Side Gate) station usually has fewer than 3 bikes at 17:00-18:00, 21:00-22:00.\n"
+  ],
+  [
+   "sources",
+   "campus_surroundings",
+   "- YouBike 2.0 station: Outside the Back Gate on Alley 68 (Alley 68, Lane 41, Keelung Rd Sec 4), named 臺灣科技大學後門 / NTUST(Back Gate) (station number 500101027). Nearby on the map: Haoyang Experimental Building, Back Gate, 2nd Student Dormitory, 3rd Faculty Dormitory.\n- YouBike 2.0 station: On Lane 41, opposite the EE and T2 buildings (Lane 41, Keelung Rd Sec 4), named YouBike2.0_公館公園 / YouBike2.0_Gongguan Park (station number 500101026). Nearby on the map: T2, EE, Minzu Junior High School.\n- YouBike 2.0 station: On Lane 155, opposite the Gymnasium and IA (Lane 155, Keelung Rd Sec 3), named YouBike2.0_臺大醫學院附設癌醫中心 / YouBike2.0_NTU Cancer Center (station number 500101028). Nearby on the map: Gymnasium, IA, NTU Cancer Center.\n- YouBike 2.0 station: On Lane 155, near the TR building (Lane 155, Keelung Rd Sec 3). Nearby on the map: TR, Athletic Field, NTU Veterinary Hospital.\n- YouBike 2.0 station: On Keelung Road in front of T1 and RB (Keelung Rd Sec 4), named YouBike2.0_臺灣科技大學正門 / YouBike2.0_NTUST(Main Gate) (station number 500101024). Nearby on the map: T1, RB, Athletic Field, Library.\n- YouBike 2.0 station: At the corner of Keelung Road and Lane 73, beside IB (Ke"
+  ]
+ ],
+ "seconds": 159.65678309998475,
+ "graph_context": {
+  "entities": [
+   "2ND STUDENT DORMITORY",
+   "SECOND STUDENT DORMITORY",
+   "BACK GATE",
+   "BACK GATE (HAOYANG SIDE)",
+   "MAIN GATE",
+   "MAIN_GATE",
+   "NTUST(BACK GATE) STATION",
+   "NTUST BACK GATE",
+   "YOUBIKE2.0_GONGGUAN PARK",
+   "NTUST(SIDE GATE) STATION",
+   "YOUBIKE2.0_NTUST_SIDE_GATE",
+   "EE BUILDING",
+   "LANE_41",
+   "HAOYANG EXPERIMENTAL BUILDING",
+   "YOUBIKE2.0_NTUST_MAIN_GATE",
+   "KEELUNG RD_SEC_4",
+   "IB",
+   "INTERNATIONAL HOUSE 2",
+   "FIRST ACADEMIC BUILDING",
+   "LANE 155",
+   "RESEARCH BUILDING"
+  ],
+  "relationships": [
+   [
+    "2ND STUDENT DORMITORY",
+    "BACK GATE"
+   ],
+   [
+    "BACK GATE",
+    "EE BUILDING"
+   ],
+   [
+    "EE BUILDING",
+    "NTUST(BACK GATE) STATION"
+   ],
+   [
+    "2ND STUDENT DORMITORY",
+    "NTUST BACK GATE"
+   ],
+   [
+    "NTUST BACK GATE",
+    "LANE_41"
+   ],
+   [
+    "LANE_41",
+    "YOUBIKE2.0_GONGGUAN PARK"
+   ],
+   [
+    "SECOND STUDENT DORMITORY",
+    "BACK GATE (HAOYANG SIDE)"
+   ],
+   [
+    "BACK GATE (HAOYANG SIDE)",
+    "NTUST(BACK GATE) STATION"
+   ],
+   [
+    "BACK GATE (HAOYANG SIDE)",
+    "HAOYANG EXPERIMENTAL BUILDING"
+   ],
+   [
+    "HAOYANG EXPERIMENTAL BUILDING",
+    "NTUST BACK GATE"
+   ],
+   [
+    "BACK GATE",
+    "HAOYANG EXPERIMENTAL BUILDING"
+   ],
+   [
+    "HAOYANG EXPERIMENTAL BUILDING",
+    "NTUST(BACK GATE) STATION"
+   ],
+   [
+    "BACK GATE",
+    "NTUST BACK GATE"
+   ],
+   [
+    "MAIN GATE",
+    "YOUBIKE2.0_NTUST_MAIN_GATE"
+   ],
+   [
+    "YOUBIKE2.0_NTUST_MAIN_GATE",
+    "KEELUNG RD_SEC_4"
+   ],
+   [
+    "KEELUNG RD_SEC_4",
+    "YOUBIKE2.0_GONGGUAN PARK"
+   ],
+   [
+    "MAIN GATE",
+    "NTUST(SIDE GATE) STATION"
+   ],
+   [
+    "YOUBIKE2.0_NTUST_MAIN_GATE",
+    "YOUBIKE2.0_NTUST_SIDE_GATE"
+   ],
+   [
+    "MAIN_GATE",
+    "IB"
+   ],
+   [
+    "IB",
+    "YOUBIKE2.0_NTUST_SIDE_GATE"
+   ],
+   [
+    "BACK GATE",
+    "INTERNATIONAL HOUSE 2"
+   ],
+   [
+    "MAIN GATE",
+    "FIRST ACADEMIC BUILDING"
+   ],
+   [
+    "MAIN GATE",
+    "LANE 155"
+   ],
+   [
+    "MAIN GATE",
+    "RESEARCH BUILDING"
+   ]
+  ],
+  "reports": [],
+  "sources": 6
+ },
+ "context": {
+  "sources": [
+   {
+    "id": "22",
+    "text": "Source: Official Taiwan Tech campus layout map (國立臺灣科技大學校園平面配置圖, Layout of Taiwan Tech), read by the project team on 2026-11-15.\n\nStudent and faculty dormitories at Taiwan Tech\n\n1st Student Dormitory (第一學生宿舍)\nType: dormitory, number 26 on the campus map.\nLocation: The 1st Student Dormitory is on the Alley 68 side of campus, between the dormitory-side Back Gate and International House 1, which is attached to it.\n\n2nd Student Dormitory (第二學生宿舍)\nType: dormitory, number 27 on the campus map.\nLocation: The 2nd Student Dormitory is on the Alley 68 side of campus, between the 3rd Student Dormitory and the Back Gate near the Haoyang Experimental Building.\n\n3rd Student Dormitory (第三學生宿舍)\nType: dormitory, number 28 on the campus map.\nLocation: The 3rd Student Dormitory is on the Alley 68 side of campus, between International House 1 and the 2nd Student Dormitory.\n\n1st Faculty Dormitory (職務一舍)\nType: dormitory, number 29 on the campus map.\nLocation: The 1st Faculty Dormitory is outside the campus wall, across Alley 68 from the student dormitories.\n\n2nd Faculty Dormitory (職務二舍)\nType: dormitory, number 30 on the campus map.\nLocation: The 2nd Faculty Dormitory is outside the campus wall across Alley 68, between the 1st and 3rd Faculty Dormitories.\n\n3rd Faculty Dormitory (職務三舍)\nType: dormitory, number 31 on the campus map.\nLocation: The 3rd Faculty Dormitory is outside the campus wall across Alley 68, opposite the Back Gate near the Haoyang Experimental Building.\n\nInternational House 1 (國際",
+    "doc": "dormitories"
+   },
+   {
+    "id": "23",
+    "text": "30 on the campus map.\nLocation: The 2nd Faculty Dormitory is outside the campus wall across Alley 68, between the 1st and 3rd Faculty Dormitories.\n\n3rd Faculty Dormitory (職務三舍)\nType: dormitory, number 31 on the campus map.\nLocation: The 3rd Faculty Dormitory is outside the campus wall across Alley 68, opposite the Back Gate near the Haoyang Experimental Building.\n\nInternational House 1 (國際會館一館)\nType: dormitory, number 32 on the campus map.\nLocation: International House 1 is attached to the 1st Student Dormitory on the Alley 68 side of campus, next to the 3rd Student Dormitory.\n\nInternational House 2 (國際會館二館)\nType: dormitory, number 33 on the campus map.\nLocation: International House 2 is near the dormitory-side Back Gate, between the Swimming Pool and the T3 building.\n\nStudent dormitory area (學生宿舍區)\nType: dormitory.\nLocation: The student dormitories (the 1st, 2nd and 3rd Student Dormitories and International House 1) form a row along the Alley 68 side of campus, between the two back gates.\n",
+    "doc": "dormitories"
+   },
+   {
+    "id": "45",
+    "text": "Source: YouBike 2.0 Taipei real-time API (data.gov.tw dataset 137993), station list retrieved 2026-11-18. Distances are straight-line distances computed by the project team from campus map coordinates.\n\nNTUST(Back Gate) station (臺灣科技大學後門) is a YouBike 2.0 station, station number 500101027.\nNTUST(Back Gate) station is in Daan Dist. (大安區), at Aly. 68， Ln. 41， Sec. 4， Keelung Rd. (基隆路四段41巷68弄臺科帆船大樓旁).\nCampus places nearest to NTUST(Back Gate) station: Haoyang Experimental Building (浩揚實驗大樓), about 20 m; EE Building (電資館), about 20 m; 3rd Faculty Dormitory (職務三舍), about 30 m.\nThe campus gate nearest to NTUST(Back Gate) station is the Back Gate (Haoyang side), about 40 m.\nA landmark outside campus near NTUST(Back Gate) station: Military Base (軍營), about 80 m.\nOn the official campus map, NTUST(Back Gate) station is marked outside the Back Gate on Alley 68.\nTypical weekday pattern (from 34 snapshots on 4 weekdays, 2026-11-17 to 2026-11-20): NTUST(Back Gate) station usually has at least 3 bikes and 3 free docks.\n",
+    "doc": "station_500101027"
+   },
+   {
+    "id": "44",
+    "text": "Source: YouBike 2.0 Taipei real-time API (data.gov.tw dataset 137993), station list retrieved 2026-11-18. Distances are straight-line distances computed by the project team from campus map coordinates.\n\nGongguan Park station (公館公園) is a YouBike 2.0 station, station number 500101026.\nGongguan Park station is in Daan Dist. (大安區), at Ln. 113， Sec. 4， Roosevelt Rd. & Ln. 41， Sec. 4， Keelung Rd. Intersection (羅斯福路四段113巷基隆路四段41巷口).\nCampus places nearest to Gongguan Park station: Second Academic Building (第二教學大樓), about 80 m; EE Building (電資館), about 100 m; T2 Cafeteria (第二教學大樓餐廳), about 110 m.\nThe campus gate nearest to Gongguan Park station is the Back Gate (Haoyang side), about 150 m.\nA landmark outside campus near Gongguan Park station: Taipei Municipal Minzu Junior High School (民族國中), about 30 m.\nOn the official campus map, Gongguan Park station is marked on Lane 41, opposite the EE and T2 buildings.\nTypical weekday pattern (from 34 snapshots on 4 weekdays, 2026-11-17 to 2026-11-20): Gongguan Park station usually has fewer than 3 bikes at 16:00-18:00.\n",
+    "doc": "station_500101026"
+   },
+   {
+    "id": "43",
+    "text": "Source: YouBike 2.0 Taipei real-time API (data.gov.tw dataset 137993), station list retrieved 2026-11-18. Distances are straight-line distances computed by the project team from campus map coordinates.\n\nNTUST(Side Gate) station (臺灣科技大學側門) is a YouBike 2.0 station, station number 500101025.\nNTUST(Side Gate) station is in Daan Dist. (大安區), at Ln. 73， Sec. 4， Keelung Rd. Intersection (基隆路四段73巷與基隆路口).\nCampus places nearest to NTUST(Side Gate) station: International Building (國際大樓), about 60 m; Engineering Building 2 (工程二館), about 110 m; Administration Building (行政大樓), about 140 m.\nThe campus gate nearest to NTUST(Side Gate) station is the Main Gate, about 120 m.\nA landmark outside campus near NTUST(Side Gate) station: Taiwan Power Company Taipei Branch (臺電臺北市區營業處), about 90 m.\nOn the official campus map, NTUST(Side Gate) station is marked at the corner of Keelung Road and Lane 73, beside IB.\nTypical weekday pattern (from 34 snapshots on 4 weekdays, 2026-11-17 to 2026-11-20): NTUST(Side Gate) station usually has fewer than 3 bikes at 17:00-18:00, 21:00-22:00.\n",
+    "doc": "station_500101025"
+   },
+   {
+    "id": "19",
+    "text": "- YouBike 2.0 station: Outside the Back Gate on Alley 68 (Alley 68, Lane 41, Keelung Rd Sec 4), named 臺灣科技大學後門 / NTUST(Back Gate) (station number 500101027). Nearby on the map: Haoyang Experimental Building, Back Gate, 2nd Student Dormitory, 3rd Faculty Dormitory.\n- YouBike 2.0 station: On Lane 41, opposite the EE and T2 buildings (Lane 41, Keelung Rd Sec 4), named YouBike2.0_公館公園 / YouBike2.0_Gongguan Park (station number 500101026). Nearby on the map: T2, EE, Minzu Junior High School.\n- YouBike 2.0 station: On Lane 155, opposite the Gymnasium and IA (Lane 155, Keelung Rd Sec 3), named YouBike2.0_臺大醫學院附設癌醫中心 / YouBike2.0_NTU Cancer Center (station number 500101028). Nearby on the map: Gymnasium, IA, NTU Cancer Center.\n- YouBike 2.0 station: On Lane 155, near the TR building (Lane 155, Keelung Rd Sec 3). Nearby on the map: TR, Athletic Field, NTU Veterinary Hospital.\n- YouBike 2.0 station: On Keelung Road in front of T1 and RB (Keelung Rd Sec 4), named YouBike2.0_臺灣科技大學正門 / YouBike2.0_NTUST(Main Gate) (station number 500101024). Nearby on the map: T1, RB, Athletic Field, Library.\n- YouBike 2.0 station: At the corner of Keelung Road and Lane 73, beside IB (Ke",
+    "doc": "campus_surroundings"
+   }
+  ],
+  "relationships": [
+   {
+    "id": "158",
+    "source": "2ND STUDENT DORMITORY",
+    "target": "BACK GATE",
+    "description": "The 2nd Student Dormitory is located nearby the Back Gate on Alley 68"
+   },
+   {
+    "id": "88",
+    "source": "BACK GATE",
+    "target": "EE BUILDING",
+    "description": "EE Building is located next to the Back Gate along Alley 68"
+   },
+   {
+    "id": "395",
+    "source": "EE BUILDING",
+    "target": "NTUST(BACK GATE) STATION",
+    "description": "EE Building is located about 20 meters from the NTUST(Back Gate) station on campus"
+   },
+   {
+    "id": "171",
+    "source": "2ND STUDENT DORMITORY",
+    "target": "NTUST BACK GATE",
+    "description": "2nd Student Dormitory is located near the NTUST Back Gate YouBike station"
+   },
+   {
+    "id": "191",
+    "source": "NTUST BACK GATE",
+    "target": "LANE_41",
+    "description": "Lane 41 is the road segment where the NTUST Back Gate YouBike station is located"
+   },
+   {
+    "id": "190",
+    "source": "LANE_41",
+    "target": "YOUBIKE2.0_GONGGUAN PARK",
+    "description": "Lane 41 is the road segment where the YouBike2.0_Gongguan Park station is located"
+   },
+   {
+    "id": "313",
+    "source": "SECOND STUDENT DORMITORY",
+    "target": "BACK GATE (HAOYANG SIDE)",
+    "description": "The Back Gate (Haoyang side) is located between the 2nd Student Dormitory and the Haoyang Experimental Building on Alley 68"
+   },
+   {
+    "id": "397",
+    "source": "BACK GATE (HAOYANG SIDE)",
+    "target": "NTUST(BACK GATE) STATION",
+    "description": "The Back Gate (Haoyang side) is located about 40 meters from the NTUST(Back Gate) station"
+   },
+   {
+    "id": "312",
+    "source": "BACK GATE (HAOYANG SIDE)",
+    "target": "HAOYANG EXPERIMENTAL BUILDING",
+    "description": "The Back Gate (Haoyang side) is located between the 2nd Student Dormitory and the Haoyang Experimental Building on Alley 68"
+   },
+   {
+    "id": "170",
+    "source": "HAOYANG EXPERIMENTAL BUILDING",
+    "target": "NTUST BACK GATE",
+    "description": "Haoyang Experimental Building is located near the NTUST Back Gate YouBike station"
+   },
+   {
+    "id": "132",
+    "source": "BACK GATE",
+    "target": "HAOYANG EXPERIMENTAL BUILDING",
+    "description": "The Haoyang Experimental Building is located next to the Back Gate on Alley 68"
+   },
+   {
+    "id": "394",
+    "source": "HAOYANG EXPERIMENTAL BUILDING",
+    "target": "NTUST(BACK GATE) STATION",
+    "description": "Haoyang Experimental Building is located about 20 meters from the NTUST(Back Gate) station on campus"
+   },
+   {
+    "id": "186",
+    "source": "BACK GATE",
+    "target": "NTUST BACK GATE",
+    "description": "Back Gate is the location of the NTUST Back Gate YouBike station"
+   },
+   {
+    "id": "187",
+    "source": "MAIN GATE",
+    "target": "YOUBIKE2.0_NTUST_MAIN_GATE",
+    "description": "Main Gate is the location of the YouBike2.0_NTUST_MAIN_GATE station"
+   },
+   {
+    "id": "188",
+    "source": "YOUBIKE2.0_NTUST_MAIN_GATE",
+    "target": "KEELUNG RD_SEC_4",
+    "description": "Keelung Rd Sec 4 is the road segment where the YouBike2.0_NTUST_MAIN_GATE station is located"
+   },
+   {
+    "id": "189",
+    "source": "KEELUNG RD_SEC_4",
+    "target": "YOUBIKE2.0_GONGGUAN PARK",
+    "description": "Keelung Rd Sec 4 is the road segment where the YouBike2.0_Gongguan Park station is located"
+   },
+   {
+    "id": "387",
+    "source": "MAIN GATE",
+    "target": "NTUST(SIDE GATE) STATION",
+    "description": "The Main Gate is located about 120 meters from NTUST(Side Gate) station"
+   },
+   {
+    "id": "201",
+    "source": "YOUBIKE2.0_NTUST_MAIN_GATE",
+    "target": "YOUBIKE2.0_NTUST_SIDE_GATE",
+    "description": "YouBike2.0_NTUST_MAIN_GATE and YouBike2.0_NTUST_SIDE_GATE are both located on Keelung Road and adjacent to IB"
+   },
+   {
+    "id": "198",
+    "source": "MAIN_GATE",
+    "target": "IB",
+    "description": "IB is located near the Main Gate on Keelung Road Section 4"
+   },
+   {
+    "id": "196",
+    "source": "IB",
+    "target": "YOUBIKE2.0_NTUST_SIDE_GATE",
+    "description": "YouBike2.0_NTUST_SIDE_GATE is located beside IB on Keelung Road and Lane 73"
+   },
+   {
+    "id": "214",
+    "source": "BACK GATE",
+    "target": "INTERNATIONAL HOUSE 2",
+    "description": "International House 2 is near the dormitory-side Back Gate"
+   },
+   {
+    "id": "66",
+    "source": "MAIN GATE",
+    "target": "FIRST ACADEMIC BUILDING",
+    "description": "The First Academic Building is located near the Main Gate on the Lane 155 side of Keelung Road"
+   },
+   {
+    "id": "356",
+    "source": "MAIN GATE",
+    "target": "LANE 155",
+    "description": "The Main Gate is located on Lane 155 at Taiwan Tech campus"
+   },
+   {
+    "id": "98",
+    "source": "MAIN GATE",
+    "target": "RESEARCH BUILDING",
+    "description": "The Research Building is located on the Lane 155 side of the Main Gate"
+   }
+  ],
+  "entities": [
+   {
+    "entity": "2ND STUDENT DORMITORY"
+   },
+   {
+    "entity": "SECOND STUDENT DORMITORY"
+   },
+   {
+    "entity": "BACK GATE"
+   },
+   {
+    "entity": "BACK GATE (HAOYANG SIDE)"
+   },
+   {
+    "entity": "MAIN GATE"
+   },
+   {
+    "entity": "MAIN_GATE"
+   },
+   {
+    "entity": "NTUST(BACK GATE) STATION"
+   },
+   {
+    "entity": "NTUST BACK GATE"
+   },
+   {
+    "entity": "YOUBIKE2.0_GONGGUAN PARK"
+   },
+   {
+    "entity": "NTUST(SIDE GATE) STATION"
+   },
+   {
+    "entity": "YOUBIKE2.0_NTUST_SIDE_GATE"
+   },
+   {
+    "entity": "EE BUILDING"
+   },
+   {
+    "entity": "LANE_41"
+   },
+   {
+    "entity": "HAOYANG EXPERIMENTAL BUILDING"
+   },
+   {
+    "entity": "YOUBIKE2.0_NTUST_MAIN_GATE"
+   },
+   {
+    "entity": "KEELUNG RD_SEC_4"
+   },
+   {
+    "entity": "IB"
+   },
+   {
+    "entity": "INTERNATIONAL HOUSE 2"
+   },
+   {
+    "entity": "FIRST ACADEMIC BUILDING"
+   },
+   {
+    "entity": "LANE 155"
+   },
+   {
+    "entity": "RESEARCH BUILDING"
+   }
+  ],
+  "facts": [
+   "The nearest campus gate to 2nd Student Dormitory is the Back Gate (Haoyang side), about 40 m.",
+   "NTUST(Back Gate) station is about 73 m from 2nd Student Dormitory in a straight line (the nearest). Its nearest campus gate is the Back Gate (Haoyang side), about 40 m, the same gate that is nearest to 2nd Student Dormitory. On the campus map it is marked outside the Back Gate on Alley 68. Landmark near it: Military Base (軍營), about 80 m. In the weekday snapshots it was not short of bikes or free docks in any sampled hour.",
+   "Gongguan Park station is about 184 m from 2nd Student Dormitory in a straight line (number 2 by distance). Its nearest campus gate is the Back Gate (Haoyang side), about 150 m, the same gate that is nearest to 2nd Student Dormitory. On the campus map it is marked on Lane 41, opposite the EE and T2 buildings. Landmark near it: Taipei Municipal Minzu Junior High School (民族國中), about 30 m. In the weekday snapshots it was often short (fewer than 3) of bikes at 16:00-18:00.",
+   "NTUST(Side Gate) station is about 249 m from 2nd Student Dormitory in a straight line (number 3 by distance). Its nearest campus gate is the Main Gate, about 120 m. On the campus map it is marked at the corner of Keelung Road and Lane 73, beside IB. Landmark near it: Taiwan Power Company Taipei Branch (臺電臺北市區營業處), about 90 m. In the weekday snapshots it was often short (fewer than 3) of bikes at 17:00-18:00, 21:00-23:00.",
+   "NTUST(Main Gate) station is about 252 m from 2nd Student Dormitory in a straight line (number 4 by distance). Its nearest campus gate is the Main Gate, about 120 m. On the campus map it is marked on Keelung Road in front of T1 and RB. In the weekday snapshots it was often short (fewer than 3) of bikes at 21:00-00:00.",
+   "The bike patterns come from snapshots of the stations on 6 weekdays (17 Nov to 04 Dec 2026). Only these hours have enough snapshots (at least 3 on 2 days) to say anything: 15:00-18:00, 21:00-00:00. Nothing is known about the other hours."
+  ]
+ },
+ "route": {
+  "places": [
+   "2nd Student Dormitory"
+  ],
+  "hour": null,
+  "returning": false,
+  "campus_edges": [
+   [
+    "2nd Student Dormitory",
+    "Back Gate (Haoyang side)",
+    "nearest gate, about 40 m"
+   ],
+   [
+    "NTUST(Back Gate) station",
+    "Back Gate (Haoyang side)",
+    "nearest gate, about 40 m"
+   ],
+   [
+    "2nd Student Dormitory",
+    "NTUST(Back Gate) station",
+    "about 73 m"
+   ],
+   [
+    "Gongguan Park station",
+    "Back Gate (Haoyang side)",
+    "nearest gate, about 150 m"
+   ],
+   [
+    "2nd Student Dormitory",
+    "Gongguan Park station",
+    "about 184 m"
+   ],
+   [
+    "NTUST(Side Gate) station",
+    "Main Gate",
+    "nearest gate, about 120 m"
+   ],
+   [
+    "2nd Student Dormitory",
+    "NTUST(Side Gate) station",
+    "about 249 m"
+   ],
+   [
+    "NTUST(Main Gate) station",
+    "Main Gate",
+    "nearest gate, about 120 m"
+   ],
+   [
+    "2nd Student Dormitory",
+    "NTUST(Main Gate) station",
+    "about 252 m"
+   ]
+  ]
+ },
+ "walk": null,
+ "place_card": {
+  "name": "2nd Student Dormitory",
+  "name_zh": "第二學生宿舍",
+  "code": "",
+  "map_no": "27",
+  "category": "dormitory",
+  "about": "The 2nd Student Dormitory is on the Alley 68 side of campus, between the 3rd Student Dormitory and the Back Gate near the Haoyang Experimental Building.",
+  "units": [],
+  "photo": {
+   "file": "D:\\youbike\\campus-youbike-guide\\data\\photos\\dorm2.jpg",
+   "credit": "Photo: team, Nov 2026"
+  },
+  "panorama": {
+   "id": "A06",
+   "name": "Path to the Back Gate",
+   "url": "https://livetour.istaging.com/86265848-08c9-4adf-a1e2-3fb985c62184?index=6",
+   "metres": 39
+  }
+ },
+ "tour_start": "A06",
+ "here": null,
+ "ablation": null,
+ "prompt_tokens": 4370,
+ "completion_tokens": 272,
+ "recorded": "2026-12-05T15:41"
+}

@@ -1,9 +1,21 @@
 # Questions recorded by scripts/cache_demo.py for the live demo (one per line).
-Which station near the library should I use at 8 am, and how do I recognise it?
-I live in the dormitory. Which station should I use to get to the CSIE department?
-What should a new student know before using YouBike around campus?
+# The first four are the demo questions: the app's sidebar suggestions and the demo video, in this order.
+# Tour A covers only three paths from the Main Gate, so the questions that lead a 360° tour start and
+# end at photographed places (Library -> Main Gate station, Gymnasium/Cancer Center station, Library -> Back Gate).
+Which YouBike station is nearest to the Library, and how far is it?
+I'm leaving the Gymnasium at 5:30 pm on a weekday. Which YouBike station is nearest, and what should I do if it has no bikes?
+How do I walk from the Library to the Back Gate?
+My YouBike screen says Out of service when I tap my card. Why?
+# The multi-hop question of the Knowledge graph tab (T4 -> Main Gate station, inside Tour A).
+Which YouBike station is nearest to the CSIE department?
+# Backups, for questions from the audience.
 I have a class in the T4 building until 21:30 on a weekday. Which YouBike station should I head for, and is there anything to watch out for?
-How do I get from IB to TR?
-Đi từ thư viện đến toà TR như thế nào?
+I live in the 2nd Student Dormitory. Which YouBike station should I use, which gate do I leave by, and how do I recognise the station?
+Which station near the library should I use at 8 am, and how do I recognise it?
+What should a new student know before using YouBike around campus?
 I need to return a bike near the IA Building around 3 pm. Which station should I use?
 Which building is the Department of Electrical Engineering in?
+# Partly outside Tour A (the place or its nearest station has no panorama), or not checked against it.
+How do I get from IB to TR?
+Đi từ thư viện đến toà TR như thế nào?
+I live in the dormitory. Which station should I use to get to the CSIE department?

@@ -1,0 +1,47 @@
+@prefix cy:   <http://example.org/campus-youbike/ontology#> .
+@prefix sh:   <http://www.w3.org/ns/shacl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+@prefix geo:  <http://www.w3.org/2003/01/geo/wgs84_pos#> .
+
+# Closed-world checks on the KG (OWL is open-world, so cardinalities are checked here).
+# Run: python scripts/build_kg.py (prints the SHACL report).
+
+cy:StationShape a sh:NodeShape ;
+    sh:targetClass cy:YouBikeStation ;
+    sh:property [ sh:path cy:stationNo ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:string ;
+                  sh:pattern "^5001\\d{5}$" ;
+                  sh:message "A YouBike station needs exactly one station number (5001xxxxx)." ] ;
+    sh:property [ sh:path geo:lat ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:decimal ;
+                  sh:minInclusive 24.9 ; sh:maxInclusive 25.1 ;
+                  sh:message "A station needs one latitude near Taipei." ] ;
+    sh:property [ sh:path geo:long ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:decimal ;
+                  sh:minInclusive 121.4 ; sh:maxInclusive 121.7 ] ;
+    sh:property [ sh:path rdfs:label ; sh:minCount 1 ] .
+
+cy:CampusPlaceShape a sh:NodeShape ;
+    sh:targetClass cy:Building , cy:Gate ;
+    sh:property [ sh:path geo:lat ; sh:maxCount 1 ; sh:datatype xsd:decimal ] ;
+    sh:property [ sh:path geo:long ; sh:maxCount 1 ; sh:datatype xsd:decimal ] ;
+    sh:property [ sh:path cy:nearestStation ; sh:maxCount 1 ; sh:class cy:YouBikeStation ;
+                  sh:message "A place has at most one nearest station." ] ;
+    sh:property [ sh:path rdfs:label ; sh:minCount 1 ] .
+
+cy:UnitShape a sh:NodeShape ;
+    sh:targetClass cy:OrganizationUnit ;
+    sh:property [ sh:path cy:housedIn ; sh:minCount 1 ; sh:maxCount 1 ; sh:class cy:Building ;
+                  sh:message "An organization unit is housed in exactly one building (is the edge reversed?)." ] .
+
+cy:VirtualPointShape a sh:NodeShape ;
+    sh:targetClass cy:VirtualPoint ;
+    sh:property [ sh:path cy:tourUrl ; sh:minCount 1 ; sh:maxCount 1 ; sh:datatype xsd:anyURI ] ;
+    sh:property [ sh:path cy:linksTo ; sh:minCount 1 ; sh:class cy:VirtualPoint ;
+                  sh:message "Every panorama needs at least one hotspot link to another panorama." ] ;
+    sh:property [ sh:path cy:shows ; sh:class cy:Place ] .
+
+cy:ScreenMessageShape a sh:NodeShape ;
+    sh:targetClass cy:ScreenMessage ;
+    sh:property [ sh:path cy:shownDuring ; sh:minCount 1 ; sh:class cy:Operation ] ;
+    sh:property [ sh:path cy:meaning ; sh:minCount 1 ; sh:maxCount 1 ] ;
+    sh:property [ sh:path rdfs:label ; sh:minCount 2 ;
+                  sh:message "A screen message needs its English and Chinese text." ] .
