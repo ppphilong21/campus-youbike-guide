@@ -198,11 +198,11 @@
   "words_max": 745
  },
  "snapshots": {
-  "rows": 4981,
+  "rows": 6205,
   "stations": 96,
   "from": "2026-11-17T15:53",
-  "to": "2026-11-22T17:22",
-  "times": 134,
+  "to": "2026-12-05T16:22",
+  "times": 206,
   "share_inactive": 0.0
  },
  "graphrag_index": {
@@ -223,10 +223,10 @@
    "LANDMARK": 13,
    "FEE": 12,
    "PAYMENT_METHOD": 11,
-   "DISTRICT": 10,
    "YOBIKE_STATION": 10,
-   "USER_GROUP": 8,
+   "DISTRICT": 10,
    "PARKING": 8,
+   "USER_GROUP": 8,
    "GATE": 7,
    "BUS_STOP": 5,
    "DORMITORY": 4,

@@ -89,7 +89,7 @@ To rebuild it: `graphrag index --root graphrag` (about 6 hours on a CPU laptop; 
 | --- | --- | --- |
 | Place coordinates | `python scripts/georef.py` | lat, lng in `data/buildings.csv` |
 | Campus stations | `python scripts/fetch_stations.py --radius 300` | `data/stations_campus.csv` |
-| Bike count history | `scripts/snapshot.py` every 15 min, day and night, on GitHub Actions (`.github/workflows/snapshot.yml`); before 23 Nov on the laptop, only while it was awake | `data/raw/snapshots.csv` on the `snapshots` branch |
+| Bike count history | `scripts/snapshot.py` on the laptop while it was awake, and on GitHub Actions (`.github/workflows/snapshot.yml`, asked for every 15 min; GitHub has started it only 1 to 4 times a day since 24 Nov) | `data/raw/snapshots.csv` (copy on main: 17 Nov to 5 Dec; the Actions log is on the `snapshots` branch) |
 | Campus text | `python scripts/make_building_docs.py` | `graphrag/input/*.txt` |
 | Station text | `python scripts/make_station_profiles.py --date 2026-11-18` | `graphrag/input/station_*.txt` |
 | Index | `graphrag index --root graphrag` | `graphrag/output/` |
@@ -125,7 +125,7 @@ DRIFT (2 primer folds, depth 1, 3 follow-ups). The entity types and the extracti
   Details, diagram and mapping tables: [docs/02_ontology.md](docs/02_ontology.md).
 - **Knowledge graph** (`kg/`): the curated tables become an RDF graph (204 instances, 1,765
   triples). The 348 entities that GraphRAG extracted are linked to it by entity resolution
-  (192 links, 40 duplicate names merged). An OWL 2 RL reasoner adds 4,495 triples, and the
+  (192 links; 40 duplicate names merged into 30 instances). An OWL 2 RL reasoner adds 4,495 triples, and the
   disjointness axioms flag 33 extraction type errors.
 
 | Step | Command | Output |
@@ -184,9 +184,13 @@ under a minute in total.
   (`app/policy.py`). A station that the live API marks as out of service gets a warning on its
   card. The other modes see the FAQ file only after the index is updated (`graphrag update --root graphrag`).
 - **Recorded answers for a live demo**: open the app as http://localhost:8501/?recorded=1 and the
-  questions recorded beforehand with `scripts/cache_demo.py` are answered at once, labelled
-  "Recorded answer", with live station counts (an answer takes 1.5 to 4 minutes on the CPU laptop).
-  Other questions are answered by the model as usual.
+  questions recorded beforehand with `scripts/cache_demo.py` are answered at once, with live station
+  counts (an answer takes 1.5 to 4 minutes on the CPU laptop); the bar under the question box says
+  "Recorded answers on". Without a connection to the YouBike API the cards say "No live data" instead
+  of showing the counts saved at recording time. Other questions are answered by the model as usual.
+- **What the answer shows**: the mode and the place recognised; not the answer time (it is measured in
+  the evaluation and logged to `notes/query_log.csv`) and not the notes about how the answer was
+  produced (no place recognised, answered from the screen-message data), which stay in the result.
 - **Demo questions**: the four questions suggested in the sidebar are the ones of the demo video, in
   order: the station nearest to the Library, a station at a given hour (the Gymnasium at 5:30 pm,
   with a backup), a walking route (Library → Back Gate, with 360° views) and a screen message (Out of
@@ -210,8 +214,10 @@ under a minute in total.
 44 questions with reference answers (`eval/questions.csv`): 12 fact, 12 multi-hop, 6 global,
 6 station, 4 unanswerable, 4 multilingual (Vietnamese, Chinese). Eight suitability questions
 (R01–R08: "which station should I use, and why", often at a given time) were added for Hybrid v2;
-their answers need the gate, the station's shortage hours or a backup station. Every one of the 242 answers was
-checked by hand (right, partly right, wrong); an automatic key-fact score is reported next to it.
+their answers need the gate, the station's shortage hours or a backup station. All 335 answers were checked by hand
+(right, partly right, wrong): 242 in the main comparison, the Local ablation and the first Hybrid v2 run,
+and 93 in the runs of 4 December (Hybrid v2 again and its ablation, walking routes). An automatic key-fact
+score is reported next to the hand labels.
 Details: `eval/README.md`; tables and charts: `eval/results/summary.md`, `summary.html`.
 
 | Mode | Answers | Fully right (by hand) | Median seconds |
@@ -339,7 +345,7 @@ Main findings:
     (distances, backups at that hour): without them 6 of 8 suitability questions instead of 8, not
     significant, because the station files in the index already state the usual shortage hours.
     The graph context is also the main cost: without it an answer takes 29 s instead of 139 s.
-11. Hybrid v2 is stable: run again on 4 December with a snapshot log of 6 weekdays instead of 4, it got
+11. Hybrid v2 is stable: run again on 4 December with a snapshot log of 6 weekdays instead of 5, it got
     the same 24 of 26 right with the same two misses (M04, M11).
 12. Walking routes need the walkway graph: Basic and Local describe streets, and to reach the Back
     Gate they lead the user past RB and T1 towards Lane 155, away from it. Hybrid v2 gives the
@@ -350,7 +356,7 @@ Main findings:
 ## Local AI deployment
 
 Everything runs on a CPU-only Windows laptop through Ollama (about 10 tokens per second when
-generating). Indexing took 206 model calls and 433,235 tokens (about 5.8 hours of model time).
+generating). Indexing took 205 model calls and 433,210 tokens (about 5.8 hours of model time; `python scripts/cache_report.py graphrag`).
 With `seed: 42` the answers are repeatable: when Hybrid recognises no place it gives exactly the
 Local answer, word for word. Choices made for the CPU: the non-thinking instruct model (the
 thinking model spent thousands of tokens per call), one request at a time, 400-token chunks so
@@ -382,9 +388,12 @@ and DRIFT about 27, which is too slow for live use; see the limitations below.
   shortage" such as Main Gate at 21:00-22:00 rests on 4 snapshots from 2 evenings. The station files
   in the index state their sample size; Hybrid v2 reads the log when a question is asked, reports the
   number of snapshots and days, calls an hour with fewer than 3 snapshots on 2 days "too few to say",
-  and an hour never sampled "not known". From 23 November the snapshots run on GitHub Actions
-  around the clock; get the latest log with `git fetch origin snapshots` and
-  `git checkout origin/snapshots -- data/raw/snapshots.csv`. No re-indexing is needed.
+  and an hour never sampled "not known". The log on main now runs to 5 December (206 snapshots, 6
+  weekdays), but still only 15:00-18:00 and 21:00-00:00 have enough snapshots. The GitHub Actions
+  workflow was meant to fill the other hours every 15 minutes, but GitHub has started it only 1 to 4
+  times a day since 24 November, and its log (`snapshots` branch) does not have the laptop's snapshots of
+  28 November and 4-5 December. To use both: `git fetch origin snapshots`, then merge the two CSV files
+  (same columns; drop duplicate rows). No re-indexing is needed.
 - **The 4B model is weak at arithmetic**: fee questions could be answered by code from the fee
   table, the same way live counts are, instead of by the model.
 - **The extracted graph is noisy** (`python scripts/graph_quality.py`, `eval/results/graph_quality.md`):
@@ -423,7 +432,7 @@ data/       campus places, units, YouBike markers and stations, walkway graph, v
             place photos, screen messages, recorded demo answers
 docs/       project report (sections 1–5), images (img/) and editable draw.io diagrams (diagrams/)
 eval/       questions, evaluation runner, scorer, charts, results and hand labels
-graphrag/   settings, prompts, input texts, output (the index); cache/ is not committed
+graphrag/   settings, prompts, input texts, output (the index), cache (the model's replies during indexing)
 kg/         RDF knowledge graph, entity resolution, SPARQL and graph analytics results
 ontology/   OWL ontology and SHACL shapes
 scripts/    data preparation, KG building, queries, graph analytics, diagrams and debugging

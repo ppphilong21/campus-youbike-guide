@@ -40,7 +40,7 @@ The ontology and the KG are designed to answer these questions (Noy and McGuinne
 2. **Knowledge graph.** We build an ontology-guided pipeline that turns the curated campus data into
    an RDF KG of 204 instances and 1,765 triples (4,495 more inferred by an OWL 2 RL reasoner) and
    links it to the 348 entities that GraphRAG extracted with a local 4B model: 189 of the 253 place,
-   station, unit and district entities are resolved, 40 duplicate names are merged, and the
+   station, unit and district entities are resolved, 40 duplicate names are merged into 30 instances, and the
    ontology's disjointness axioms expose 33 extraction type errors
    ([`scripts/build_kg.py`](../scripts/build_kg.py), [docs/03_kg_and_graphrag.md](03_kg_and_graphrag.md)).
 3. **GraphRAG.** We implement a graph-route GraphRAG (Hybrid) that follows place → gate → station
@@ -80,7 +80,7 @@ Numbers from `python scripts/dataset_stats.py` (`kg/dataset_stats.json`).
 | Campus layout map (NTUST, read 15 Nov 2026) | places with category, code, map number, English and Chinese names, aliases, description | 61 places, 298 aliases | Read from the official campus map; coordinates georeferenced from 5 anchor points (RMS 6 m); aliases added for English, Chinese and Vietnamese names and codes |
 | Campus map legend (NTUST) | colleges, departments, institutes, offices, centres, rooms and their building | 79 units in 16 buildings | Typed from the map legend with English, Chinese and short names (CSIE, 資工系); IA (14) and IB (13) hold the most |
 | YouBike 2.0 Taipei open data | stations within 300 m of campus | 17 stations (12 Daan District, 5 NTU) | API fields `sno`, `sna`, `snaen`, `lat`, `lng`, `ar`; distance to the nearest campus place 18–296 m (median 217 m) |
-| YouBike live API | bikes, free docks, in service | every request; snapshots every 15 min | Snapshot log in `data/raw/snapshots.csv` (local copy: 4,981 rows, 17–22 Nov 2026); collection continues on GitHub Actions |
+| YouBike live API | bikes, free docks, in service | every request; 206 snapshots, 6,205 station rows | Snapshot log in `data/raw/snapshots.csv`: 17 Nov to 5 Dec 2026, 6 weekdays, mostly 15:00–18:00 and 21:00–00:00 (laptop runs, then GitHub Actions, which GitHub starts only a few times a day) |
 | Text corpus | building, gate and station descriptions; YouBike FAQs, rules, fees; screen messages | 48 files, 9,169 words (median 144 per file) | Written from the sources above, each with its source line; 47 files are in the GraphRAG index (60 text units, median 274 tokens) |
 | Taipei Department of Transportation FAQ | on-bike screen messages, causes, what to do | 13 messages | `data/screen_messages.csv`, December 2026 |
 | iStaging Tour A | 360° panoramas and hotspot links | 13 panoramas, 12 links, 7 building photos | Shot by the team on 28 Nov 2026; links `?index=N` |
@@ -94,6 +94,6 @@ to ontology classes.
 **Known limitations**
 - Coordinates come from a georeferenced map (about 6 m error), and distances are straight-line.
 - Units are placed in one building each; units spread over several buildings are simplified.
-- The snapshot sample is small (a few weekdays); patterns are reported with their sample size.
+- The snapshot sample is small (6 weekdays, afternoons and evenings only); patterns are reported with their sample size.
 - The text corpus is small (60 chunks), which favours plain vector RAG (see section 4).
 - The screen-message file is answered by Hybrid directly; Basic and Local only see it after re-indexing.

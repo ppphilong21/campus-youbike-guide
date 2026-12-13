@@ -53,11 +53,14 @@ def load(mode, question, live=True):
     res["sources"] = [tuple(s) if isinstance(s, list) else s for s in res.get("sources", [])]
     cards = res.get("stations") or []
     if cards and live:
+        snos, dist = [c["sno"] for c in cards], {c["sno"]: c.get("distance_m") for c in cards}
         try:
             feed = hybrid.ns.fetch_stations()
-            res["stations"] = hybrid.live_cards([c["sno"] for c in cards], feed,
-                                                {c["sno"]: c.get("distance_m") for c in cards})
-        except Exception as exc:  # keep the recorded cards without counts
+            res["stations"] = hybrid.live_cards(snos, feed, dist)
+        except Exception as exc:
+            # No connection: show the cards without counts ("No live data"), never the counts saved
+            # at recording time, which the card would label as live
+            res["stations"] = hybrid.live_cards(snos, None, dist)
             res["live_error"] = f"{type(exc).__name__}: {exc}"
     if res.get("stations") and res.get("tour_start"):  # 360° links start at the place in the question
         import graph_route

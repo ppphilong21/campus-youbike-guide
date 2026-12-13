@@ -481,10 +481,8 @@ def split_citations(answer):
 
 def answer_chips(res):
     m = MODE.get(res["mode"])
-    chips = [f'<span class="yb-chip">Mode <b>{esc(m[1] if m else res["mode"])}</b></span>',
-             f'<span class="yb-chip"><b>{res["seconds"]:.0f} s</b> on this laptop</span>']
-    if res.get("cached"):
-        chips.append(f'<span class="yb-chip">Recorded answer <b>{esc(res["cached"])}</b></span>')
+    # No answer time and no recording date on screen: the timings are in the evaluation and notes/query_log.csv
+    chips = [f'<span class="yb-chip">Mode <b>{esc(m[1] if m else res["mode"])}</b></span>']
     if res.get("place"):
         chips.append(f'<span class="yb-chip">Place <b>{esc(res["place"])}</b></span>')
     return f'<div class="yb-chips">{"".join(chips)}</div>'

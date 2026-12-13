@@ -263,8 +263,8 @@ def mode_menu():
 def show_answer(res, graph):
     st.markdown(f'<div class="yb-note" style="margin-top:18px">You asked · <b style="color:#0E2A47">'
                 f'{ui.esc(res["question"])}</b></div>', unsafe_allow_html=True)
-    for note in res.get("notes", []):
-        st.warning(note)
+    # res["notes"] (no place recognised, answered from the screen-message data, ...) are kept in the result
+    # for the evaluation and debugging, but not shown: they describe the pipeline, not the answer
     if res.get("place_card") or res.get("walk"):
         show_place(res)
     if res["mode"] in ("hybrid", "hybrid2"):
@@ -289,8 +289,9 @@ def show_answer(res, graph):
                     with right:
                         show_map(res)
             st.markdown(ui.other_stations(res["stations"][1:]), unsafe_allow_html=True)
-        elif not res.get("place"):
-            st.caption("No campus place was recognised in the question, so no stations are shown.")
+        if res["stations"] and res.get("live_error"):
+            st.caption("Live bike counts could not be loaded (no connection to the YouBike open-data API); "
+                       "distances and the answer are not affected.")
 
     text, cites = ui.split_citations(res["answer"])
     with st.container(key="answer"):
@@ -748,8 +749,14 @@ def show_campus_kg(head=True):
     nodes, edges = kg_view.rdf_graph(view, props, inferred=inferred, resolution=resolution, focus=focus, hops=hops,
                                      color_by="station" if color_by == "Nearest station" else "class",
                                      size_by_rank=by_rank)
-    st.caption(f"Showing {len(nodes)} instances and {len(edges)} relations. Arrows run from domain to range; "
-               "hover a node or a line for details, drag to move, scroll to zoom.")
+    names = sum(1 for n in nodes if n["type"] == "Extracted name (GraphRAG)")
+    links = sum(1 for e in edges if not e["label"])  # entity-resolution links carry no label
+    n_inst, n_rel = c["nodes"] - c["resolution_edges"], c["edges"] - c["resolution_edges"]
+    scope = (f" around {view['by_id'][focus]['label']}" if focus else
+             " (only the relations ticked above, and the instances they connect)")
+    st.caption(f"Showing {len(nodes) - names} of {n_inst} instances and {len(edges) - links} of {n_rel} relations{scope}"
+               + (f", plus {names} GraphRAG names" if names else "")
+               + ". Arrows run from domain to range; hover a node or a line for details, drag to move, scroll to zoom.")
     st.markdown(kg_view.rdf_legend_html(view, nodes, "station" if color_by == "Nearest station" else "class"),
                 unsafe_allow_html=True)
     if nodes:
@@ -1131,18 +1138,24 @@ def show_graph_ml():
         st.info("No `kg/graph_ml.json` yet. Run `python scripts/graph_ml.py`.")
         return
     pur, com, lp, walk = ml["catchment_purity"], ml["communities"], ml["link_prediction"], ml["walkway"]
+    raw, res = ml["extracted_graph"], ml["after_entity_resolution"]
     rubric_head("r5", "What the shape of the graphs reveals: the central places, groups that match the area each "
                       "station serves, and the bottleneck of the 360° tour.")
     criterion("r5", 0)
-    st.markdown("""
+    st.markdown(f"""
 | Method | Graph | Question it answers |
 |---|---|---|
-| PageRank, betweenness centrality | GraphRAG graph (308 nodes, 379 edges after entity resolution) | Which entities are central, which ones only bridge unrelated parts? |
+| PageRank, betweenness centrality | GraphRAG graph ({res['nodes']} nodes, {res['edges']} edges after entity resolution) | Which entities are central, which ones only bridge unrelated parts? |
 | Louvain community detection, compared with GraphRAG's Leiden (NMI, ARI) | GraphRAG graph | Which entities belong together, and is the grouping stable? |
 | Catchment purity with a shuffle test | Louvain communities + the nearest station from the campus KG | Does the graph built from text know which station serves which area? |
 | Betweenness, articulation points, eccentricity | 360° tour graph (13 panoramas, 12 links) | Where is the bottleneck of the tour? |
 | Adamic-Adar link prediction (Hits@k, MRR) | GraphRAG graph, unit–building edges hidden | Can structure alone recover which building a unit is in? |
 """)
+    n_rel = (kg_json("kg_stats.json") or {}).get("extracted", {}).get("relationships", raw["edges"])
+    st.caption(f"The GraphRAG graph as analysed here: the {raw['nodes']} entities and {n_rel} relationships of the index "
+               f"become {raw['nodes']} nodes and {raw['edges']} edges (a pair of entities linked more than once counts as "
+               f"one edge), then {res['nodes']} nodes and {res['edges']} edges once entity resolution merges the names "
+               f"of the same place ({res['components']} connected parts).")
     m1, m2, m3, m4 = st.columns(4)
     top = max(walk["betweenness"], key=walk["betweenness"].get)
     m1.metric("Catchment purity", f"{pur['purity']:.2f}")
@@ -1169,7 +1182,7 @@ def show_graph_ml():
                "NTUST(Side Gate) serves 20 units in 3 buildings but has no panorama in the 360° tour. "
                "In Knowledge graph & GraphRAG → Explore and query, choose Colour by: Nearest station to see the same catchments.")
     st.markdown("#### 3. A03 Library is the hub of the 360° tour")
-    st.write(f"The 13 panoramas and their hotspot links form a tree: every panorama with two links is a cut point. "
+    st.write(f"The 13 panoramas and their hotspot links form a tree: every panorama with two or more links is a cut point. "
              f"{top} has the highest betweenness ({walk['betweenness'][top]:.2f}); the two station ends are "
              f"{walk['diameter_clicks']} clicks apart.")
     show_image("graph_ml_walkway.png")
@@ -1183,8 +1196,8 @@ def show_graph_ml():
              f"Hits@1 {lp['hits@1']:.2f} (random {lp['random_hits@1']:.2f}): units are leaves in the extracted graph, "
              "so structure alone cannot recover housedIn. That relation has to come from the curated table.")
     st.markdown("#### Limitations and next steps")
-    st.markdown("- The extracted graph is small and fragmented (80 components), so path-based measures are sensitive "
-                "to single missing edges.\n"
+    st.markdown(f"- The extracted graph is small and fragmented ({res['components']} connected parts), so path-based "
+                "measures are sensitive to single missing edges.\n"
                 "- Purity uses the straight-line nearest station; walking distance through the gates would be a better "
                 "ground truth.\n"
                 "- Hubs are found by a degree threshold; node classification on the ontology types could learn which "
@@ -1216,7 +1229,18 @@ def show_graphrag_graph(graph, root):
 
     nodes, edges = kg_view.full_graph(graph, types=types, min_degree=1 if hide_isolated else 0, focus=focus,
                                       hops=hops, color_by="community" if color_by == "Community" else "type")
-    st.caption(f"Showing {len(nodes)} entities and {len(edges)} relationships. "
+    # Say what the view leaves out, so the count matches the header (348 entities = shown + hidden)
+    rels = graph["relationships"]
+    left_out = []
+    if not focus:
+        chosen = ents[ents["type"].isin(types)] if types else ents
+        isolated = int((chosen["degree"] < 1).sum()) if hide_isolated else 0
+        if isolated:
+            left_out.append(f"{isolated} with no relationships")
+        if len(chosen) < len(ents):
+            left_out.append(f"{len(ents) - len(chosen)} of the types not selected")
+    note = f" ({', '.join(left_out)} hidden)" if left_out else (f" around {focus}" if focus else "")
+    st.caption(f"Showing {len(nodes)} of {len(ents)} entities{note} and {len(edges)} of {len(rels)} relationships. "
                "Drag to move, scroll to zoom, hover a node or a line for details.")
     if color_by == "Entity type":
         st.markdown(kg_view.legend_html([t for t in counts.index if t in types]), unsafe_allow_html=True)
@@ -1225,7 +1249,10 @@ def show_graphrag_graph(graph, root):
     if nodes:
         render_html(kg_view.graph_html(nodes, edges, height=640), height=660)
 
-    pick = st.selectbox("Entity details", titles, index=titles.index(focus) if focus in titles else 0)
+    # Without a focus, open on the most connected entity rather than the first name in the alphabet
+    # (which is a quoted name with no relationships)
+    start = focus if focus in titles else ents.sort_values("degree", ascending=False)["title"].iloc[0]
+    pick = st.selectbox("Entity details", titles, index=titles.index(start))
     d = kg_view.entity_details(graph, pick)
     if d:
         raw = d.get("type_raw", "").replace("_", " ").lower()

@@ -11,7 +11,7 @@ scikit-learn with a fixed seed (42). Its outputs:
 
 | Graph | Nodes, edges | Methods |
 |---|---|---|
-| Extracted KG (GraphRAG entities and relationships, after entity resolution, section 3) | 308 nodes, 379 edges, 80 components (348 / 414 / 87 before resolution) | PageRank, betweenness, Louvain communities compared with GraphRAG's Leiden, link prediction (Adamic-Adar) |
+| Extracted KG (GraphRAG entities and relationships, after entity resolution, section 3) | 308 nodes, 379 edges, 80 components (348 / 414 / 87 before resolution; the index's 453 relationships link 414 distinct pairs) | PageRank, betweenness, Louvain communities compared with GraphRAG's Leiden, link prediction (Adamic-Adar) |
 | Walkway graph of Tour A (panoramas = nodes, hotspots = edges) | 13 nodes, 12 edges | betweenness, articulation points, eccentricity |
 | Curated KG after reasoning (`kg/campus_kg_full.ttl`) | units → inferred `nearestStation` | station catchment |
 

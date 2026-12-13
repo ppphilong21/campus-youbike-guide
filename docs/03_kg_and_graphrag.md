@@ -124,14 +124,18 @@ default) is this project's GraphRAG:
    the stations (hub entities skipped), and take the text chunks behind those relationships;
 4. the local model writes the answer from Facts, Relationships and Sources, and cites them.
 
-**Live demo questions (multi-hop):**
+**Live demo questions (multi-hop)**, the same as the buttons on the app's Knowledge graph page
+(`MULTI_HOP` in `app/streamlit_app.py`; all inside the 360° Tour A):
 
 | Question | Hops |
 |---|---|
-| Which YouBike station is nearest to the CSIE department? | department → building (T4) → nearest station (NTUST Main Gate, 91 m) |
-| I'm in Engineering Building 2 and want a bike at 5:15 pm on a weekday. Which station should I go to? | building → candidate stations → snapshot pattern at 17:00 → gate → recommended station (NTUST Back Gate) |
-| How do I get from IB to TR? | building → panorama → path on the walkway graph → panorama → building, with 360° links |
-| My YouBike screen says "Out of service" when I tap my card. Why? | message → cause (low battery, communication fault) → what to do |
+| Which YouBike station is nearest to the CSIE department? | department (CSIE, an alias) → building (T4) → nearest station (NTUST Main Gate, 91 m) |
+| I'm leaving the Gymnasium at 5:30 pm on a weekday. Which YouBike station is nearest, and what should I do if it has no bikes? | building → nearest station (NTU Cancer Center, 47 m) → bike counts at 17:00–18:00 (often short) → backup station that is not short at that hour |
+| How do I walk from the Library to the Back Gate? | building → panorama A03 → path on the walkway graph (A03 → A07) → gate, 245 m, with 360° links |
+| My YouBike screen says Out of service when I tap my card. Why? | message → cause (low battery, communication fault) → what to do |
+
+R07 in section 4 (Engineering Building 2 at 5:15 pm) is the same kind of station × time question
+as the Gymnasium one, from the evaluation set.
 
 The screen-message questions are answered from `data/screen_messages.csv` (the same rows are the
 `ScreenMessage` instances of the KG) and the policy text, which Hybrid reads directly, so they work

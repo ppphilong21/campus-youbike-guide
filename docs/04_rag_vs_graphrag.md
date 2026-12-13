@@ -129,7 +129,7 @@ main cost of an answer, and the main source of its knowledge about places.
 **The result is stable.** Two runs got the same 24 of 26 right, with the same two misses (M04, M11).
 No question changed its label between them:
 
-- 23 November, with a snapshot log of 4 weekdays;
+- 23 November, with a snapshot log of 5 weekdays;
 - 4 December, with a log of 6 weekdays.
 
 Between the full run and the two cut-down runs, the log gained one evening snapshot. It moved a few
@@ -165,8 +165,8 @@ on the walkway graph of the 360° tour. The model gets each leg with its distanc
 say them in order, which is also why Hybrid is the fastest. For W02:
 
 ```
-Library -> AD, west side (43 m) -> central lawn (72 m) -> path to the Back Gate (58 m) -> Back Gate (41 m)
-about 245 m, 3 minutes
+Library (31 m to panorama A03) -> AD, west side (43 m) -> central lawn (72 m) -> path to the Back Gate (58 m)
+-> Back Gate (41 m): about 245 m, 3 minutes
 ```
 
 **What the numbers can and cannot say:**
@@ -182,8 +182,8 @@ Tables: [`eval/results/walk_routes/summary.md`](../eval/results/walk_routes/summ
 ## Beyond the five questions
 
 These five questions are part of the full evaluation (README, "Evaluation"; `eval/results/summary.md`).
-Results on the 26 place and station questions (fact, multi-hop, station, suitability, route,
-multilingual, unanswerable), checked by hand:
+Results on the 26 place and station questions (fact, multi-hop, station, suitability, multilingual,
+unanswerable; the 5 route questions are counted separately above), checked by hand:
 
 | | Traditional RAG (Basic) | GraphRAG (Hybrid) |
 |---|---:|---:|
