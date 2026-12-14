@@ -214,6 +214,13 @@ section[data-testid="stSidebar"] [data-baseweb="select"] svg { fill:#E8F0FA; }
 .yb-place-about { font-size:14.5px; line-height:1.5; color:var(--ink); margin-top:8px; max-width:62ch; }
 .yb-place-units { font-size:13.5px; line-height:1.5; color:var(--muted); margin-top:6px; max-width:70ch; }
 .yb-place-units b { color:var(--ink); font-weight:600; }
+/* screen message card: the message and its relations in the knowledge graph */
+.st-key-msgcard { background:#fff; border:1px solid var(--line); border-radius:20px; padding:16px 20px; margin-top:14px; }
+.yb-msg + .yb-msg { border-top:1px solid var(--line); margin-top:12px; padding-top:12px; }
+.yb-msg-todo { font-size:14px; line-height:1.5; color:var(--ink); margin-top:6px; max-width:62ch; }
+.yb-msg-todo b { font-weight:600; }
+.yb-msg-extra { font-size:13.5px; line-height:1.5; color:var(--muted); margin-top:10px; max-width:66ch; }
+.yb-msg-extra b { color:var(--ink); font-weight:600; }
 .yb-route { border-top:1px solid var(--line); margin-top:14px; padding-top:12px; }
 .yb-steps { display:flex; flex-wrap:wrap; align-items:center; gap:6px 4px; margin:8px 0 2px; }
 .yb-step { display:inline-flex; align-items:baseline; gap:5px; background:var(--soft); border:1px solid var(--line);
@@ -513,6 +520,28 @@ def place_card_html(card, kicker="Place in your question"):
             + (f'<div class="yb-actions">{view}</div>' if view else "") + f'{note}</div>')
 
 
+def message_card_html(card):
+    """The screen message(s) in the question: what each means, its causes and what to do, with the source."""
+    kicker = "Screen message in your question" if card["named"] else "Screen messages to check after a failed return"
+    blocks = []
+    for m in card["messages"]:
+        causes = (f'<div class="yb-msg-todo"><b>Possible causes:</b> {esc(", ".join(m["causes"]))}</div>'
+                  if m["causes"] else "")
+        todo = f'<div class="yb-msg-todo"><b>What to do:</b> {esc(m["todo"])}</div>' if m["todo"] else ""
+        size = ' style="font-size:19px"' if len(card["messages"]) > 1 else ""
+        blocks.append(f'<div class="yb-msg"><div class="yb-place-name"{size}>{esc(m["en"])}</div>'
+                      f'<div class="yb-zh">{esc(m["zh"])} · shown {esc(m["when"])}</div>'
+                      f'<div class="yb-place-about">{esc(m["meaning"])}</div>{causes}{todo}</div>')
+    extra = "".join(f'<div class="yb-msg-extra">{esc(x)}</div>'
+                    for x in (card.get("return_check"), card.get("station_note")) if x)
+    if card.get("contact"):
+        extra += f'<div class="yb-msg-extra"><b>Contact:</b> {esc(card["contact"])}</div>'
+    source = (f'<div class="yb-updated" style="margin-top:10px">Source: <a href="{esc(card["source_url"])}" '
+              f'target="_blank" rel="noopener">Taipei City Department of Transportation, YouBike 2.0 screen messages ↗</a></div>')
+    return (f'<div class="yb-place"><div class="yb-kicker2">◎ {esc(kicker)}</div>'
+            f'{"".join(blocks)}{extra}{source}</div>')
+
+
 def route_html(walk, nodes):
     """The walking route as steps; each photographed step links to its 360° view when there is one."""
     head = (f'<div class="yb-kicker2">➜ Walking route · about {walk["metres"]} m · {walk["minutes"]} min</div>')
@@ -556,12 +585,29 @@ def route_html(walk, nodes):
     return f'<div class="yb-route">{head}{body}<div class="yb-updated">{esc(note)}</div>{lead}</div>'
 
 
+def _station_at(name, line):
+    """Where a station name stands in a line of text (-1 if absent): the full name, or all its words
+    (then the position of the last of them, so "Side Gate" is placed at "Side", not at "NTUST")."""
+    line = line.lower()
+    if name.lower() in line:
+        return line.index(name.lower())
+    words = [w.lower() for w in re.sub(r"[()]", " ", name).split()]
+    if words and all(w in line for w in words):
+        return max(line.index(w) for w in words)
+    return -1
+
+
 def answer_title(res, text):
+    """'Why <station>?' for the station the answer recommends. Hybrid answers start with a
+    'Station:' line; the recommended station can be a farther one than the closest card (when the
+    closest is usually empty at that hour), so the title follows that line, not the closest station."""
     if res["mode"] in ("hybrid", "hybrid2") and res.get("stations"):
-        name = res["stations"][0]["name"]
-        core = re.sub(r"[()]", " ", name).split()
-        if name.lower() in text.lower() or (core and all(w.lower() in text.lower() for w in core)):
-            return f"Why {nice(name)}?"
+        m = re.search(r"^[\s*_]*Station[\s*_]*:[\s*_]*(.+)$", text, re.I | re.M)
+        cands = res["stations"] if m else res["stations"][:1]  # no Station line: the closest, as before
+        line = m.group(1) if m else text
+        found = [(p, c["name"]) for c in cands if (p := _station_at(c["name"], line)) >= 0]
+        if found:
+            return f"Why {nice(min(found)[1])}?"
     if res.get("walk"):
         return "How to get there"
     return "Answer"

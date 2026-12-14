@@ -188,6 +188,13 @@ under a minute in total.
   counts (an answer takes 1.5 to 4 minutes on the CPU laptop); the bar under the question box says
   "Recorded answers on". Without a connection to the YouBike API the cards say "No live data" instead
   of showing the counts saved at recording time. Other questions are answered by the model as usual.
+- **Screen messages** (Hybrid): a question about a message on the bike's screen ("Out of service",
+  "Tap the IC card again", a failed return, ...) shows a card with what the message means, its causes and
+  what to do. "How this answer was found" draws the same message in the campus KG, like the graph of a
+  place question: `ScreenMessage` -shownDuring-> `Operation`, -possibleCause-> `Cause`,
+  -contactChannel-> `ServiceChannel` (thick: the facts given to the model), and the other messages linked to
+  the same nodes (thin dashed), read from `kg/kg_view.json`. The answer itself is unchanged, so the
+  evaluation is not affected.
 - **What the answer shows**: the mode and the place recognised; not the answer time (it is measured in
   the evaluation and logged to `notes/query_log.csv`) and not the notes about how the answer was
   produced (no place recognised, answered from the screen-message data), which stay in the result.

@@ -16,6 +16,7 @@ import hybrid
 MESSAGES = hybrid.ROOT / "data" / "screen_messages.csv"
 FAQ_FILE = hybrid.ROOT / "graphrag" / "input" / "faq_screen_messages_and_return_problems.txt"
 
+SOURCE_URL = "https://dot.gov.taipei/News_Content.aspx?n=8AF5CCCCF7B8610A&s=5E6FB6D19BA53254"  # = DOT_FAQ in build_kg
 SOURCE = ("Taipei City Department of Transportation, FAQ on YouBike 2.0 screen messages (updated 2026-12-03); "
           "the cause of \"Out of service\" as given by the Department to China Times (2026-09-24).")
 CONTACT = ("YouBike customer service in Taipei: 1999 extension 5855, or 02-8978-8822 "
@@ -111,6 +112,25 @@ def facts(hit):
         out.append(CONTACT)
     out.append("Source of these facts: " + SOURCE)
     return out
+
+
+def card(hit, question=""):
+    """What the app shows beside the answer: each message with its meaning, causes and what to do.
+
+    Only for the screen; the model's Facts stay those of facts(). "named" is False when the question
+    describes a failed return without naming a message (the three return messages are then shown).
+    """
+    rows = [messages()[i] for i in hit["ids"] if i in messages()]
+    items = [{"id": m["id"], "en": m["message_en"], "zh": m["message_zh"],
+              "when": " and ".join(OPERATION_TEXT.get(o, o) for o in m["operation"].split("|")),
+              "meaning": m["meaning"], "todo": m["what_to_do"],
+              "causes": [CAUSE_TEXT.get(c, c) for c in m["causes"].split("|") if c]} for m in rows]
+    return {"messages": items,
+            "named": any(_has(p, question) for p in PATTERNS.values()) or not hit["return_problem"],
+            "return_check": RETURN_CHECK if hit["return_problem"] else None,
+            "station_note": STATION_OFF if hit["station"] else None,
+            "contact": CONTACT if hit["return_problem"] or any(m["contact"] == "yes" for m in rows) else None,
+            "source_url": SOURCE_URL}
 
 
 def source_text():

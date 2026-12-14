@@ -335,6 +335,61 @@ def station_color(view, sid):
     return STATION_COLORS[order.index(sid) % len(STATION_COLORS)] if sid in order else "#dee2e6"
 
 
+MESSAGE_PROPS = ["shownDuring", "possibleCause", "contactChannel"]
+MESSAGE_COLORS = {"ScreenMessage": "#e03131", "Operation": "#e8590c", "Cause": "#c2255c", "ServiceChannel": "#1c7ed6"}
+MESSAGE_EDGE_COLORS = {"shownDuring": "#e8590c", "possibleCause": "#c2255c", "contactChannel": "#1c7ed6"}
+OTHER_MESSAGE_COLOR = "#ffa8a8"
+
+
+def message_subgraph(view, msg_ids):
+    """The screen messages of a question in the campus KG, for graph_html(directed=True).
+
+    Thick lines: the relations of the asked messages (their operation, causes and contact channel),
+    which are the facts given to the model. Thin dashed lines: the other screen messages that point to
+    the same operation or cause. Returns (nodes, edges, number of thick relations)."""
+    asked = [f"msg_{i}" for i in msg_ids if f"msg_{i}" in view["by_id"]]
+    rels = [e for e in view["edges"] if e["kind"] == "data" and e["p"] in MESSAGE_PROPS]
+    used = [e for e in rels if e["s"] in asked]
+    targets = {e["o"] for e in used}
+    other = [e for e in rels if e["o"] in targets and e["s"] not in asked]
+    keep = list(dict.fromkeys(asked + sorted(targets) + sorted({e["s"] for e in other})))
+    nodes = []
+    for i in keep:
+        n = view["by_id"][i]
+        mine, cls = i in asked, n["cls"]
+        zh = f" ({n['zh']})" if n.get("zh") else ""
+        nodes.append({"id": i, "label": n["label"] + (f"\n{n['zh']}" if mine and n.get("zh") else ""),
+                      "color": MESSAGE_COLORS.get(cls, OTHER_COLOR) if (mine or i in targets) else OTHER_MESSAGE_COLOR,
+                      "size": 26 if mine else 17 if i in targets else 11, "border": mine,
+                      "type": cls, "tooltip": f"{n['label']}{zh}\nClass: {cls}"})
+    edges = []
+    for e in used:
+        c = MESSAGE_EDGE_COLORS[e["p"]]
+        edges.append({"from": e["s"], "to": e["o"], "label": e["p"], "color": c, "width": 3, "arrows": "to",
+                      "tooltip": f"{view['by_id'][e['s']]['label']} —{e['p']}→ {view['by_id'][e['o']]['label']}\n"
+                                 "(given to the model as a fact)"})
+    for e in other:
+        edges.append({"from": e["s"], "to": e["o"], "color": "#ced4da", "width": 1, "dashes": True, "arrows": "to",
+                      "tooltip": f"{view['by_id'][e['s']]['label']} —{e['p']}→ {view['by_id'][e['o']]['label']}"})
+    return nodes, edges, len(used)
+
+
+def message_legend_html(nodes):
+    """Legend of message_subgraph(): the node kinds that are drawn."""
+    kinds = [("ScreenMessage", "screen message in the question", MESSAGE_COLORS["ScreenMessage"]),
+             ("Operation", "operation", MESSAGE_COLORS["Operation"]), ("Cause", "cause", MESSAGE_COLORS["Cause"]),
+             ("ServiceChannel", "contact channel", MESSAGE_COLORS["ServiceChannel"])]
+    have = {n["type"] for n in nodes}
+    items = [(label, color) for cls, label, color in kinds if cls in have]
+    if any(n["color"] == OTHER_MESSAGE_COLOR for n in nodes):
+        items.append(("other screen message", OTHER_MESSAGE_COLOR))
+    chips = "".join(
+        f'<span style="display:inline-block;margin:2px 10px 2px 0;font-size:13px">'
+        f'<span style="display:inline-block;width:11px;height:11px;border-radius:50%;background:{c};'
+        f'margin-right:5px;vertical-align:-1px"></span>{html.escape(label)}</span>' for label, c in items)
+    return f"<div>{chips}</div>"
+
+
 def rdf_graph(view, props, inferred=True, resolution=False, focus=None, hops=1, color_by="class", size_by_rank=True,
               subset=None):
     """Nodes and edges of the campus KG for graph_html(), with arrows and the property as edge label.

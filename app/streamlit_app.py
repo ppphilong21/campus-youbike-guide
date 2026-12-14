@@ -27,6 +27,7 @@ sys.path.insert(0, str(APP))
 import demo_cache  # noqa: E402
 import hybrid  # noqa: E402
 import kg_view  # noqa: E402
+import policy  # noqa: E402
 import ui  # noqa: E402
 import walk_route  # noqa: E402
 from graph_query import GRAPHRAG_ROOT  # noqa: E402
@@ -216,6 +217,18 @@ def show_how(res, g):
         st.info("This answer was written from community summaries (the clusters of the graph):\n\n"
                 + "\n".join(f"- {t}" for t in gc["reports"][:10]))
         return
+    hit, view = message_hit(res), rdf_view()
+    if hit and view:  # a screen message: its part of the campus KG, the facts the answer was built from
+        nodes, edges, n_used = kg_view.message_subgraph(view, hit["ids"])
+        if nodes:
+            n_msg = sum(1 for n in nodes if n["border"])
+            render_html(kg_view.graph_html(nodes, edges, height=470, directed=True), height=490)
+            st.markdown(kg_view.message_legend_html(nodes), unsafe_allow_html=True)
+            st.caption(f"{n_msg} screen {'message' if n_msg == 1 else 'messages'} of the campus knowledge graph and "
+                       f"{'its' if n_msg == 1 else 'their'} {n_used} relations were given to the model as facts. "
+                       "Thick lines: those relations, named by the ontology's properties. Thin dashed lines: other "
+                       "screen messages linked to the same operation or cause.")
+            return
     if g is None or not gc.get("entities"):
         st.caption("This answer's context has no graph entities to draw.")
         return
@@ -267,6 +280,8 @@ def show_answer(res, graph):
     # for the evaluation and debugging, but not shown: they describe the pipeline, not the answer
     if res.get("place_card") or res.get("walk"):
         show_place(res)
+    if message_hit(res):
+        show_message(res, message_hit(res))
     if res["mode"] in ("hybrid", "hybrid2"):
         if res["stations"] and not stations_asked(res):
             # the question is about a place or a route, not about bikes: the answer stays in front, the
@@ -333,6 +348,21 @@ def show_place(res):
             box.markdown(ui.place_card_html(card, kicker), unsafe_allow_html=True)
         if walk:
             box.markdown(ui.route_html(walk, walk_route.graph()[0]), unsafe_allow_html=True)
+
+
+def message_hit(res):
+    """The screen messages a Hybrid answer was built from (None for other questions and modes)."""
+    if res["mode"] != "hybrid2":
+        return None
+    return res.get("policy") or policy.match(res["question"])
+
+
+def show_message(res, hit):
+    """A screen message in the question: what it means, its causes and what to do (Hybrid only)."""
+    card = policy.card(hit, res["question"])
+    if card["messages"]:
+        with st.container(key="msgcard"):
+            st.markdown(ui.message_card_html(card), unsafe_allow_html=True)
 
 
 def browser_location():
